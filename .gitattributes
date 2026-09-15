@@ -1,0 +1,3 @@
+*.tsq binary
+*.tsr binary
+predictions/** binary

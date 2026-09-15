@@ -1,0 +1,112 @@
+name: Timestamp predictions
+
+on:
+  push:
+    branches: [main]
+    paths: ['predictions/**']
+  workflow_dispatch:
+    inputs:
+      prediction_file:
+        description: 'Full path including predictions/, e.g. predictions/2026-27/spieltag-02.json'
+        required: true
+        type: string
+
+permissions:
+  id-token: write   # Sigstore keyless signing
+  contents: write   # commit proofs back
+
+# Serialize runs so bot commits never race each other.
+concurrency:
+  group: timestamp
+  cancel-in-progress: false
+
+env:
+  # Repository variables select the TSA; unset means FreeTSA. Secrets add auth.
+  TSA_NAME: ${{ vars.TSA_NAME }}
+  TSA_URL: ${{ vars.TSA_URL }}
+  TSA_AUTH: ${{ secrets.TSA_AUTH }}
+  TSA_CLIENT_CERT_PEM: ${{ secrets.TSA_CLIENT_CERT }}
+  TSA_CLIENT_KEY_PEM: ${{ secrets.TSA_CLIENT_KEY }}
+
+jobs:
+  timestamp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: sigstore/cosign-installer@v3
+
+      - name: Require main branch for manual runs
+        if: github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main'
+        run: |
+          echo "manual runs must be started from the main branch" >&2
+          exit 1
+
+      - name: Write TSA client certificate (mTLS TSAs such as D-Trust)
+        if: env.TSA_CLIENT_CERT_PEM != ''
+        run: |
+          set -euo pipefail
+          umask 077
+          printf '%s\n' "$TSA_CLIENT_CERT_PEM" > "$RUNNER_TEMP/tsa-client.crt"
+          printf '%s\n' "$TSA_CLIENT_KEY_PEM"  > "$RUNNER_TEMP/tsa-client.key"
+          echo "TSA_CLIENT_CERT=$RUNNER_TEMP/tsa-client.crt" >> "$GITHUB_ENV"
+          echo "TSA_CLIENT_KEY=$RUNNER_TEMP/tsa-client.key"  >> "$GITHUB_ENV"
+
+      - name: Stamp every prediction file without proofs
+        if: github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          failed=0
+          while IFS= read -r f; do
+            echo "::group::$f"
+            scripts/stamp.sh "$f" || { echo "::error::stamping failed for $f"; failed=1; }
+            echo "::endgroup::"
+          done < <(find predictions -type f ! -name '.gitkeep' | sort)
+          exit $failed
+
+      - name: Stamp selected prediction file
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          PREDICTION_FILE: ${{ inputs.prediction_file }}
+        run: |
+          set -euo pipefail
+          case "$PREDICTION_FILE" in
+            predictions/*.json)
+              case "/$PREDICTION_FILE/" in
+                *'/../'*) echo "invalid prediction path" >&2; exit 1 ;;
+              esac
+              ;;
+            *)
+              echo "file must be a JSON file under predictions/" >&2
+              exit 1
+              ;;
+          esac
+          git ls-files --error-unmatch -- "$PREDICTION_FILE" >/dev/null
+          [[ ! -L "$PREDICTION_FILE" ]] || { echo "prediction file must not be a symlink" >&2; exit 1; }
+          [[ -f "$PREDICTION_FILE" ]] || { echo "not a regular file: $PREDICTION_FILE" >&2; exit 1; }
+          scripts/stamp.sh "$PREDICTION_FILE"
+
+      - name: Commit proofs
+        run: |
+          set -euo pipefail
+          git config user.name  "timestamp-bot"
+          git config user.email "timestamp-bot@users.noreply.github.com"
+          git add proofs
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -m "proofs: timestamp $(git diff --cached --name-only | grep -c '\.tsr$') file(s) at $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git fetch origin main
+          while IFS= read -r proof; do
+            prediction="predictions/${proof#proofs/}"
+            prediction="${prediction%.sha256}"
+            expected="$(cut -d' ' -f1 "$proof")"
+            actual="$(git show "origin/main:$prediction" | shasum -a 256 | cut -d' ' -f1)"
+            [[ "$expected" == "$actual" ]] || {
+              echo "prediction changed on main while being stamped: $prediction" >&2
+              exit 1
+            }
+          done < <(git diff-tree --no-commit-id --name-only -r HEAD -- ':(glob)proofs/**/*.sha256')
+          git rebase origin/main
+          git push origin HEAD:main
