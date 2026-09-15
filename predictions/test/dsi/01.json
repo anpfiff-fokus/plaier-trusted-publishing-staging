@@ -1,0 +1,9 @@
+{
+  "season": "2026-27",
+  "matchday": 1,
+  "generated_at": "2026-09-07T10:00:00Z",
+  "predictions": [
+    { "home": "FC Bayern München", "away": "Borussia Dortmund", "p_home": 0.52, "p_draw": 0.24, "p_away": 0.24 },
+    { "home": "RB Leipzig", "away": "VfB Stuttgart", "p_home": 0.44, "p_draw": 0.27, "p_away": 0.29 }
+  ]
+}
