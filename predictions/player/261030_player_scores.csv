@@ -1,0 +1,2660 @@
+tournament_id,tournament_name,team_id,team_name,player_id,player_name,player_score,player_minutes
+8,Premier League,3,Arsenal,154561,David Raya,5931.3331,689
+8,Premier League,3,Arsenal,109745,Kepa,4992.5176,0
+8,Premier League,3,Arsenal,437495,Illan Meslier,3902.4577,0
+8,Premier League,3,Arsenal,462424,William Saliba,5324.5735,0
+8,Premier League,3,Arsenal,500040,Cristhian Mosquera,4568.6268,175
+8,Premier League,3,Arsenal,198869,Ben White,5201.7417,477
+8,Premier League,3,Arsenal,448104,Piero Hincapié,5563.2428,56
+8,Premier League,3,Arsenal,226597,Gabriel Magalhães,5526.0818,689
+8,Premier League,3,Arsenal,445122,Jurriën Timber,5329.1487,175
+8,Premier League,3,Arsenal,199798,Ezri Konsa,4512.0389,514
+8,Premier League,3,Arsenal,466075,Riccardo Calafiori,5438.2033,633
+8,Premier League,3,Arsenal,499169,Myles Lewis-Skelly,4512.2747,350
+8,Premier League,3,Arsenal,591387,Marcell Washington,3406.9415,0
+8,Premier League,3,Arsenal,616065,Marli Salmon,3237.4766,0
+8,Premier League,3,Arsenal,184029,Martin Ødegaard,5519.7352,580
+8,Premier League,3,Arsenal,232413,Eberechi Eze,5392.7532,164
+8,Premier League,3,Arsenal,195384,Mikel Merino,4649.8203,148
+8,Premier League,3,Arsenal,481655,Martín Zubimendi,4955.6678,124
+8,Premier League,3,Arsenal,208706,Bruno Guimarães,5940.6768,246
+8,Premier League,3,Arsenal,204480,Declan Rice,6315.0223,630
+8,Premier League,3,Arsenal,616068,Ife Ibrahim,3146.9135,0
+8,Premier League,3,Arsenal,616071,Theo Julienne,2723.3463,0
+8,Premier League,3,Arsenal,646242,Maalik Hashi,2893.9051,0
+8,Premier League,3,Arsenal,223340,Bukayo Saka,6660.9215,641
+8,Premier League,3,Arsenal,224117,Viktor Gyökeres,4673.0375,101
+8,Premier League,3,Arsenal,439509,Christos Tzolis,5590.8167,378
+8,Premier League,3,Arsenal,248857,Noni Madueke,6358.4971,179
+8,Premier League,3,Arsenal,219847,Kai Havertz,4448.575,611
+8,Premier League,3,Arsenal,646243,Andre Harriman-Annous,3523.509,0
+8,Premier League,3,Arsenal,645551,Ceadach O'Neill,3271.3239,0
+8,Premier League,3,Arsenal,616077,Max Dowman,5980.5633,15
+8,Premier League,7,Aston Villa,433969,Zion Suzuki,4589.2277,600
+8,Premier League,7,Aston Villa,72147,Marco Bizot,4607.0797,99
+8,Premier League,7,Aston Villa,481283,James Wright,2309.3958,0
+8,Premier League,7,Aston Villa,616076,Owen Asemota,2445.2986,0
+8,Premier League,7,Aston Villa,199796,Matty Cash,4774.8517,515
+8,Premier League,7,Aston Villa,184667,Victor Lindelöf,4078.0641,700
+8,Premier League,7,Aston Villa,245719,Taylor Harwood-Bellis,5403.1993,0
+8,Premier League,7,Aston Villa,149484,Tyrone Mings,4763.1912,497
+8,Premier League,7,Aston Villa,487992,Matteo Ruggeri,4871.7151,188
+8,Premier League,7,Aston Villa,244954,Pau Torres,4598.2967,222
+8,Premier League,7,Aston Villa,441302,Ian Maatsen,5615.2367,348
+8,Premier League,7,Aston Villa,214590,Aaron Wan-Bissaka,5220.1725,314
+8,Premier League,7,Aston Villa,671103,Modou Kéba Cissé,3404.0329,0
+8,Premier League,7,Aston Villa,88894,Ross Barkley,5176.3441,368
+8,Premier League,7,Aston Villa,122806,John McGinn,4358.2901,625
+8,Premier League,7,Aston Villa,226944,Boubacar Kamara,4826.0366,686
+8,Premier League,7,Aston Villa,195546,Emiliano Buendía,4816.1095,581
+8,Premier League,7,Aston Villa,449871,Amadou Onana,5501.0339,0
+8,Premier League,7,Aston Villa,515597,Lamare Bogarde,3755.1778,21
+8,Premier League,7,Aston Villa,119090,Leon Goretzka,5616.8204,25
+8,Premier League,7,Aston Villa,448089,João Gomes,5005.3109,309
+8,Premier League,7,Aston Villa,614071,Johan Manzambi,5109.8958,277
+8,Premier League,7,Aston Villa,577285,George Hemmings,3370.5378,322
+8,Premier League,7,Aston Villa,517052,Nicolas Jackson,4356.3072,501
+8,Premier League,7,Aston Villa,493105,Alejandro Garnacho,5876.9426,50
+8,Premier League,7,Aston Villa,173879,Tammy Abraham,3177.7918,99
+8,Premier League,7,Aston Villa,638987,Ibrahim Mbaye,3690.1879,105
+8,Premier League,7,Aston Villa,690838,Brian Madjo,2917.0283,0
+8,Premier League,7,Aston Villa,653481,Alysson,4430.0304,170
+8,Premier League,91,Bournemouth,457569,Djordje Petrovic,4916.6476,687
+8,Premier League,91,Bournemouth,40383,Fraser Forster,4303.8962,0
+8,Premier League,91,Bournemouth,230650,Michele Di Gregorio,4959.0009,0
+8,Premier League,91,Bournemouth,609846,Mack Allan,2611.0302,0
+8,Premier League,91,Bournemouth,436893,Julián Araujo,4763.5047,0
+8,Premier League,91,Bournemouth,494521,Adrien Truffert,5219.2027,676
+8,Premier League,91,Bournemouth,463981,James Hill,5538.15,687
+8,Premier League,91,Bournemouth,575901,Julio Soler,3184.7462,11
+8,Premier League,91,Bournemouth,483067,António Silva,5031.3278,687
+8,Premier League,91,Bournemouth,54469,Adam Smith,3601.4644,644
+8,Premier League,91,Bournemouth,242882,Bafodé Diakité,4713.171,7
+8,Premier League,91,Bournemouth,232980,Max Aarons,3755.5619,0
+8,Premier League,91,Bournemouth,620487,Veljko Milosavljevic,3288.1731,0
+8,Premier League,91,Bournemouth,155408,Lewis Cook,4536.9687,292
+8,Premier League,91,Bournemouth,111317,David Brooks,4870.5497,115
+8,Premier League,91,Bournemouth,503139,Alex Scott,5337.5834,479
+8,Premier League,91,Bournemouth,158499,Ryan Christie,5318.9983,289
+8,Premier League,91,Bournemouth,200785,Tyler Adams,4403.5206,491
+8,Premier League,91,Bournemouth,201658,Marcus Tavernier,5208.4392,607
+8,Premier League,91,Bournemouth,494928,Juanlu Sanchez,5303.9742,23
+8,Premier League,91,Bournemouth,614574,Alex Tóth,3517.6357,26
+8,Premier League,91,Bournemouth,444102,Evanilson,4062.3638,630
+8,Premier League,91,Bournemouth,496208,Ben Gannon-Doak,3976.4438,91
+8,Premier League,91,Bournemouth,222683,Justin Kluivert,4929.9429,342
+8,Premier League,91,Bournemouth,489888,Amine Adli,4335.5021,17
+8,Premier League,91,Bournemouth,560262,Junior Kroupi,4232.4304,0
+8,Premier League,91,Bournemouth,523700,Daniel Jebbison,3303.9724,47
+8,Premier League,91,Bournemouth,561245,Álvaro Rodríguez,5256.5617,59
+8,Premier League,91,Bournemouth,499604,Rayan,4615.7174,646
+8,Premier League,94,Brentford,200720,Caoimhín Kelleher,4981.4083,701
+8,Premier League,94,Brentford,507433,Hákon Valdimarsson,4409.9648,0
+8,Premier League,94,Brentford,235448,Ellery Balcombe,3056.3396,0
+8,Premier League,94,Brentford,472713,Aaron Hickey,3979.3296,257
+8,Premier League,94,Brentford,194010,Rico Henry,3809.2863,5
+8,Premier League,94,Brentford,444765,Sepp van den Berg,5364.1796,80
+8,Premier League,94,Brentford,191866,Kristoffer Ajer,4369.976,701
+8,Premier League,94,Brentford,432830,Nathan Collins,5152.0633,207
+8,Premier League,94,Brentford,613804,El Hadji Malick Diouf,4357.7953,172
+8,Premier League,94,Brentford,607464,Michael Kayode,4918.1909,521
+8,Premier League,94,Brentford,570241,Kim Ji-Soo,2716.1169,0
+8,Premier League,94,Brentford,513086,Jannik Schuster,4446.7446,335
+8,Premier League,94,Brentford,612534,Benjamin Fredrick,3639.9785,0
+8,Premier League,94,Brentford,508395,Yegor Yarmolyuk,4561.2275,363
+8,Premier League,94,Brentford,513418,Kevin Schade,4793.7907,596
+8,Premier League,94,Brentford,207283,Mathias Jensen,5079.0411,151
+8,Premier League,94,Brentford,183656,Josh Dasilva,100.0,0
+8,Premier League,94,Brentford,244858,Fábio Carvalho,4330.692,0
+8,Premier League,94,Brentford,543295,Antoni Milambo,3213.6952,0
+8,Premier League,94,Brentford,513545,Mamadou Sangaré,4979.5075,450
+8,Premier League,94,Brentford,440089,Mikkel Damsgaard,5807.2684,327
+8,Premier League,94,Brentford,204580,Vitaly Janelt,4534.3342,695
+8,Premier League,94,Brentford,502500,Igor Thiago,4501.0498,690
+8,Premier League,94,Brentford,533463,Dango Ouattara,5013.369,288
+8,Premier League,94,Brentford,75115,Callum Wilson,4058.5249,38
+8,Premier League,94,Brentford,444180,Jaidon Anthony,5066.2303,466
+8,Premier League,94,Brentford,249231,Keane Lewis-Potter,4902.1864,595
+8,Premier League,94,Brentford,626464,Gustavo Nunes,3353.9625,0
+8,Premier League,94,Brentford,593174,Kaye Furo,3380.923,0
+8,Premier League,36,Brighton and Hove Albion,489639,Bart Verbruggen,4843.2477,684
+8,Premier League,36,Brighton and Hove Albion,49262,Jason Steele,4314.3886,0
+8,Premier League,36,Brighton and Hove Albion,209288,Tom McGill,3008.2836,0
+8,Premier League,36,Brighton and Hove Albion,564905,Steven Hall,2925.2052,0
+8,Premier League,36,Brighton and Hove Albion,512123,Jaouen Hadjam,5073.1565,23
+8,Premier League,36,Brighton and Hove Albion,222694,Pascal Struijk,5674.7526,166
+8,Premier League,36,Brighton and Hove Albion,83299,Lewis Dunk,5389.5028,520
+8,Premier League,36,Brighton and Hove Albion,451490,Costinha,3792.5179,127
+8,Premier League,36,Brighton and Hove Albion,204120,Olivier Boscagli,5576.4699,620
+8,Premier League,36,Brighton and Hove Albion,231416,Ferdi Kadıoğlu,5021.9669,546
+8,Premier League,36,Brighton and Hove Albion,465730,Maxim De Cuyper,5255.3457,619
+8,Premier League,36,Brighton and Hove Albion,454490,Michael Svoboda,4555.5487,15
+8,Premier League,36,Brighton and Hove Albion,610799,Luka Vuskovic,5685.6521,665
+8,Premier League,36,Brighton and Hove Albion,451340,Kaoru Mitoma,5230.7589,0
+8,Premier League,36,Brighton and Hove Albion,532529,Jack Hinshelwood,3873.9271,91
+8,Premier League,36,Brighton and Hove Albion,60307,Pascal Groß,5126.4184,660
+8,Premier League,36,Brighton and Hove Albion,592984,Chema Andrés,5135.9314,313
+8,Premier League,36,Brighton and Hove Albion,514254,Diego Gómez,4532.9199,641
+8,Premier League,36,Brighton and Hove Albion,509416,Yasin Ayari,4793.1045,532
+8,Premier League,36,Brighton and Hove Albion,467779,Mats Wieffer,5649.3982,163
+8,Premier League,36,Brighton and Hove Albion,219249,Matt O'Riley,4348.2343,23
+8,Premier League,36,Brighton and Hove Albion,611695,Malick Yalcouyé,3728.7199,301
+8,Premier League,36,Brighton and Hove Albion,556637,Nehemiah Oriola,3480.9518,0
+8,Premier League,36,Brighton and Hove Albion,596049,Shane Nti,1934.7465,0
+8,Premier League,36,Brighton and Hove Albion,661016,Younes Ibrahim,4843.1131,0
+8,Premier League,36,Brighton and Hove Albion,608181,Stefanos Tzimas,4103.1142,0
+8,Premier League,36,Brighton and Hove Albion,463067,Georginio Rutter,4598.1612,153
+8,Premier League,36,Brighton and Hove Albion,592031,Yankuba Minteh,5647.5475,0
+8,Premier League,36,Brighton and Hove Albion,538007,Promise David,3786.7129,33
+8,Premier League,36,Brighton and Hove Albion,612855,Ibrahim Osman,4089.6302,58
+8,Premier League,36,Brighton and Hove Albion,647850,Charalampos Kostoulas,5196.141,506
+8,Premier League,36,Brighton and Hove Albion,487117,Evan Ferguson,3766.017,0
+8,Premier League,36,Brighton and Hove Albion,700308,Zadok Yohanna,4349.9125,17
+8,Premier League,36,Brighton and Hove Albion,471551,Femi Azeez,4383.3921,0
+8,Premier League,8,Chelsea,98980,Emiliano Martínez,5377.6041,567
+8,Premier League,8,Chelsea,499857,Teddy Sharman-Lowe,4126.6289,0
+8,Premier League,8,Chelsea,549939,Mike Penders,4077.2244,28
+8,Premier League,8,Chelsea,471798,Gabriel Slonina,3041.8929,0
+8,Premier League,8,Chelsea,620109,Marco Palestra,4844.264,34
+8,Premier League,8,Chelsea,444463,Wesley Fofana,5380.655,328
+8,Premier League,8,Chelsea,437499,Maxence Lacroix,5061.0321,604
+8,Premier League,8,Chelsea,460028,Levi Colwill,4988.954,568
+8,Premier League,8,Chelsea,551210,Jorrel Hato,4697.2818,369
+8,Premier League,8,Chelsea,225796,Reece James,6260.7527,322
+8,Premier League,8,Chelsea,482609,Malo Gusto,5045.9754,297
+8,Premier League,8,Chelsea,498444,Pep Chavarría,4307.4292,335
+8,Premier League,8,Chelsea,622758,Aarón Anselmino,3210.5857,0
+8,Premier League,8,Chelsea,577016,Josh Acheampong,4143.1307,451
+8,Premier League,8,Chelsea,616109,Olutayo Subuloye,4532.4696,0
+8,Premier League,8,Chelsea,543158,Valentín Barco,5335.6339,129
+8,Premier League,8,Chelsea,244851,Cole Palmer,5826.4002,672
+8,Premier League,8,Chelsea,56979,Jordan Henderson,3934.4876,300
+8,Premier League,8,Chelsea,244850,Morgan Rogers,4234.1834,660
+8,Premier League,8,Chelsea,593117,Geovany Quenda,3542.5206,39
+8,Premier League,8,Chelsea,486672,Moisés Caicedo,5358.5166,181
+8,Premier League,8,Chelsea,666276,Reggie Watson,3305.9565,0
+8,Premier League,8,Chelsea,636846,Mahdi Nicoll-Jazuli,2637.0797,9
+8,Premier League,8,Chelsea,514356,Roméo Lavia,4638.5949,306
+8,Premier League,8,Chelsea,247632,Pedro Neto,4999.8639,537
+8,Premier League,8,Chelsea,475168,João Pedro,4981.4928,560
+8,Premier League,8,Chelsea,463936,Jamie Gittens,5470.3389,0
+8,Premier League,8,Chelsea,50175,Danny Welbeck,4026.7213,123
+8,Premier League,8,Chelsea,503037,Emmanuel Emegha,3663.378,0
+8,Premier League,8,Chelsea,624773,Estêvão,6199.2019,59
+8,Premier League,9,Coventry City,110690,Ben Wilson,4384.7365,0
+8,Premier League,9,Coventry City,472739,Carl Rushworth,4717.3419,682
+8,Premier League,9,Coventry City,79602,Daniel Bentley,3553.2989,0
+8,Premier League,9,Coventry City,231065,Ethan Pinnock,5375.1138,506
+8,Premier League,9,Coventry City,173878,Jay Dasilva,4616.0349,671
+8,Premier League,9,Coventry City,461102,Bobby Thomas,4638.2213,664
+8,Premier League,9,Coventry City,566213,Stephen Mfuni,4394.6174,109
+8,Premier League,9,Coventry City,465390,Kaine Kesler-Hayden,4319.8095,11
+8,Premier League,9,Coventry City,80178,Jake Bidwell,3271.0347,0
+8,Premier League,9,Coventry City,204813,Joel Latibeaudiere,3749.6272,6
+8,Premier League,9,Coventry City,539142,Aurèle Amenda,5215.1194,387
+8,Premier League,9,Coventry City,220583,Luke Woolfenden,4003.3512,0
+8,Premier League,9,Coventry City,451284,Milan van Ewijk,4061.0707,584
+8,Premier League,9,Coventry City,480457,Jack Rudoni,4588.6345,484
+8,Premier League,9,Coventry City,168144,Matt Grimes,5617.2006,658
+8,Premier League,9,Coventry City,501459,Tatsuhiro Sakamoto,3381.5524,151
+8,Premier League,9,Coventry City,661888,Caleb Yirenkyi,3814.3727,425
+8,Premier League,9,Coventry City,241293,Ephron Mason-Clark,3800.8431,321
+8,Premier League,9,Coventry City,428580,Frank Onyeka,3513.5708,387
+8,Premier League,9,Coventry City,439668,Josh Eccles,3993.6743,0
+8,Premier League,9,Coventry City,226965,Victor Torp,4501.1796,81
+8,Premier League,9,Coventry City,196100,Gustavo Hamer,4486.9949,67
+8,Premier League,9,Coventry City,218997,Ellis Simms,3540.1096,135
+8,Premier League,9,Coventry City,176412,Haji Wright,4000.4005,0
+8,Premier League,9,Coventry City,210156,Taiwo Awoniyi,3937.7764,285
+8,Premier League,9,Coventry City,469272,Loum Tchaouna,3481.4985,228
+8,Premier League,9,Coventry City,230730,Brandon Thomas-Asante,3685.075,431
+8,Premier League,9,Coventry City,242893,Yann Gboho,4743.8664,0
+8,Premier League,9,Coventry City,627221,Sidiki Chérif,3105.8033,178
+8,Premier League,31,Crystal Palace,172649,Dean Henderson,4905.0348,295
+8,Premier League,31,Crystal Palace,169593,Remi Matthews,2860.6019,0
+8,Premier League,31,Crystal Palace,121709,Walter Benítez,4404.1248,392
+8,Premier League,31,Crystal Palace,697694,Lucca Benetton,2697.9517,0
+8,Premier League,31,Crystal Palace,244723,Tyrick Mitchell,4284.0527,648
+8,Premier League,31,Crystal Palace,515621,Chadi Riad,4552.5339,76
+8,Premier League,31,Crystal Palace,220362,Axel Disasi,3944.039,153
+8,Premier League,31,Crystal Palace,651426,Jaydee Canvot,5194.1979,586
+8,Premier League,31,Crystal Palace,223723,Takehiro Tomiyasu,4300.0421,210
+8,Premier League,31,Crystal Palace,605972,Honest Ahanor,4595.5967,178
+8,Premier League,31,Crystal Palace,570794,Anan Khalaili,4646.5714,608
+8,Premier League,31,Crystal Palace,427623,Chris Richards,5112.3452,687
+8,Premier League,31,Crystal Palace,242313,Óscar Mingueza,5209.8622,26
+8,Premier League,31,Crystal Palace,172850,Ben Chilwell,3939.8735,38
+8,Premier League,31,Crystal Palace,590012,Caleb Kporha,4466.8774,0
+8,Premier League,31,Crystal Palace,643426,Dean Benamar,4166.2265,0
+8,Premier League,31,Crystal Palace,591384,George King,3370.8619,0
+8,Premier League,31,Crystal Palace,152551,Jefferson Lerma,4420.1117,179
+8,Premier League,31,Crystal Palace,488024,Yéremy Pino,4605.0516,472
+8,Premier League,31,Crystal Palace,209400,Daichi Kamada,4410.0615,651
+8,Premier League,31,Crystal Palace,108413,Will Hughes,3922.8974,53
+8,Premier League,31,Crystal Palace,496221,Adam Wharton,5250.0756,668
+8,Premier League,31,Crystal Palace,450063,Quinten Timber,3687.8098,420
+8,Premier League,31,Crystal Palace,533646,Darío Osorio,4008.1681,5
+8,Premier League,31,Crystal Palace,438464,Cheick Doucouré,4528.4003,0
+8,Premier League,31,Crystal Palace,577729,Seb Williams,3053.9488,0
+8,Premier League,31,Crystal Palace,232185,Ismaïla Sarr,4470.5899,24
+8,Premier League,31,Crystal Palace,205533,Eddie Nketiah,4722.3158,235
+8,Premier League,31,Crystal Palace,433154,Dwight McNeil,4801.2608,147
+8,Premier League,31,Crystal Palace,559152,Zavier Gozo,3776.4538,38
+8,Premier League,31,Crystal Palace,231747,Jean-Philippe Mateta,4190.9675,100
+8,Premier League,31,Crystal Palace,247412,Jørgen Strand Larsen,3643.5797,469
+8,Premier League,31,Crystal Palace,485337,Evann Guessand,4401.6647,66
+8,Premier League,11,Everton,111234,Jordan Pickford,5073.376,696
+8,Premier League,11,Everton,229600,Mark Travers,4204.8085,0
+8,Premier League,11,Everton,138001,Tom King,3256.7647,0
+8,Premier League,11,Everton,480455,Jarrad Branthwaite,4985.4385,696
+8,Premier League,11,Everton,106611,Michael Keane,5338.9256,99
+8,Premier League,11,Everton,17761,James Tarkowski,5299.5835,696
+8,Premier League,11,Everton,512462,Jake O'Brien,4282.1276,43
+8,Premier League,11,Everton,224967,Vitaliy Mykolenko,4698.6806,597
+8,Premier League,11,Everton,154043,Ainsley Maitland-Niles,4509.2808,327
+8,Premier League,11,Everton,215413,Kiernan Dewsbury-Hall,4535.4973,686
+8,Premier League,11,Everton,114283,Jack Grealish,5590.8069,316
+8,Premier League,11,Everton,128295,Christian Nørgaard,5211.4773,18
+8,Premier League,11,Everton,502697,Carlos Alcaraz,4712.2188,21
+8,Premier League,11,Everton,244860,Hayden Hackney,5273.2269,182
+8,Premier League,11,Everton,513466,Merlin Röhl,3309.736,372
+8,Premier League,11,Everton,232928,James Garner,5427.4709,560
+8,Premier League,11,Everton,609873,Harrison Armstrong,3641.5065,651
+8,Premier League,11,Everton,630668,Malik Olayiwola,3143.8988,0
+8,Premier League,11,Everton,614436,Harvey Foster,4305.5196,0
+8,Premier League,11,Everton,586309,Thierno Barry,3949.1417,643
+8,Premier League,11,Everton,550615,Tyrique George,4679.9607,413
+8,Premier League,11,Everton,496661,Tyler Dibling,4366.0488,41
+8,Premier League,11,Everton,242898,Brennan Johnson,4354.8287,348
+8,Premier League,11,Everton,629068,Braiden Graham,3617.8015,0
+8,Premier League,54,Fulham,80201,Bernd Leno,5039.9137,673
+8,Premier League,54,Fulham,86873,Benjamin Lecomte,4423.235,0
+8,Premier League,54,Fulham,468682,Alex Borto,2319.9984,0
+8,Premier League,54,Fulham,167074,Kenny Tete,5454.0917,129
+8,Premier League,54,Fulham,232892,Calvin Bassey,4481.6444,673
+8,Premier League,54,Fulham,246301,Jorge Cuenca,4480.8164,96
+8,Premier League,54,Fulham,174874,Joachim Andersen,5532.7353,207
+8,Premier League,54,Fulham,166477,Timothy Castagne,4735.9412,526
+8,Premier League,54,Fulham,442299,David Affengruber,5104.7323,384
+8,Premier League,54,Fulham,169528,Antonee Robinson,5494.8116,547
+8,Premier League,54,Fulham,590032,Bradley Slade,897.8415,0
+8,Premier League,54,Fulham,153366,Harrison Reed,3524.6586,0
+8,Premier League,54,Fulham,571779,César Palacios,4139.681,251
+8,Premier League,54,Fulham,76357,Tom Cairney,6213.6906,18
+8,Premier League,54,Fulham,477555,Oscar Bobb,4855.2565,508
+8,Premier League,54,Fulham,551050,Hugo Larsson,3906.0089,60
+8,Premier League,54,Fulham,207189,Sander Berge,4151.3516,558
+8,Premier League,54,Fulham,463210,Shea Charles,4737.2453,495
+8,Premier League,54,Fulham,500033,Manuel Ángel,874.4591,26
+8,Premier League,54,Fulham,577725,Josh King,4537.5635,602
+8,Premier League,54,Fulham,184349,Ryan Sessegnon,4534.6045,177
+8,Premier League,54,Fulham,209289,Emile Smith Rowe,4648.256,61
+8,Premier League,54,Fulham,552006,Chibuzo Nwoko,3845.1965,0
+8,Premier League,54,Fulham,551466,Gonzalo García,3783.2147,619
+8,Premier League,54,Fulham,244042,Rodrigo Muniz,5571.3689,76
+8,Premier League,54,Fulham,560552,Kevin,4429.8956,100
+8,Premier League,54,Fulham,153133,Alex Iwobi,5128.8221,611
+8,Premier League,54,Fulham,631786,Jonah Kusi-Asare,2313.729,0
+8,Premier League,54,Fulham,616069,Macauley Zepa,3421.2429,0
+8,Premier League,88,Hull City,105666,Jack Butland,4222.822,0
+8,Premier League,88,Hull City,167825,Dillon Phillips,3510.7153,0
+8,Premier League,88,Hull City,473284,Konstantinos Tzolakis,4998.0161,687
+8,Premier League,88,Hull City,193278,Lewie Coyle,3973.2771,566
+8,Premier League,88,Hull City,232351,Ryan Giles,3549.3534,575
+8,Premier League,88,Hull City,501902,Charlie Hughes,4005.7815,0
+8,Premier League,88,Hull City,146426,Semi Ajayi,3830.2653,654
+8,Premier League,88,Hull City,108416,John Egan,3816.0357,668
+8,Premier League,88,Hull City,160817,Paddy McNair,4104.7721,32
+8,Premier League,88,Hull City,496181,Brooke Norton-Cuffy,3920.1022,113
+8,Premier League,88,Hull City,597462,Lucas Herrington,4445.6889,276
+8,Premier League,88,Hull City,169359,Matt Targett,5189.9165,11
+8,Premier League,88,Hull City,606930,Nobel Mendy,3560.7897,358
+8,Premier League,88,Hull City,445028,Hidemasa Morita,3698.8801,89
+8,Premier League,88,Hull City,465525,Eliot Matazo,3327.1341,0
+8,Premier League,88,Hull City,552946,Jens Hjertø-Dahl,2959.9604,11
+8,Premier League,88,Hull City,553783,Óscar Zambrano,2860.3923,0
+8,Premier League,88,Hull City,608227,Elliot Stroud,3600.0686,290
+8,Premier League,88,Hull City,470294,Darko Gyabi,3818.7442,0
+8,Premier League,88,Hull City,101282,Matt Crooks,3190.7856,356
+8,Premier League,88,Hull City,171270,Kieran Dowell,3544.1012,0
+8,Premier League,88,Hull City,243413,Regan Slater,3290.8658,625
+8,Premier League,88,Hull City,469266,Lucas Gourna-Douath,3488.2171,151
+8,Premier League,88,Hull City,208481,Abdülkadir Ömür,3445.1344,0
+8,Premier League,88,Hull City,647839,Christos Mouzakitis,3450.0652,0
+8,Premier League,88,Hull City,490094,Tim Iroegbunam,4306.0658,161
+8,Premier League,88,Hull City,243951,Sorba Thomas,3657.7186,294
+8,Premier League,88,Hull City,169432,Oli McBurnie,4154.0362,672
+8,Premier League,88,Hull City,540324,Mohamed Belloumi,4984.9224,543
+8,Premier League,88,Hull City,462635,Joe Gelhardt,4226.8048,110
+8,Premier League,88,Hull City,626751,Ilyas Ansah,3280.121,0
+8,Premier League,88,Hull City,631000,Robinio Vaz,3468.7934,72
+8,Premier League,88,Hull City,490884,Mohamed-Ali Cho,3786.3471,95
+8,Premier League,40,Ipswich Town,112520,Alex Palmer,4362.5936,0
+8,Premier League,40,Ipswich Town,50093,David Button,3116.2231,0
+8,Premier League,40,Ipswich Town,108813,Christian Walton,4872.5192,300
+8,Premier League,40,Ipswich Town,240514,Kjell Scherpen,4422.1064,394
+8,Premier League,40,Ipswich Town,176420,Darnell Furlong,3888.5395,25
+8,Premier League,40,Ipswich Town,455084,Leif Davis,4724.2496,695
+8,Premier League,40,Ipswich Town,183015,Cédric Kipré,4521.1751,0
+8,Premier League,40,Ipswich Town,219924,Issa Diop,3978.5141,695
+8,Premier League,40,Ipswich Town,449429,Jacob Greaves,5553.5632,479
+8,Premier League,40,Ipswich Town,216616,Dara O'Shea,4824.591,695
+8,Premier League,40,Ipswich Town,572584,Guemissongui Ouattara,3970.0248,365
+8,Premier League,40,Ipswich Town,241117,Azor Matusiwa,3985.0343,31
+8,Premier League,40,Ipswich Town,474120,Julio Enciso,5129.4572,594
+8,Premier League,40,Ipswich Town,216055,Florentino,4417.6853,179
+8,Premier League,40,Ipswich Town,231899,Jack Taylor,3561.8079,0
+8,Premier League,40,Ipswich Town,461587,Kasey McAteer,3593.5619,61
+8,Premier League,40,Ipswich Town,212314,Saša Lukić,3895.6212,521
+8,Premier League,40,Ipswich Town,218543,Exequiel Palacios,5588.0988,436
+8,Premier League,40,Ipswich Town,501390,Marcelino Núñez,4847.017,145
+8,Premier League,40,Ipswich Town,232457,Anis Mehmeti,4263.9107,0
+8,Premier League,40,Ipswich Town,678557,Charlie Compton,3614.1271,0
+8,Premier League,40,Ipswich Town,531442,Abdul Fatawu,4354.729,398
+8,Premier League,40,Ipswich Town,557012,Sindre Egeli,3708.0244,31
+8,Premier League,40,Ipswich Town,431639,Zian Flemming,3839.0481,132
+8,Premier League,40,Ipswich Town,481624,Jaden Philogene,4675.5762,129
+8,Premier League,40,Ipswich Town,543968,Emersonn,4163.1673,481
+8,Premier League,40,Ipswich Town,147675,Chuba Akpom,3552.7113,151
+8,Premier League,40,Ipswich Town,442967,Daizen Maeda,2743.537,434
+8,Premier League,40,Ipswich Town,443261,Jack Clarke,4623.4437,233
+8,Premier League,2,Leeds United,432720,James Trafford,4393.6307,671
+8,Premier League,2,Leeds United,155465,Michael Zetterer,4550.0662,0
+8,Premier League,2,Leeds United,97846,Alex Cairns,2520.965,0
+8,Premier League,2,Leeds United,576430,Rory Mahady,2498.8533,0
+8,Premier League,2,Leeds United,519326,Darryl Ombang,3252.9732,0
+8,Premier League,2,Leeds United,226182,Jayden Bogle,4318.7614,565
+8,Premier League,2,Leeds United,243526,Gabriel Gudmundsson,4440.7342,456
+8,Premier League,2,Leeds United,522047,Tarik Muharemović,4589.6567,671
+8,Premier League,2,Leeds United,214225,Joe Rodon,5086.5139,129
+8,Premier League,2,Leeds United,434752,Jaka Bijol,4895.5516,186
+8,Premier League,2,Leeds United,220627,James Justin,5189.723,655
+8,Premier League,2,Leeds United,437497,Melvin Bard,4564.4738,22
+8,Premier League,2,Leeds United,173774,Nico Elvedi,5068.812,533
+8,Premier League,2,Leeds United,643970,Jayden Lienou,3351.6791,0
+8,Premier League,2,Leeds United,199598,Ethan Ampadu,4608.1036,671
+8,Premier League,2,Leeds United,180135,Sean Longstaff,5054.1112,32
+8,Premier League,2,Leeds United,427637,Brenden Aaronson,4221.2632,237
+8,Premier League,2,Leeds United,466525,Anton Stach,5608.6421,665
+8,Premier League,2,Leeds United,248056,Ao Tanaka,5047.7061,419
+8,Premier League,2,Leeds United,486520,Ilia Gruev,4168.0122,0
+8,Premier League,2,Leeds United,577978,Rhys Chadwick,3520.5918,0
+8,Premier League,2,Leeds United,592740,Alfie Cresswell,3728.4358,0
+8,Premier League,2,Leeds United,632460,Callum Mills,3199.5168,0
+8,Premier League,2,Leeds United,200617,Daniel James,4288.8231,63
+8,Premier League,2,Leeds United,177815,Dominic Calvert-Lewin,4271.6274,633
+8,Premier League,2,Leeds United,153682,Harry Wilson,5095.4683,184
+8,Premier League,2,Leeds United,174594,Lukas Nmecha,4181.2744,118
+8,Premier League,2,Leeds United,435997,Noah Okafor,4893.7811,461
+8,Premier League,2,Leeds United,587982,Jean-Mattéo Bahoya,4820.6478,11
+8,Premier League,14,Liverpool,116535,Alisson Becker,5765.0343,686
+8,Premier League,14,Liverpool,449027,Giorgi Mamardashvili,4718.5845,0
+8,Premier League,14,Liverpool,155503,Freddy Woodman,4129.6611,0
+8,Premier League,14,Liverpool,432987,Vitezslav Jaros,3837.3458,0
+8,Premier League,14,Liverpool,464353,Harvey Davies,2712.1823,0
+8,Premier League,14,Liverpool,171287,Joe Gomez,4746.6279,23
+8,Premier League,14,Liverpool,97032,Virgil van Dijk,7064.6325,686
+8,Premier League,14,Liverpool,606702,Jérémy Jacquet,4779.7285,632
+8,Premier League,14,Liverpool,544877,Milos Kerkez,4869.7238,615
+8,Premier League,14,Liverpool,492777,Conor Bradley,5523.1324,0
+8,Premier League,14,Liverpool,647681,Giovanni Leoni,3502.535,0
+8,Premier League,14,Liverpool,214285,Konstantinos Tsimikas,4790.1062,70
+8,Premier League,14,Liverpool,216094,Jeremie Frimpong,4522.995,223
+8,Premier League,14,Liverpool,445087,Ronald Araujo,4913.841,442
+8,Premier League,14,Liverpool,462491,Luke Chambers,3502.0093,0
+8,Premier League,14,Liverpool,519440,Wellity Lucky,3320.0012,0
+8,Premier League,14,Liverpool,158983,Wataru Endo,3948.958,0
+8,Premier League,14,Liverpool,494595,Florian Wirtz,5433.1699,594
+8,Premier League,14,Liverpool,424876,Dominik Szoboszlai,5390.7282,504
+8,Premier League,14,Liverpool,243016,Alexis Mac Allister,5032.1495,531
+8,Premier League,14,Liverpool,441266,Ryan Gravenberch,4826.7592,272
+8,Premier League,14,Liverpool,591386,Trey Nyoni,4219.8098,156
+8,Premier League,14,Liverpool,491501,James McConnell,4352.9897,0
+8,Premier League,14,Liverpool,514515,Michael Laffey,2680.5325,0
+8,Premier League,14,Liverpool,219168,Alexander Isak,5016.9308,529
+8,Premier League,14,Liverpool,223541,Federico Chiesa,5294.7946,5
+8,Premier League,14,Liverpool,243298,Cody Gakpo,5347.0958,400
+8,Premier League,14,Liverpool,510663,Hugo Ekitiké,5149.0699,0
+8,Premier League,14,Liverpool,551499,Víctor Muñoz,5035.636,467
+8,Premier League,14,Liverpool,482616,Bradley Barcola,5327.4983,370
+8,Premier League,14,Liverpool,514514,Lewis Koumas,3096.4663,133
+8,Premier League,14,Liverpool,611922,Rio Ngumoha,5355.4692,175
+8,Premier League,14,Liverpool,500058,Jayden Danns,3813.2925,0
+8,Premier League,14,Liverpool,631534,Joshua Sonni-Lambie,3420.5157,0
+8,Premier League,43,Manchester City,204936,Gianluigi Donnarumma,5200.5228,685
+8,Premier League,43,Manchester City,122074,Marcus Bettinelli,3787.5025,0
+8,Premier League,43,Manchester City,106921,Gerónimo Rulli,4956.1823,0
+8,Premier League,43,Manchester City,713410,Max-Edgar Chabot,2365.0772,0
+8,Premier League,43,Manchester City,171314,Rúben Dias,5301.0457,685
+8,Premier League,43,Manchester City,209036,Marc Guehi,6190.2399,685
+8,Premier League,43,Manchester City,448514,Rayan Aït-Nouri,5949.1715,0
+8,Premier League,43,Manchester City,616222,Vitor Reis,4600.1797,6
+8,Premier League,43,Manchester City,477424,Josko Gvardiol,6639.1797,535
+8,Premier League,43,Manchester City,472769,Nico O'Reilly,5048.2916,307
+8,Premier League,43,Manchester City,578153,Abdukodir Khusanov,4765.8165,308
+8,Premier League,43,Manchester City,554054,Kaden Braithwaite,4597.8832,6
+8,Premier League,43,Manchester City,477064,Rico Lewis,4271.6888,58
+8,Premier League,43,Manchester City,679860,Dexter Oliver,3786.0028,0
+8,Premier League,43,Manchester City,215379,Elliot Anderson,6894.9173,560
+8,Premier League,43,Manchester City,91651,Mateo Kovacic,6275.0025,105
+8,Premier League,43,Manchester City,466052,Rayan Cherki,6524.7198,412
+8,Premier League,43,Manchester City,448047,Enzo Jeremias Fernandez,6073.5277,392
+8,Premier League,43,Manchester City,465351,Matheus Nunes,5469.4612,408
+8,Premier League,43,Manchester City,637238,Ayyoub Bouaddi,3763.6257,150
+8,Premier League,43,Manchester City,209244,Phil Foden,5830.1018,309
+8,Premier League,43,Manchester City,595480,Floyd Samba,3758.3388,0
+8,Premier League,43,Manchester City,440993,Iliman Ndiaye,5170.8529,378
+8,Premier League,43,Manchester City,223094,Erling Haaland,5462.7951,671
+8,Premier League,43,Manchester City,248875,Jérémy Doku,7662.0157,137
+8,Premier League,43,Manchester City,624777,Allan,4491.3768,13
+8,Premier League,43,Manchester City,437730,Antoine Semenyo,5125.032,606
+8,Premier League,43,Manchester City,616288,Ryan McAidoo,4156.4521,22
+8,Premier League,1,Manchester United,465247,Senne Lammens,4508.6028,685
+8,Premier League,1,Manchester United,59735,Karl Darlow,5501.1122,0
+8,Premier League,1,Manchester United,21205,Tom Heaton,4292.8922,0
+8,Premier League,1,Manchester United,461537,Dermot Mee,2358.9684,0
+8,Premier League,1,Manchester United,216051,Diogo Dalot,4923.6696,505
+8,Premier League,1,Manchester United,230001,Noussair Mazraoui,5861.393,161
+8,Premier League,1,Manchester United,209365,Matthijs de Ligt,5004.8338,0
+8,Premier League,1,Manchester United,95658,Harry Maguire,5258.6029,685
+8,Premier League,1,Manchester United,221820,Lisandro Martínez,5106.1696,537
+8,Premier League,1,Manchester United,596777,Patrick Dorgu,5289.6889,200
+8,Premier League,1,Manchester United,550864,Leny Yoro,4988.265,193
+8,Premier League,1,Manchester United,106760,Luke Shaw,5118.5024,446
+8,Premier League,1,Manchester United,606745,Ayden Heaven,4440.795,102
+8,Premier League,1,Manchester United,577974,Harry Amass,4643.171,0
+8,Premier League,1,Manchester United,564509,Jaydan Kamason,3115.8123,0
+8,Premier League,1,Manchester United,576622,Daniel Armer,3754.7433,0
+8,Premier League,1,Manchester United,184341,Mason Mount,4453.8674,34
+8,Premier League,1,Manchester United,141746,Bruno Fernandes,7297.3288,685
+8,Premier League,1,Manchester United,532605,Andrey Santos,5736.868,196
+8,Premier League,1,Manchester United,166989,Youri Tielemans,6327.9852,576
+8,Premier League,1,Manchester United,535301,Carlos Baleba,4610.8472,115
+8,Premier League,1,Manchester United,232112,Manuel Ugarte,4698.0137,0
+8,Premier League,1,Manchester United,516895,Kobbie Mainoo,4711.5684,474
+8,Premier League,1,Manchester United,547037,Jack Fletcher,4040.4383,0
+8,Premier League,1,Manchester United,519913,Tyler Fletcher,3474.778,0
+8,Premier League,1,Manchester United,176297,Marcus Rashford,4779.2159,369
+8,Premier League,1,Manchester United,430871,Matheus Cunha,5591.6132,533
+8,Premier League,1,Manchester United,458249,Joshua Zirkzee,3679.2691,71
+8,Premier League,1,Manchester United,493250,Amad,5817.8268,155
+8,Premier League,1,Manchester United,446008,Bryan Mbeumo,4983.7015,685
+8,Premier League,1,Manchester United,647429,Tynan Thompson,4594.646,0
+8,Premier League,1,Manchester United,485711,Benjamin Sesko,4435.261,104
+8,Premier League,1,Manchester United,576628,Shea Lacey,4722.1496,16
+8,Premier League,4,Newcastle United,98747,Nick Pope,5732.8725,0
+8,Premier League,4,Newcastle United,470551,Lukas Hornicek,5053.465,687
+8,Premier League,4,Newcastle United,554578,Ewen Jaouen,3715.6372,0
+8,Premier League,4,Newcastle United,81441,Mark Gillespie,3412.8187,0
+8,Premier League,4,Newcastle United,441191,Tino Livramento,5366.3412,43
+8,Premier League,4,Newcastle United,487838,Lewis Hall,6547.2487,680
+8,Premier League,4,Newcastle United,220237,Sven Botman,5291.778,687
+8,Premier League,4,Newcastle United,119471,Fabian Schär,4959.5321,35
+8,Premier League,4,Newcastle United,465642,Malick Thiaw,5695.0357,687
+8,Premier League,4,Newcastle United,78916,Dan Burn,4495.9447,10
+8,Premier League,4,Newcastle United,463726,Amar Dedić,3848.3745,389
+8,Premier League,4,Newcastle United,578512,Miodrag Pivaš,3285.0442,0
+8,Premier League,4,Newcastle United,465694,Nico González,5077.1481,364
+8,Premier League,4,Newcastle United,180974,Joelinton,4697.6184,127
+8,Premier League,4,Newcastle United,632794,Aladji Bamba,4170.0001,47
+8,Premier League,4,Newcastle United,201666,Harvey Barnes,5398.1804,685
+8,Premier League,4,Newcastle United,636852,Sean Steur,3665.149,247
+8,Premier League,4,Newcastle United,114243,Jacob Murphy,4593.9776,276
+8,Premier League,4,Newcastle United,200089,Joe Willock,4317.9615,429
+8,Premier League,4,Newcastle United,232653,Jacob Ramsey,4564.569,89
+8,Premier League,4,Newcastle United,547719,Lewis Miley,5368.6868,580
+8,Premier League,4,Newcastle United,665243,Mason Miley,3211.9965,0
+8,Premier League,4,Newcastle United,216646,Yoane Wissa,4225.6786,653
+8,Premier League,4,Newcastle United,538207,William Osula,3799.7146,113
+8,Premier League,4,Newcastle United,611665,Bazoumana Touré,4296.6529,133
+8,Premier League,4,Newcastle United,449434,Anthony Elanga,4526.5534,239
+8,Premier League,4,Newcastle United,613221,Matías Fernández-Pardo,4498.8016,325
+8,Premier League,4,Newcastle United,671875,Kyran Thompson,2776.6895,0
+8,Premier League,4,Newcastle United,601767,Vakhtang Salia,100.0,0
+8,Premier League,4,Newcastle United,655585,Michael Mills,2990.046,0
+8,Premier League,17,Nottingham Forest,221389,John Victor,5222.0719,0
+8,Premier League,17,Nottingham Forest,85633,Matz Sels,4755.3863,688
+8,Premier League,17,Nottingham Forest,428971,Steven Benda,3553.5424,0
+8,Premier League,17,Nottingham Forest,568420,Ousmane Diomande,4203.1803,379
+8,Premier League,17,Nottingham Forest,215136,Neco Williams,5376.9968,688
+8,Premier League,17,Nottingham Forest,575476,Murillo,4786.1198,681
+8,Premier League,17,Nottingham Forest,575458,Jair Cunha,3558.2189,477
+8,Premier League,17,Nottingham Forest,470315,Luca Netz,4014.7303,43
+8,Premier League,17,Nottingham Forest,247348,Daniel Muñoz,5120.2192,420
+8,Premier League,17,Nottingham Forest,227444,Nikola Milenković,4367.8208,291
+8,Premier League,17,Nottingham Forest,159506,Ola Aina,4493.7466,415
+8,Premier League,17,Nottingham Forest,500151,Nicolò Savona,4111.4325,0
+8,Premier League,17,Nottingham Forest,210462,Ibrahim Sangaré,4046.8291,174
+8,Premier League,17,Nottingham Forest,250199,Nicolás Domínguez,5323.1468,81
+8,Premier League,17,Nottingham Forest,222531,Morgan Gibbs-White,4873.2225,590
+8,Premier League,17,Nottingham Forest,204561,Xaver Schlager,4003.0048,583
+8,Premier League,17,Nottingham Forest,204968,Ryan Yates,4320.0357,0
+8,Premier League,17,Nottingham Forest,432714,James McAtee,4550.0827,627
+8,Premier League,17,Nottingham Forest,209046,Callum Hudson-Odoi,4971.7522,36
+8,Premier League,17,Nottingham Forest,60689,Chris Wood,3742.6804,116
+8,Premier League,17,Nottingham Forest,482973,Igor Jesus,4645.4033,286
+8,Premier League,17,Nottingham Forest,456512,Dan Ndoye,4334.4897,485
+8,Premier League,17,Nottingham Forest,465680,Arnaud Kalimuendo,4080.4176,33
+8,Premier League,17,Nottingham Forest,463034,Liam Delap,3986.0255,473
+8,Premier League,56,Sunderland,74854,Simon Moore,4194.7937,0
+8,Premier League,56,Sunderland,498016,Robin Roefs,4694.2359,697
+8,Premier League,56,Sunderland,515046,Melker Ellborg,4074.7191,0
+8,Premier League,56,Sunderland,135720,Kevin Danso,5119.9572,419
+8,Premier League,56,Sunderland,223827,Dan Ballard,5450.5416,495
+8,Premier League,56,Sunderland,638411,Dayann Methalie,3151.0117,125
+8,Premier League,56,Sunderland,93605,Thomas Meunier,4707.6586,456
+8,Premier League,56,Sunderland,201895,Omar Alderete,4604.6882,93
+8,Premier League,56,Sunderland,434399,Reinildo Mandava,4575.7087,569
+8,Premier League,56,Sunderland,200834,Nordi Mukiele,5364.9585,600
+8,Premier League,56,Sunderland,487676,Trai Hume,5264.7017,428
+8,Premier League,56,Sunderland,232356,Jenson Jones,3471.309,0
+8,Premier League,56,Sunderland,171422,Alan Browne,3875.0773,0
+8,Premier League,56,Sunderland,554197,Chris Rigg,3734.9695,97
+8,Premier League,56,Sunderland,167512,Luke O'Nien,4481.592,105
+8,Premier League,56,Sunderland,547027,Habib Diarra,3677.4305,71
+8,Premier League,56,Sunderland,577669,Noah Sadiki,3492.3578,647
+8,Premier League,56,Sunderland,484420,Enzo Le Fée,4842.6501,660
+8,Premier League,56,Sunderland,696104,Jules Ahoka,3491.1032,31
+8,Premier League,56,Sunderland,84450,Granit Xhaka,5629.6936,697
+8,Premier League,56,Sunderland,570929,Jack Whittaker,3343.54,0
+8,Premier League,56,Sunderland,629583,Tom Proctor,100.0,0
+8,Premier League,56,Sunderland,549912,Chemsdine Talbi,3817.3244,36
+8,Premier League,56,Sunderland,441264,Brian Brobbey,3872.8995,436
+8,Premier League,56,Sunderland,536661,Nilson Angulo,4338.8149,406
+8,Premier League,56,Sunderland,461199,Romaine Mundle,4075.7228,4
+8,Premier League,56,Sunderland,437505,Wilson Isidor,3627.6967,247
+8,Premier League,56,Sunderland,699989,Djiamgone Jocelin Ta Bi,3983.8289,25
+8,Premier League,56,Sunderland,549940,Malick Fofana,4613.355,146
+8,Premier League,56,Sunderland,571088,Trey Ogunsuyi,3326.6527,0
+8,Premier League,56,Sunderland,610820,Felix Scott,3020.0695,0
+8,Premier League,56,Sunderland,661313,Juan Angulo,2531.4504,16
+8,Premier League,56,Sunderland,604211,Timur Tuterov,3847.6209,64
+8,Premier League,6,Tottenham Hotspur,485055,Antonín Kinský,4661.5077,689
+8,Premier League,6,Tottenham Hotspur,67089,Martin Dúbravka,4260.2088,0
+8,Premier League,6,Tottenham Hotspur,214572,Brandon Austin,100.0,0
+8,Premier League,6,Tottenham Hotspur,122798,Andrew Robertson,5493.9948,471
+8,Premier League,6,Tottenham Hotspur,109646,Tosin Adarabioyo,5189.6369,82
+8,Premier League,6,Tottenham Hotspur,221466,Marcos Senesi,6113.9642,184
+8,Premier League,6,Tottenham Hotspur,469142,Jan Paul van Hecke,6725.8341,689
+8,Premier League,6,Tottenham Hotspur,487053,Destiny Udogie,5365.2674,171
+8,Premier League,6,Tottenham Hotspur,441164,Pedro Porro,6106.004,210
+8,Premier League,6,Tottenham Hotspur,115556,Ben Davies,5412.4857,29
+8,Premier League,6,Tottenham Hotspur,491279,Micky van de Ven,4603.9527,519
+8,Premier League,6,Tottenham Hotspur,493362,Xavi Simons,5589.514,0
+8,Premier League,6,Tottenham Hotspur,232787,Conor Gallagher,4232.915,248
+8,Premier League,6,Tottenham Hotspur,172780,James Maddison,7058.4594,173
+8,Premier League,6,Tottenham Hotspur,547701,Archie Gray,3502.381,529
+8,Premier League,6,Tottenham Hotspur,570526,Lucas Bergvall,4461.8761,157
+8,Premier League,6,Tottenham Hotspur,432422,Sandro Tonali,4688.9052,655
+8,Premier League,6,Tottenham Hotspur,551226,Mateus Fernandes,5554.0189,312
+8,Premier League,6,Tottenham Hotspur,460842,Mohammed Kudus,5617.7714,300
+8,Premier League,6,Tottenham Hotspur,445044,Dejan Kulusevski,5269.3207,11
+8,Premier League,6,Tottenham Hotspur,465920,Mykhaylo Mudryk,3744.5781,21
+8,Premier League,6,Tottenham Hotspur,202993,Rodrigo Bentancur,5002.3129,408
+8,Premier League,6,Tottenham Hotspur,499726,Callum Olusesi,3359.0064,0
+8,Premier League,6,Tottenham Hotspur,611917,Luca Williams-Barnett,4748.2437,0
+8,Premier League,6,Tottenham Hotspur,212319,Richarlison,5154.4997,68
+8,Premier League,6,Tottenham Hotspur,511499,Mathys Tel,5070.7076,281
+8,Premier League,6,Tottenham Hotspur,510281,Sávio,5770.4086,362
+8,Premier League,6,Tottenham Hotspur,154566,Dominic Solanke,4204.4677,398
+8,Premier League,6,Tottenham Hotspur,438234,Omar Marmoush,5406.8853,487
+8,Premier League,6,Tottenham Hotspur,550839,Wilson Odobert,4816.5071,0
+21,Italian Serie A,456,Atalanta,73709,Francesco Rossi,100.0,0
+21,Italian Serie A,456,Atalanta,462537,Marco Carnesecchi,5017.3532,675
+21,Italian Serie A,456,Atalanta,55083,Marco Sportiello,3520.4967,0
+21,Italian Serie A,456,Atalanta,208540,Odilon Kossounou,4104.5227,387
+21,Italian Serie A,456,Atalanta,523991,Isak Hien,3850.6861,0
+21,Italian Serie A,456,Atalanta,209330,Raoul Bellanova,4330.748,472
+21,Italian Serie A,456,Atalanta,111457,Sead Kolasinac,4408.3447,292
+21,Italian Serie A,456,Atalanta,513425,Thomas Kristensen,4329.9775,287
+21,Italian Serie A,456,Atalanta,519394,Giorgio Scalvini,5409.3274,549
+21,Italian Serie A,456,Atalanta,508878,Lorenzo Bernasconi,4027.2676,297
+21,Italian Serie A,456,Atalanta,105700,Davide Zappacosta,4234.472,334
+21,Italian Serie A,456,Atalanta,164570,Mario Pasalic,5228.6503,260
+21,Italian Serie A,456,Atalanta,477529,Lazar Samardžić,5122.976,384
+21,Italian Serie A,456,Atalanta,463184,Éderson,5017.3406,628
+21,Italian Serie A,456,Atalanta,173181,Franck Kessié,3451.0261,253
+21,Italian Serie A,456,Atalanta,597711,Alberto Manzoni,100.0,0
+21,Italian Serie A,456,Atalanta,466147,Nicola Zalewski,4514.454,188
+21,Italian Serie A,456,Atalanta,437780,Gianluca Gaetano,4451.5866,368
+21,Italian Serie A,456,Atalanta,225807,Eljif Elmas,3747.7993,221
+21,Italian Serie A,456,Atalanta,504783,Kamaldeen Sulemana,4480.3453,0
+21,Italian Serie A,456,Atalanta,195899,Gianluca Scamacca,4291.5272,286
+21,Italian Serie A,456,Atalanta,483365,Jonathan Rowe,5327.2396,318
+21,Italian Serie A,456,Atalanta,465716,Charles De Ketelaere,5104.0806,538
+21,Italian Serie A,456,Atalanta,446969,Giacomo Raspadori,4618.9204,187
+21,Italian Serie A,456,Atalanta,551184,Tommaso De Nipoti,2432.2466,0
+21,Italian Serie A,456,Atalanta,233723,Nikola Krstović,4970.5707,409
+21,Italian Serie A,123,Bologna,85288,Lukasz Skorupski,4624.2885,491
+21,Italian Serie A,123,Bologna,636715,Massimo Pessina,4651.9117,195
+21,Italian Serie A,123,Bologna,479401,Emil Holm,5057.4057,308
+21,Italian Serie A,123,Bologna,465189,Arthur Theate,5230.1471,359
+21,Italian Serie A,123,Bologna,617551,Eivind Helland,3893.5615,332
+21,Italian Serie A,123,Bologna,449652,Torbjørn Heggem,3960.8718,549
+21,Italian Serie A,123,Bologna,244453,Nicolò Casale,4204.9567,193
+21,Italian Serie A,123,Bologna,489209,Nadir Zortea,3725.619,378
+21,Italian Serie A,123,Bologna,562061,Rahim Alhassane,3678.4273,160
+21,Italian Serie A,123,Bologna,21125,Lorenzo De Silvestri,3753.0993,37
+21,Italian Serie A,123,Bologna,433530,Juan Miranda,5801.7939,526
+21,Italian Serie A,123,Bologna,40002,Matteo Darmian,3556.4021,193
+21,Italian Serie A,123,Bologna,485066,Martin Vitík,3329.7648,0
+21,Italian Serie A,123,Bologna,459025,Tommaso Pobega,3891.4475,402
+21,Italian Serie A,123,Bologna,218373,Nikola Moro,5080.6883,133
+21,Italian Serie A,123,Bologna,625459,Mikel Amondarain,2586.6028,112
+21,Italian Serie A,123,Bologna,543215,Oussama El Azzouzi,4284.8264,116
+21,Italian Serie A,123,Bologna,650842,Marco Libra,100.0,88
+21,Italian Serie A,123,Bologna,439492,Lewis Ferguson,4457.9202,687
+21,Italian Serie A,123,Bologna,223966,Riccardo Orsolini,4835.0017,188
+21,Italian Serie A,123,Bologna,213294,Artem Dovbyk,3524.8059,122
+21,Italian Serie A,123,Bologna,147297,Federico Bernardeschi,5050.1597,498
+21,Italian Serie A,123,Bologna,513536,Samuel Mbangula,4452.8483,22
+21,Italian Serie A,123,Bologna,219117,Jens Odgaard,3586.3504,285
+21,Italian Serie A,123,Bologna,551209,Jay Enem,4127.9092,112
+21,Italian Serie A,123,Bologna,483264,Nicolò Cambiaghi,4682.1479,536
+21,Italian Serie A,123,Bologna,226267,Roberto Piccoli,3754.8809,475
+21,Italian Serie A,124,Cagliari,463912,Elia Caprile,4633.6297,674
+21,Italian Serie A,124,Cagliari,210284,Alen Sherri,4205.4046,0
+21,Italian Serie A,124,Cagliari,213535,Boris Radunović,3797.5184,0
+21,Italian Serie A,124,Cagliari,545932,Zé Pedro,3685.3163,590
+21,Italian Serie A,124,Cagliari,660646,Riyad Idrissi,3405.4247,0
+21,Italian Serie A,124,Cagliari,617160,Juan Rodríguez,3895.6877,559
+21,Italian Serie A,124,Cagliari,587803,Raphael Kofler,3296.0559,87
+21,Italian Serie A,124,Cagliari,508629,Giuseppe Aurelio,3148.1245,8
+21,Italian Serie A,124,Cagliari,164511,Yerry Mina,4761.9036,282
+21,Italian Serie A,124,Cagliari,219279,Yukinari Sugawara,4326.7995,113
+21,Italian Serie A,124,Cagliari,484995,Adam Obert,4537.7169,655
+21,Italian Serie A,124,Cagliari,620568,Alessandro Romano,3729.4977,653
+21,Italian Serie A,124,Cagliari,157668,Harry Winks,4791.525,623
+21,Italian Serie A,124,Cagliari,449470,Michel Adopo,3628.3047,674
+21,Italian Serie A,124,Cagliari,550095,Jacopo Fazzini,4312.0514,257
+21,Italian Serie A,124,Cagliari,162330,Alessandro Deiola,3219.1883,533
+21,Italian Serie A,124,Cagliari,171152,Roberto Gagliardini,4523.6071,32
+21,Italian Serie A,124,Cagliari,618927,Joseph Liteta,3645.055,12
+21,Italian Serie A,124,Cagliari,644145,Demi Akarakiri,3735.146,0
+21,Italian Serie A,124,Cagliari,582822,Yanis Massolin,4113.1165,60
+21,Italian Serie A,124,Cagliari,509201,Kevin Carlos,3270.0563,116
+21,Italian Serie A,124,Cagliari,476933,Mattia Felici,3946.9363,43
+21,Italian Serie A,124,Cagliari,218707,M'Bala Nzola,3882.3638,78
+21,Italian Serie A,124,Cagliari,612234,Yael Trepy,2169.9954,0
+21,Italian Serie A,124,Cagliari,515593,Riccardo Ciervo,3164.7253,12
+21,Italian Serie A,124,Cagliari,687995,Paul Mendy,4158.2138,531
+21,Italian Serie A,124,Cagliari,657746,Alessandro Sugamele,100.0,23
+21,Italian Serie A,124,Cagliari,509026,Alieu Fadera,3619.6517,192
+21,Italian Serie A,124,Cagliari,488253,Daniel Maldini,4175.7044,513
+21,Italian Serie A,1065,Como,201559,Jean Butez,5895.8278,588
+21,Italian Serie A,1065,Como,49719,Mauro Vigorito,3160.6509,0
+21,Italian Serie A,1065,Como,215059,Robert Sánchez,5453.4368,94
+21,Italian Serie A,1065,Como,120670,Marc Oliver Kempf,5070.5473,232
+21,Italian Serie A,1065,Como,551074,Álex Valle,4505.6136,418
+21,Italian Serie A,1065,Como,592991,Jacobo Ramón,6004.9595,669
+21,Italian Serie A,1065,Como,247014,Alberto Dossena,4678.7179,0
+21,Italian Serie A,1065,Como,535554,Kaiki,4577.7668,279
+21,Italian Serie A,1065,Como,147614,Edoardo Goldaniga,3541.794,0
+21,Italian Serie A,1065,Como,468236,Yan Couto,4485.5981,530
+21,Italian Serie A,1065,Como,510565,Ivan Smolcic,4370.8763,142
+21,Italian Serie A,1065,Como,518466,Willy Kambwala,3350.0685,11
+21,Italian Serie A,1065,Como,180736,Trevoh Chalobah,5137.0363,504
+21,Italian Serie A,1065,Como,482769,Maximo Perrone,4174.0381,411
+21,Italian Serie A,1065,Como,167742,Luis Milla,4859.1965,410
+21,Italian Serie A,1065,Como,465158,Lucas Da Cunha,5323.2116,494
+21,Italian Serie A,1065,Como,219296,Maxence Caqueret,4547.3413,276
+21,Italian Serie A,1065,Como,551493,Nico Paz,5536.0472,600
+21,Italian Serie A,1065,Como,649948,Adrian Lahdo,3362.623,0
+21,Italian Serie A,1065,Como,522476,Martin Baturina,5168.4059,301
+21,Italian Serie A,1065,Como,450023,Samuele Ricci,3893.4605,89
+21,Italian Serie A,1065,Como,577694,Mattia Liberali,3349.7681,119
+21,Italian Serie A,1065,Como,433634,Anastasios Douvikas,3733.1727,540
+21,Italian Serie A,1065,Como,624877,Assane Diao,4508.9813,449
+21,Italian Serie A,1065,Como,638374,Jesús Rodríguez,4682.4114,193
+21,Italian Serie A,1065,Como,568185,Jayden Addai,3857.1539,9
+21,Italian Serie A,1065,Como,242058,Moise Kean,4462.3141,142
+21,Italian Serie A,125,Fiorentina,105128,Luca Lezzerini,3607.2746,0
+21,Italian Serie A,125,Fiorentina,51940,David de Gea,4618.528,676
+21,Italian Serie A,125,Fiorentina,243349,Oliver Christensen,4009.9495,0
+21,Italian Serie A,125,Fiorentina,218445,Dodô,4603.6651,135
+21,Italian Serie A,125,Fiorentina,493125,Radu Drăgușin,4412.6202,676
+21,Italian Serie A,125,Fiorentina,421634,Marin Pongracic,3518.7642,176
+21,Italian Serie A,125,Fiorentina,215983,Luca Ranieri,4190.0785,317
+21,Italian Serie A,125,Fiorentina,437860,João Mário,4277.9491,192
+21,Italian Serie A,125,Fiorentina,551483,Álex Jiménez,4924.79,461
+21,Italian Serie A,125,Fiorentina,669473,Valde,4252.9424,386
+21,Italian Serie A,125,Fiorentina,624094,Viery,4300.6437,391
+21,Italian Serie A,125,Fiorentina,515952,Fabiano Parisi,4843.1389,0
+21,Italian Serie A,125,Fiorentina,458059,Marco Brescianini,3132.4765,167
+21,Italian Serie A,125,Fiorentina,606931,Arthur Atta,4430.3496,351
+21,Italian Serie A,125,Fiorentina,536474,Cher Ndour,3879.2792,604
+21,Italian Serie A,125,Fiorentina,433145,Pote,4965.7178,141
+21,Italian Serie A,125,Fiorentina,660728,Christ Inao Oulaï,4215.6194,173
+21,Italian Serie A,125,Fiorentina,226270,Nicolò Fagioli,5101.7582,582
+21,Italian Serie A,125,Fiorentina,486385,Beto,4872.829,190
+21,Italian Serie A,125,Fiorentina,629450,Alieu Njie,3850.9124,393
+21,Italian Serie A,125,Fiorentina,492859,Wilfried Gnonto,4253.9719,211
+21,Italian Serie A,125,Fiorentina,576550,Franco Mastantuono,4518.1042,567
+21,Italian Serie A,125,Fiorentina,524463,Mateo Pellegrino,3942.3103,502
+21,Italian Serie A,2037,Frosinone,153751,Matteo Pisseri,3261.6497,0
+21,Italian Serie A,2037,Frosinone,547908,Lorenzo Palmisani,4513.3537,689
+21,Italian Serie A,2037,Frosinone,544875,Sebastiano Desplanches,3314.1001,0
+21,Italian Serie A,2037,Frosinone,493261,Giorgio Cittadini,4365.4074,487
+21,Italian Serie A,2037,Frosinone,594346,Gabriele Calvani,3876.418,573
+21,Italian Serie A,2037,Frosinone,537503,Wisdom Amey,100.0,33
+21,Italian Serie A,2037,Frosinone,520025,Anthony Oyono,3809.4852,604
+21,Italian Serie A,2037,Frosinone,120002,Kevin Akpoguma,4368.3688,0
+21,Italian Serie A,2037,Frosinone,499207,Ilario Monterisi,3787.7302,368
+21,Italian Serie A,2037,Frosinone,430847,Aleksa Terzic,3797.5392,93
+21,Italian Serie A,2037,Frosinone,591123,Omar Fayed,3863.2619,21
+21,Italian Serie A,2037,Frosinone,588664,Gabriele Bracaglia,3386.4085,627
+21,Italian Serie A,2037,Frosinone,531301,Enzo Tchato,3603.3692,0
+21,Italian Serie A,2037,Frosinone,442112,Ben Kone,3188.2471,0
+21,Italian Serie A,2037,Frosinone,228564,Romano Schmid,4990.5272,566
+21,Italian Serie A,2037,Frosinone,226522,Giacomo Calò,4714.1835,635
+21,Italian Serie A,2037,Frosinone,576530,Matteo Cichella,2800.8024,161
+21,Italian Serie A,2037,Frosinone,210159,Florian Grillitsch,4282.8309,12
+21,Italian Serie A,2037,Frosinone,464965,Anouar El Azzouzi,3909.9541,7
+21,Italian Serie A,2037,Frosinone,550269,Luis Hasa,4581.5943,55
+21,Italian Serie A,2037,Frosinone,588118,Patrizio Masini,4068.5531,578
+21,Italian Serie A,2037,Frosinone,516011,Francesco Gelli,3216.5415,0
+21,Italian Serie A,2037,Frosinone,607330,Farès Ghedjemis,3954.4675,367
+21,Italian Serie A,2037,Frosinone,538734,Antonio Raimondo,3408.6343,605
+21,Italian Serie A,2037,Frosinone,567663,Daniel Bîrligea,2448.3045,29
+21,Italian Serie A,2037,Frosinone,558122,Giorgi Kvernadze,2936.7526,645
+21,Italian Serie A,2037,Frosinone,247099,Alessio Zerbin,3768.6372,145
+21,Italian Serie A,2037,Frosinone,589998,Seydou Fini,2574.3912,225
+21,Italian Serie A,2037,Frosinone,484998,Tomas Bobcek,4613.3296,54
+21,Italian Serie A,990,Genoa,184933,Justin Bijlow,4459.9953,678
+21,Italian Serie A,990,Genoa,195561,Daniele Sommariva,1703.0392,0
+21,Italian Serie A,990,Genoa,453707,Franz Stolz,3893.1602,0
+21,Italian Serie A,990,Genoa,474900,Mario Mitaj,4933.0138,0
+21,Italian Serie A,990,Genoa,198081,Kingsley Ehizibue,3250.0146,235
+21,Italian Serie A,990,Genoa,462026,Leo Ostigard,4944.6587,649
+21,Italian Serie A,990,Genoa,433590,Cody Drameh,4789.0486,0
+21,Italian Serie A,990,Genoa,126488,Stefano Sabelli,3712.6347,61
+21,Italian Serie A,990,Genoa,431026,Johan Vásquez,4417.905,544
+21,Italian Serie A,990,Genoa,624931,Alessandro Marcandalli,4049.5255,599
+21,Italian Serie A,990,Genoa,520217,David Puczka,100.0,146
+21,Italian Serie A,990,Genoa,594234,Sebastian Otoa,3694.1724,158
+21,Italian Serie A,990,Genoa,656992,Mamedi Doucouré,100.0,0
+21,Italian Serie A,990,Genoa,610163,Alex Amorim,3809.1001,138
+21,Italian Serie A,990,Genoa,518908,Tommaso Baldanzi,4303.7616,334
+21,Italian Serie A,990,Genoa,661006,Franz-Ethan Meichtry,3540.8682,66
+21,Italian Serie A,990,Genoa,424044,Hamed Traoré,4594.8564,109
+21,Italian Serie A,990,Genoa,445733,Morten Frendrup,4163.5084,667
+21,Italian Serie A,990,Genoa,613692,Samuel Wiafe,2541.6007,134
+21,Italian Serie A,990,Genoa,560252,Gaël Lafont,100.0,0
+21,Italian Serie A,990,Genoa,488006,Mikael Egill Ellertsson,3395.0681,648
+21,Italian Serie A,990,Genoa,185524,Djibril Sow,3897.6684,327
+21,Italian Serie A,990,Genoa,522479,Vítinha,4095.9658,316
+21,Italian Serie A,990,Genoa,432070,Junior Messias,4273.3785,372
+21,Italian Serie A,990,Genoa,492911,Elias Havel,3209.1626,0
+21,Italian Serie A,990,Genoa,449327,Milutin Osmajic,2370.3649,515
+21,Italian Serie A,990,Genoa,700985,Robinho Júnior,4266.6921,11
+21,Italian Serie A,990,Genoa,450025,Lorenzo Colombo,3952.0803,341
+21,Italian Serie A,990,Genoa,606418,Lorenzo Venturino,4077.2892,0
+21,Italian Serie A,990,Genoa,58928,Stephan El Shaarawy,4337.8398,194
+21,Italian Serie A,127,Internazionale,231188,Josep Martínez,4874.3175,673
+21,Italian Serie A,127,Internazionale,149261,Raffaele Di Gennaro,100.0,0
+21,Italian Serie A,127,Internazionale,151923,Ivan Provedel,4832.2969,0
+21,Italian Serie A,127,Internazionale,97299,John Stones,4629.7146,109
+21,Italian Serie A,127,Internazionale,211975,Manuel Akanji,5041.9474,533
+21,Italian Serie A,127,Internazionale,202675,Benjamin Pavard,4898.8165,223
+21,Italian Serie A,127,Internazionale,230843,Carlos Augusto,5197.657,289
+21,Italian Serie A,127,Internazionale,438261,Yann Bisseck,5130.0333,495
+21,Italian Serie A,127,Internazionale,161919,Federico Dimarco,5774.4471,483
+21,Italian Serie A,127,Internazionale,215977,Alessandro Bastoni,5568.6249,506
+21,Italian Serie A,127,Internazionale,232859,Djed Spence,4868.3579,19
+21,Italian Serie A,127,Internazionale,563722,Aleksandar Stankovic,4142.7228,54
+21,Italian Serie A,127,Internazionale,126440,Piotr Zieliński,5105.6938,449
+21,Italian Serie A,127,Internazionale,581229,Petar Sucic,4109.5003,384
+21,Italian Serie A,127,Internazionale,503696,Andy Diouf,3789.6732,467
+21,Italian Serie A,127,Internazionale,111732,Hakan Çalhanoğlu,6996.335,224
+21,Italian Serie A,127,Internazionale,206915,Curtis Jones,6087.6043,170
+21,Italian Serie A,127,Internazionale,57249,Henrikh Mkhitaryan,4209.111,172
+21,Italian Serie A,127,Internazionale,171384,Nicolò Barella,4836.3677,579
+21,Italian Serie A,127,Internazionale,205880,Marcus Thuram,4528.2255,388
+21,Italian Serie A,127,Internazionale,209737,Lautaro Martínez,4786.8496,376
+21,Italian Serie A,127,Internazionale,478270,Luis Henrique,4382.9904,221
+21,Italian Serie A,127,Internazionale,518531,Ange-Yoan Bonny,4253.7301,153
+21,Italian Serie A,127,Internazionale,577696,Mattia Mosconi,100.0,0
+21,Italian Serie A,127,Internazionale,622413,Matteo Lavelli,100.0,0
+21,Italian Serie A,127,Internazionale,551444,Francesco Pio Esposito,4405.824,430
+21,Italian Serie A,128,Juventus,232904,Kamil Grabara,3843.4438,0
+21,Italian Serie A,128,Juventus,59338,Carlo Pinsoglio,100.0,0
+21,Italian Serie A,128,Juventus,184254,Guglielmo Vicario,4900.4534,672
+21,Italian Serie A,128,Juventus,69752,Neto,4413.9391,0
+21,Italian Serie A,128,Juventus,171435,Zeki Çelik,4450.4882,592
+21,Italian Serie A,128,Juventus,428585,Bremer,4551.0507,680
+21,Italian Serie A,128,Juventus,543612,Federico Gatti,4075.5796,7
+21,Italian Serie A,128,Juventus,235530,Lloyd Kelly,4476.1302,175
+21,Italian Serie A,128,Juventus,466041,Pierre Kalulu,4934.3453,680
+21,Italian Serie A,128,Juventus,515759,Andrea Cambiaso,4214.3968,90
+21,Italian Serie A,128,Juventus,150710,Daniele Rugani,3939.0881,0
+21,Italian Serie A,128,Juventus,217532,Jhon Lucumí,4313.7658,509
+21,Italian Serie A,128,Juventus,486797,Juan Cabal,4711.847,0
+21,Italian Serie A,128,Juventus,171387,Manuel Locatelli,6117.4869,300
+21,Italian Serie A,128,Juventus,204644,Teun Koopmeiners,4323.3488,164
+21,Italian Serie A,128,Juventus,230046,Douglas Luiz,4747.9939,602
+21,Italian Serie A,128,Juventus,242887,Kephren Thuram,4597.9663,0
+21,Italian Serie A,128,Juventus,241519,Weston McKennie,3381.5444,330
+21,Italian Serie A,128,Juventus,482442,Pape Matar Sarr,5066.5731,255
+21,Italian Serie A,128,Juventus,465630,Francisco Conceição,5695.611,448
+21,Italian Serie A,128,Juventus,247693,Randal Kolo Muani,3294.5286,675
+21,Italian Serie A,128,Juventus,547103,Kenan Yıldız,5568.1644,72
+21,Italian Serie A,128,Juventus,431128,Edon Zhegrova,4915.7539,169
+21,Italian Serie A,128,Juventus,135365,Jérémie Boga,4734.7125,129
+21,Italian Serie A,128,Juventus,103076,Arkadiusz Milik,4029.8853,0
+21,Italian Serie A,128,Juventus,593271,Kerim Alajbegovic,4031.7955,335
+21,Italian Serie A,128,Juventus,606408,Jeff Ekhator,3414.4052,0
+21,Italian Serie A,128,Juventus,470313,Nick Woltemade,4405.3239,145
+21,Italian Serie A,128,Juventus,231004,Nico González,4094.0424,367
+21,Italian Serie A,128,Juventus,516244,Justin Oboavwoduo,3241.5888,6
+21,Italian Serie A,129,Lazio,436416,Christos Mandas,5129.1169,683
+21,Italian Serie A,129,Lazio,596827,Edoardo Motta,3506.8442,0
+21,Italian Serie A,129,Lazio,484471,Alessio Furlanetto,1213.2617,0
+21,Italian Serie A,129,Lazio,428393,Diogo Leite,4990.131,52
+21,Italian Serie A,129,Lazio,215981,Luca Pellegrini,4293.526,0
+21,Italian Serie A,129,Lazio,216257,Danilho Doekhi,4734.5122,355
+21,Italian Serie A,129,Lazio,556998,Romano Floriani Mussolini,2852.3961,622
+21,Italian Serie A,129,Lazio,437626,Nuno Tavares,5793.9754,538
+21,Italian Serie A,129,Lazio,208380,Alfonso Pedraza,3803.4518,158
+21,Italian Serie A,129,Lazio,497891,Oliver Provstgaard,4377.8169,649
+21,Italian Serie A,129,Lazio,240992,Josip Sutalo,4484.8333,309
+21,Italian Serie A,129,Lazio,612806,Filipe Bordon,2906.4168,0
+21,Italian Serie A,129,Lazio,169107,Adam Marusic,4144.8578,18
+21,Italian Serie A,129,Lazio,450024,Nicolò Rovella,4807.131,137
+21,Italian Serie A,129,Lazio,215814,Fisayo Dele-Bashiru,3172.8731,117
+21,Italian Serie A,129,Lazio,157008,Mattia Zaccagni,4672.3455,663
+21,Italian Serie A,129,Lazio,235453,Davide Frattesi,3889.1672,575
+21,Italian Serie A,129,Lazio,585579,Reda Belahyane,3721.7696,545
+21,Italian Serie A,129,Lazio,441278,Kenneth Taylor,3827.725,621
+21,Italian Serie A,129,Lazio,609683,Adrian Przyborek,2764.1952,0
+21,Italian Serie A,129,Lazio,156323,Manuel Lazzari,3772.0622,58
+21,Italian Serie A,129,Lazio,130963,Danilo Cataldi,3900.2516,0
+21,Italian Serie A,129,Lazio,216040,Andrea Pinamonti,3937.8197,169
+21,Italian Serie A,129,Lazio,449896,Gustav Isaksen,4720.4106,360
+21,Italian Serie A,129,Lazio,544865,Tijjani Noslin,3728.6017,347
+21,Italian Serie A,129,Lazio,466149,Matteo Cancellieri,3888.7382,314
+21,Italian Serie A,129,Lazio,215147,Albert Gudmundsson,3646.5684,52
+21,Italian Serie A,130,Lecce,155022,Marco Bleve,3911.9564,0
+21,Italian Serie A,130,Lecce,126486,Wladimiro Falcone,4382.7663,675
+21,Italian Serie A,130,Lecce,607395,Ali Dembélé,3714.8907,0
+21,Italian Serie A,130,Lecce,246265,Corrie Ndaba,3739.0743,146
+21,Italian Serie A,130,Lecce,520242,Kialonda Gaspar,4387.6014,449
+21,Italian Serie A,130,Lecce,514410,Jamil Siebert,3666.0065,524
+21,Italian Serie A,130,Lecce,503566,Danilo Veiga,3913.3164,675
+21,Italian Serie A,130,Lecce,587293,Gaby Jean,3701.0434,0
+21,Italian Serie A,130,Lecce,462484,Antonino Gallo,4449.1181,528
+21,Italian Serie A,130,Lecce,629245,Elijah Scott,100.0,0
+21,Italian Serie A,130,Lecce,647210,Tiago Gabriel,4727.8612,455
+21,Italian Serie A,130,Lecce,546761,Sadik Fofana,2296.495,0
+21,Italian Serie A,130,Lecce,550922,Medon Berisha,4816.4592,15
+21,Italian Serie A,130,Lecce,232066,Youssef Maleh,3458.7721,434
+21,Italian Serie A,130,Lecce,491445,Omri Gandelman,3244.2902,19
+21,Italian Serie A,130,Lecce,430848,Ivan Ilic,3999.5424,264
+21,Italian Serie A,130,Lecce,551214,Olaf Gorter,988.0014,111
+21,Italian Serie A,130,Lecce,215047,Lassana Coulibaly,3244.3112,620
+21,Italian Serie A,130,Lecce,545711,Mohamed Kaba,4259.5572,87
+21,Italian Serie A,130,Lecce,566980,Oumar Ngom,3902.5028,426
+21,Italian Serie A,130,Lecce,560293,Amar Fatah,3685.0379,271
+21,Italian Serie A,130,Lecce,509685,Nikola Stulic,3478.1726,281
+21,Italian Serie A,130,Lecce,477240,Konan N’Dri,3569.3653,331
+21,Italian Serie A,130,Lecce,598675,Paco Esteban,689.4521,156
+21,Italian Serie A,130,Lecce,629393,Divine Onyemachi,4477.5148,0
+21,Italian Serie A,130,Lecce,482466,Santiago Pierotti,3619.9976,471
+21,Italian Serie A,130,Lecce,242894,Willem Geubbels,3714.238,237
+21,Italian Serie A,130,Lecce,515677,Joel Monteiro,2876.8225,241
+21,Italian Serie A,120,Milan,79583,Pietro Terracciano,4705.2852,0
+21,Italian Serie A,120,Milan,129487,Mike Maignan,5174.7636,679
+21,Italian Serie A,120,Milan,204214,Pervis Estupiñán,4922.675,367
+21,Italian Serie A,120,Milan,248881,Koni De Winter,4199.9418,659
+21,Italian Serie A,120,Milan,662133,Sankhoun Diawara,4082.4708,0
+21,Italian Serie A,120,Milan,194794,Fikayo Tomori,4411.3286,11
+21,Italian Serie A,120,Milan,487606,Strahinja Pavlović,5358.792,679
+21,Italian Serie A,120,Milan,586248,Davide Bartesaghi,4525.1518,136
+21,Italian Serie A,120,Milan,466064,Mario Gila,5162.9838,634
+21,Italian Serie A,120,Milan,508625,Filippo Terracciano,4500.7872,8
+21,Italian Serie A,120,Milan,215979,Matteo Gabbia,3802.1228,44
+21,Italian Serie A,120,Milan,126187,Ruben Loftus-Cheek,3725.0793,246
+21,Italian Serie A,120,Milan,176413,Christian Pulisic,5158.873,280
+21,Italian Serie A,120,Milan,120743,Adrien Rabiot,4502.6228,525
+21,Italian Serie A,120,Milan,37055,Luka Modrić,5896.7284,450
+21,Italian Serie A,120,Milan,631119,Christian Comotto,3173.5234,0
+21,Italian Serie A,120,Milan,508855,Ardon Jashari,4510.4021,127
+21,Italian Serie A,120,Milan,578315,Alphadjo Cissè,3657.9323,259
+21,Italian Serie A,120,Milan,244847,Yunus Musah,3568.4151,518
+21,Italian Serie A,120,Milan,449980,Gonçalo Ramos,4439.5831,669
+21,Italian Serie A,120,Milan,503301,Omari Hutchinson,4920.7397,69
+21,Italian Serie A,120,Milan,218328,Samuel Chukwueze,4596.9885,557
+21,Italian Serie A,120,Milan,491011,Diego Moreira,4779.554,335
+21,Italian Serie A,120,Milan,437746,Alexis Saelemaekers,4905.5372,195
+21,Italian Serie A,120,Milan,633952,Francesco Camarda,3414.0787,15
+21,Italian Serie A,742,Monza,501567,Noel Törnqvist,3762.8017,287
+21,Italian Serie A,742,Monza,243837,Demba Thiam,4408.728,290
+21,Italian Serie A,742,Monza,570983,Saba Goglichidze,3362.911,153
+21,Italian Serie A,742,Monza,629287,Lorenzo Lucchesi,3004.9731,476
+21,Italian Serie A,742,Monza,609659,Jan Ziolkowski,3467.2986,0
+21,Italian Serie A,742,Monza,614416,Yvan Maye,100.0,66
+21,Italian Serie A,742,Monza,235001,Valentin Antov,4840.0013,0
+21,Italian Serie A,742,Monza,176490,Ricardo Mangas,3640.1404,558
+21,Italian Serie A,742,Monza,241711,Samuele Birindelli,3422.0598,657
+21,Italian Serie A,742,Monza,578303,Adam Bakoune,3434.7632,210
+21,Italian Serie A,742,Monza,501395,Andrea Carboni,4302.905,608
+21,Italian Serie A,742,Monza,654936,Eddy Kouadio,3718.4471,644
+21,Italian Serie A,742,Monza,640813,Foe Ondoa,2003.6848,332
+21,Italian Serie A,742,Monza,621432,Ebenezer Akinsanmiro,3866.5259,457
+21,Italian Serie A,742,Monza,601201,Leonardo Colombo,2692.4336,33
+21,Italian Serie A,742,Monza,224336,Idrissa Touré,4644.6162,0
+21,Italian Serie A,742,Monza,449739,Andrea Colpani,4239.051,292
+21,Italian Serie A,742,Monza,432105,Matteo Pessina,4196.0902,0
+21,Italian Serie A,742,Monza,598561,Mathis Mout,3072.9984,166
+21,Italian Serie A,742,Monza,247050,Michael Folorunsho,2824.4639,392
+21,Italian Serie A,742,Monza,561812,Gustavo Varela,3509.6756,530
+21,Italian Serie A,742,Monza,209353,Patrick Cutrone,3489.2311,220
+21,Italian Serie A,742,Monza,487828,Omari Forson,4249.5214,117
+21,Italian Serie A,742,Monza,465199,Cyril Ngonge,3817.337,36
+21,Italian Serie A,742,Monza,156708,Keita,3527.5195,0
+21,Italian Serie A,742,Monza,467143,Exequiel Zeballos,3356.9368,77
+21,Italian Serie A,742,Monza,169080,Patrick Ciurria,3211.5918,0
+21,Italian Serie A,742,Monza,495024,Jay Robinson,4173.866,330
+21,Italian Serie A,742,Monza,225452,Dany Mota,3744.2653,228
+21,Italian Serie A,742,Monza,605413,Kevin Martins,3782.2701,0
+21,Italian Serie A,459,Napoli,171366,Alex Meret,4878.6908,489
+21,Italian Serie A,459,Napoli,177880,Nikita Contini,100.0,0
+21,Italian Serie A,459,Napoli,193773,Vanja Milinkovic-Savic,5156.6908,194
+21,Italian Serie A,459,Napoli,587833,Costantino Favasuli,3334.4211,72
+21,Italian Serie A,459,Napoli,247359,Alessandro Buongiorno,4445.5215,0
+21,Italian Serie A,459,Napoli,242880,Benoît Badiashile,4755.734,209
+21,Italian Serie A,459,Napoli,165196,Amir Rrahmani,5370.0013,684
+21,Italian Serie A,459,Napoli,488040,Rafa Marín,4542.3687,572
+21,Italian Serie A,459,Napoli,214966,Mathías Olivera,5400.9595,189
+21,Italian Serie A,459,Napoli,93661,Giovanni Di Lorenzo,5238.8115,684
+21,Italian Serie A,459,Napoli,433521,Sam Beukema,4683.8586,65
+21,Italian Serie A,459,Napoli,629364,Luca Marianucci,4450.5248,0
+21,Italian Serie A,459,Napoli,84161,Leonardo Spinazzola,4137.8084,501
+21,Italian Serie A,459,Napoli,243568,Billy Gilmour,4813.8236,291
+21,Italian Serie A,459,Napoli,195851,Scott McTominay,5153.9801,285
+21,Italian Serie A,459,Napoli,61366,Kevin De Bruyne,5849.3686,428
+21,Italian Serie A,459,Napoli,563809,Antonio Vergara,3728.5186,142
+21,Italian Serie A,459,Napoli,101820,Stanislav Lobotka,4049.1641,637
+21,Italian Serie A,459,Napoli,203325,Frank Anguissa,4415.9935,257
+21,Italian Serie A,459,Napoli,235887,David Neres,4224.274,150
+21,Italian Serie A,459,Napoli,497894,Rasmus Højlund,3280.8923,476
+21,Italian Serie A,459,Napoli,469130,Lorenzo Lucca,3525.7572,207
+21,Italian Serie A,459,Napoli,153776,Matteo Politano,4898.6679,399
+21,Italian Serie A,459,Napoli,576812,Giovane,4397.2364,79
+21,Italian Serie A,459,Napoli,539366,Alisson Santos,4732.1109,231
+21,Italian Serie A,459,Napoli,421002,Noa Lang,4696.702,270
+21,Italian Serie A,131,Parma,223467,Simone Ghidotti,3440.9416,0
+21,Italian Serie A,131,Parma,551128,Giovanni Daffara,3045.0507,0
+21,Italian Serie A,131,Parma,488616,Edoardo Corvi,5083.3509,678
+21,Italian Serie A,131,Parma,484743,Niakhate Ndiaye,4217.5355,98
+21,Italian Serie A,131,Parma,462487,Lautaro Valenti,3574.2259,49
+21,Italian Serie A,131,Parma,430529,Emanuele Valeri,3666.2858,678
+21,Italian Serie A,131,Parma,449321,Enrico Delprato,4279.6812,678
+21,Italian Serie A,131,Parma,678583,Sascha Britschgi,3045.544,348
+21,Italian Serie A,131,Parma,505185,Franco Carboni,3048.0588,79
+21,Italian Serie A,131,Parma,165659,Diego Carlos,3787.8114,366
+21,Italian Serie A,131,Parma,626942,Mariano Troilo,3582.5356,667
+21,Italian Serie A,131,Parma,577976,Dominik Drobnic,3638.3028,247
+21,Italian Serie A,131,Parma,209208,Vincent Sierro,3758.7554,261
+21,Italian Serie A,131,Parma,541690,Benja Cremaschi,3391.4725,45
+21,Italian Serie A,131,Parma,449926,Adrián Bernabé,5747.2381,293
+21,Italian Serie A,131,Parma,534913,Mandela Keita,4059.6714,657
+21,Italian Serie A,131,Parma,575886,Christian Ordoñez,2639.3881,241
+21,Italian Serie A,131,Parma,437784,Hans Nicolussi Caviglia,4348.0817,0
+21,Italian Serie A,131,Parma,604265,Abdou-Salam Konate,100.0,102
+21,Italian Serie A,131,Parma,511444,Giovanni Fabbian,3592.5731,200
+21,Italian Serie A,131,Parma,633419,Ousmane Diallo,1187.314,20
+21,Italian Serie A,131,Parma,482766,David Romero,3401.0273,306
+21,Italian Serie A,131,Parma,248755,Pontus Almqvist,4150.7272,114
+21,Italian Serie A,131,Parma,476489,El Bilal Touré,3653.5479,551
+21,Italian Serie A,131,Parma,521472,Matija Frigan,3228.6155,121
+21,Italian Serie A,131,Parma,617559,Nesta Elphege,3273.7011,194
+21,Italian Serie A,131,Parma,659246,Thomás De Martis,100.0,0
+21,Italian Serie A,131,Parma,631127,Simone Lontani,4326.3626,414
+21,Italian Serie A,121,Roma,223752,Devis Vásquez,4307.86,0
+21,Italian Serie A,121,Roma,156683,Pierluigi Gollini,4024.804,193
+21,Italian Serie A,121,Roma,228531,Mile Svilar,5085.6374,481
+21,Italian Serie A,121,Roma,466002,Devyne Rensch,4518.8931,145
+21,Italian Serie A,121,Roma,570164,Konstantinos Koulierakis,4733.2764,100
+21,Italian Serie A,121,Roma,208553,Evan Ndicka,4144.1954,388
+21,Italian Serie A,121,Roma,221586,Nahuel Molina,4118.0804,319
+21,Italian Serie A,121,Roma,213431,Mario Hermoso,4420.8283,536
+21,Italian Serie A,121,Roma,198374,Gianluca Mancini,4280.072,512
+21,Italian Serie A,121,Roma,446682,Leonardo Balerdi,4886.8511,327
+21,Italian Serie A,121,Roma,563663,Wesley,4940.9135,465
+21,Italian Serie A,121,Roma,657750,Emanuele Lulli,4190.2475,421
+21,Italian Serie A,121,Roma,550093,Daniele Ghilardi,4371.1948,166
+21,Italian Serie A,121,Roma,109511,Bryan Cristante,4634.7705,449
+21,Italian Serie A,121,Roma,184441,Lorenzo Pellegrini,4681.0771,77
+21,Italian Serie A,121,Roma,82428,Marten de Roon,4608.4328,236
+21,Italian Serie A,121,Roma,475767,Manu Koné,4354.9564,432
+21,Italian Serie A,121,Roma,614866,Niccolò Pisilli,4051.9952,268
+21,Italian Serie A,121,Roma,593207,Rodrigo Mora,4381.2778,246
+21,Italian Serie A,121,Roma,536690,Santiago Castro,3775.8154,221
+21,Italian Serie A,121,Roma,204646,Donyell Malen,4954.9415,409
+21,Italian Serie A,121,Roma,511505,Matías Soulé,5207.2663,445
+21,Italian Serie A,121,Roma,120638,Paulo Dybala,5887.2115,515
+21,Italian Serie A,121,Roma,697465,Antonio Arena,100.0,0
+21,Italian Serie A,2182,Sassuolo,223540,Giacomo Satalino,3639.9966,0
+21,Italian Serie A,2182,Sassuolo,232917,Arijanet Murić,4748.4364,681
+21,Italian Serie A,2182,Sassuolo,433128,Stefano Turati,4152.2185,0
+21,Italian Serie A,2182,Sassuolo,487997,Josh Doig,3790.1129,603
+21,Italian Serie A,2182,Sassuolo,482975,Fali Candé,3885.8485,0
+21,Italian Serie A,2182,Sassuolo,429187,Sebastian Walukiewicz,4131.9652,0
+21,Italian Serie A,2182,Sassuolo,173271,Duje Caleta-Car,4514.5943,307
+21,Italian Serie A,2182,Sassuolo,519635,Fedde Leysen,3916.8283,436
+21,Italian Serie A,2182,Sassuolo,248882,Ignace Van der Brempt,4239.8473,180
+21,Italian Serie A,2182,Sassuolo,449722,Jay Idzes,3601.874,277
+21,Italian Serie A,2182,Sassuolo,219252,Cas Odenthal,3270.6104,266
+21,Italian Serie A,2182,Sassuolo,479845,Yeferson Paz,2467.3102,0
+21,Italian Serie A,2182,Sassuolo,500047,Rafael Obrador,3599.7223,77
+21,Italian Serie A,2182,Sassuolo,565986,Edoardo Pieragnolo,2663.5936,0
+21,Italian Serie A,2182,Sassuolo,558973,Cristian Volpato,4558.3063,201
+21,Italian Serie A,2182,Sassuolo,485264,Andrea Ghion,3907.3922,15
+21,Italian Serie A,2182,Sassuolo,430724,Daniel Boloca,4226.8985,0
+21,Italian Serie A,2182,Sassuolo,585201,Vasilije Adzic,4085.7748,303
+21,Italian Serie A,2182,Sassuolo,62398,Nemanja Matić,3871.0634,563
+21,Italian Serie A,2182,Sassuolo,578990,Luca Lipani,3642.023,198
+21,Italian Serie A,2182,Sassuolo,445043,Kristian Thorstvedt,4172.5788,332
+21,Italian Serie A,2182,Sassuolo,704987,Simone Cinquegrano,3943.0208,500
+21,Italian Serie A,2182,Sassuolo,634416,Darryl Bakola,4346.3797,513
+21,Italian Serie A,2182,Sassuolo,588753,Ibrahim Sulemana,3806.1421,35
+21,Italian Serie A,2182,Sassuolo,547658,Ismaël Koné,3974.2967,0
+21,Italian Serie A,2182,Sassuolo,470692,Kieron Bowie,3301.426,388
+21,Italian Serie A,2182,Sassuolo,116796,Domenico Berardi,4490.7211,425
+21,Italian Serie A,2182,Sassuolo,669708,Gabriel Kulla,100.0,7
+21,Italian Serie A,2182,Sassuolo,508870,Laurs Skjellerup,2732.9124,13
+21,Italian Serie A,2182,Sassuolo,561201,Benja Domínguez,3694.6745,132
+21,Italian Serie A,2182,Sassuolo,449431,Armand Laurienté,4403.1589,669
+21,Italian Serie A,2182,Sassuolo,221800,Nicholas Pierini,3474.0887,0
+21,Italian Serie A,2182,Sassuolo,465661,Sebastiano Esposito,4608.7704,278
+21,Italian Serie A,135,Torino,201595,Lucas Perri,4185.9821,484
+21,Italian Serie A,135,Torino,596959,Diego Mascardi,3061.0278,191
+21,Italian Serie A,135,Torino,425703,Franco Israel,3988.0155,0
+21,Italian Serie A,135,Torino,243571,Nathan Patterson,3710.772,88
+21,Italian Serie A,135,Torino,88432,Cristiano Biraghi,4698.1026,0
+21,Italian Serie A,135,Torino,220327,Eray Cömert,3828.2175,334
+21,Italian Serie A,135,Torino,69305,Ricardo Rodríguez,3984.7301,69
+21,Italian Serie A,135,Torino,628413,Pietro Comuzzo,4212.3631,544
+21,Italian Serie A,135,Torino,451565,Saúl Coco,3861.3865,617
+21,Italian Serie A,135,Torino,602122,Niccolò Fortini,4442.369,281
+21,Italian Serie A,135,Torino,229912,Ardian Ismajli,4286.1254,423
+21,Italian Serie A,135,Torino,531602,Rafik Belghali,4173.8164,282
+21,Italian Serie A,135,Torino,551286,Emirhan İlkhan,4577.4879,115
+21,Italian Serie A,135,Torino,182514,Rolando Mandragora,4519.7472,440
+21,Italian Serie A,135,Torino,180151,Nikola Vlašić,4144.4129,572
+21,Italian Serie A,135,Torino,465628,Gaetano Oristanio,4541.8107,82
+21,Italian Serie A,135,Torino,437911,Daniel Bragança,4227.5731,295
+21,Italian Serie A,135,Torino,505187,Cesare Casadei,4690.6285,90
+21,Italian Serie A,135,Torino,492771,Kian Fitz-Jim,3670.4226,407
+21,Italian Serie A,135,Torino,561003,Gvidas Gineitis,4219.4338,333
+21,Italian Serie A,135,Torino,643622,Alessio Cacciamani,3042.0856,579
+21,Italian Serie A,135,Torino,219263,Zakaria Aboukhlal,4138.1194,56
+21,Italian Serie A,135,Torino,209335,Pietro Pellegri,3227.2233,0
+21,Italian Serie A,135,Torino,235740,Sandro Kulenović,3557.0978,135
+21,Italian Serie A,135,Torino,166016,Giovanni Simeone,4186.1355,544
+21,Italian Serie A,135,Torino,200439,Ché Adams,3620.6388,337
+21,Italian Serie A,135,Torino,103086,Duván Zapata,4286.6662,35
+21,Italian Serie A,136,Udinese,492443,Maduka Okoye,4394.5568,675
+21,Italian Serie A,136,Udinese,235806,Bartosz Mrozek,3906.7222,0
+21,Italian Serie A,136,Udinese,18377,Daniele Padelli,2533.2503,0
+21,Italian Serie A,136,Udinese,50188,David Alaba,4102.768,70
+21,Italian Serie A,136,Udinese,171099,Hassane Kamara,4148.2847,589
+21,Italian Serie A,136,Udinese,539223,Nicolò Bertola,3756.082,103
+21,Italian Serie A,136,Udinese,491266,James Abankwah,3474.2726,524
+21,Italian Serie A,136,Udinese,647151,Matteo Palma,4280.5686,96
+21,Italian Serie A,136,Udinese,212667,Mërgim Vojvoda,4266.1166,621
+21,Italian Serie A,136,Udinese,85624,Christian Kabasele,3714.1689,228
+21,Italian Serie A,136,Udinese,432649,Oumar Solet,5665.0314,423
+21,Italian Serie A,136,Udinese,444251,Alessandro Zanoli,3788.3638,52
+21,Italian Serie A,136,Udinese,208554,Enzo Ebosse,3996.3479,570
+21,Italian Serie A,136,Udinese,191794,Sandi Lovrić,4338.1083,14
+21,Italian Serie A,136,Udinese,245018,Oier Zarraga,3529.4893,179
+21,Italian Serie A,136,Udinese,160602,Jesper Karlström,2953.389,675
+21,Italian Serie A,136,Udinese,245414,Nicolò Zaniolo,4097.4832,138
+21,Italian Serie A,136,Udinese,614790,Juan Arizala,2573.5042,71
+21,Italian Serie A,136,Udinese,219155,Jakub Piotrowski,4028.3241,198
+21,Italian Serie A,136,Udinese,240990,Giorgi Chakvetadze,4320.0604,231
+21,Italian Serie A,136,Udinese,220238,Jurgen Ekkelenkamp,3602.5404,650
+21,Italian Serie A,136,Udinese,568793,Lennon Miller,4073.2253,275
+21,Italian Serie A,136,Udinese,619506,Unai Gómez,3577.076,323
+21,Italian Serie A,136,Udinese,632811,Idrissa Gueye,3647.272,191
+21,Italian Serie A,136,Udinese,221239,Keinan Davis,4433.828,384
+21,Italian Serie A,136,Udinese,210464,Vakoun Bayo,3265.2676,111
+21,Italian Serie A,136,Udinese,620478,Lazar Jovanovic,3670.1644,23
+21,Italian Serie A,137,Venezia,465626,Filip Stankovic,4354.3922,677
+21,Italian Serie A,137,Venezia,81440,Matteo Grandi,2916.9447,0
+21,Italian Serie A,137,Venezia,156245,Lorenzo Montipò,4085.1455,0
+21,Italian Serie A,137,Venezia,622127,Matías Moreno,3798.8077,344
+21,Italian Serie A,137,Venezia,585392,Joël Schingtienne,3963.2034,519
+21,Italian Serie A,137,Venezia,240996,Bartol Franjic,4212.8352,143
+21,Italian Serie A,137,Venezia,148435,Ridgeciano Haps,3275.7631,347
+21,Italian Serie A,137,Venezia,222629,Thierry Correia,4133.6731,204
+21,Italian Serie A,137,Venezia,91990,Juan Jesus,3829.4318,311
+21,Italian Serie A,137,Venezia,654712,Rufai Mohammed,3639.0823,0
+21,Italian Serie A,137,Venezia,477386,Armel Bella-Kotchap,4113.828,209
+21,Italian Serie A,137,Venezia,588403,Antoine Hainaut,4132.8187,668
+21,Italian Serie A,137,Venezia,513537,Richie Sagrado,2879.6101,269
+21,Italian Serie A,137,Venezia,552173,Redouane Halhal,3775.1686,343
+21,Italian Serie A,137,Venezia,218383,Marin Šverko,3704.1422,0
+21,Italian Serie A,137,Venezia,428237,Pasquale Mazzocchi,3625.2489,23
+21,Italian Serie A,137,Venezia,712678,Ale Gomes,2690.3863,0
+21,Italian Serie A,137,Venezia,427168,Gianluca Busio,4098.8886,339
+21,Italian Serie A,137,Venezia,617693,Lamine Fanne,3022.3026,32
+21,Italian Serie A,137,Venezia,449790,Simon Sohm,3574.6089,424
+21,Italian Serie A,137,Venezia,449122,Thórir Jóhann Helgason,3511.579,161
+21,Italian Serie A,137,Venezia,212851,Toma Bašić,3706.0595,313
+21,Italian Serie A,137,Venezia,628209,Matteo Dagasso,3656.6304,24
+21,Italian Serie A,137,Venezia,116056,Alfred Duncan,3669.1045,0
+21,Italian Serie A,137,Venezia,703653,Lorenzo Berardi,2361.904,0
+21,Italian Serie A,137,Venezia,487989,Simone Panada,3078.1734,0
+21,Italian Serie A,137,Venezia,241865,Kike Pérez,4295.9798,638
+21,Italian Serie A,137,Venezia,619822,Toni Fernández,478.2627,73
+21,Italian Serie A,137,Venezia,543173,Albion Rrahmani,2825.4743,131
+21,Italian Serie A,137,Venezia,465614,Andrea Adorante,3422.2633,0
+21,Italian Serie A,137,Venezia,241243,John Yeboah,4920.7531,560
+21,Italian Serie A,137,Venezia,428364,Lion Lauberbach,3410.8925,67
+21,Italian Serie A,137,Venezia,484640,Akor Adams,3494.3898,618
+21,Italian Serie A,137,Venezia,639018,Kornel Lisman,2813.5601,0
+22,Bundesliga,1772,Augsburg,218361,Finn Dahmen,4524.1389,593
+22,Bundesliga,1772,Augsburg,511251,Nediljko Labrovic,3521.5371,0
+22,Bundesliga,1772,Augsburg,585070,Calvin Brackelmann,4464.115,566
+22,Bundesliga,1772,Augsburg,465524,Chrislain Matsima,4703.8181,593
+22,Bundesliga,1772,Augsburg,93683,Jeffrey Gouweleeuw,4458.7404,96
+22,Bundesliga,1772,Augsburg,183364,Seol Young-Woo,4257.9351,157
+22,Bundesliga,1772,Augsburg,519073,Hennes Behrens,3725.5666,593
+22,Bundesliga,1772,Augsburg,192849,Marius Wolf,3942.6863,370
+22,Bundesliga,1772,Augsburg,632880,Juma Bah,4319.443,139
+22,Bundesliga,1772,Augsburg,547187,Noahkai Banks,4705.0134,384
+22,Bundesliga,1772,Augsburg,437757,Han-Noah Massengo,3871.6051,538
+22,Bundesliga,1772,Augsburg,558681,Sima Suso,3537.1058,0
+22,Bundesliga,1772,Augsburg,550661,Mert Kömür,4031.385,171
+22,Bundesliga,1772,Augsburg,241238,Yannik Keitel,3128.4608,66
+22,Bundesliga,1772,Augsburg,515227,Tim Breithaupt,3606.7258,0
+22,Bundesliga,1772,Augsburg,513033,Robin Fellhauer,4080.1037,500
+22,Bundesliga,1772,Augsburg,218357,Alexis Claude-Maurice,4567.0287,114
+22,Bundesliga,1772,Augsburg,505201,Arijon Ibrahimovic,4643.3671,288
+22,Bundesliga,1772,Augsburg,513432,Anton Kade,4402.9128,184
+22,Bundesliga,1772,Augsburg,449787,Fabian Rieder,3962.4452,582
+22,Bundesliga,1772,Augsburg,627781,Tim Schnitzer,2514.5527,0
+22,Bundesliga,1772,Augsburg,650151,Loris Husic,2442.4238,0
+22,Bundesliga,1772,Augsburg,551232,Rodrigo Ribeiro,3596.838,219
+22,Bundesliga,1772,Augsburg,62480,Michael Gregoritsch,4165.9766,366
+22,Bundesliga,1772,Augsburg,169141,Steve Mounié,4298.694,0
+22,Bundesliga,1772,Augsburg,625805,Faik Sakar,2348.2762,0
+22,Bundesliga,1772,Augsburg,679396,Uchenna Ogundu,3677.6203,0
+22,Bundesliga,164,Bayer 04 Leverkusen,118342,Mark Flekken,4437.2541,583
+22,Bundesliga,164,Bayer 04 Leverkusen,100891,Janis Blaswich,4647.265,0
+22,Bundesliga,164,Bayer 04 Leverkusen,120136,Niklas Lomb,3318.3378,0
+22,Bundesliga,164,Bayer 04 Leverkusen,224868,Facundo Medina,5003.8329,493
+22,Bundesliga,164,Bayer 04 Leverkusen,248498,Miguel Gutiérrez,4462.243,572
+22,Bundesliga,164,Bayer 04 Leverkusen,441428,Jarell Quansah,5059.7126,493
+22,Bundesliga,164,Bayer 04 Leverkusen,500267,Loïc Badé,5383.8633,79
+22,Bundesliga,164,Bayer 04 Leverkusen,424969,Edmond Tapsoba,5091.8097,583
+22,Bundesliga,164,Bayer 04 Leverkusen,587477,Tim Oermann,3513.396,0
+22,Bundesliga,164,Bayer 04 Leverkusen,107593,Lucas Vázquez,4329.4507,82
+22,Bundesliga,164,Bayer 04 Leverkusen,503720,Guela Doué,5599.8278,33
+22,Bundesliga,164,Bayer 04 Leverkusen,481237,Ezequiel Fernández,4453.8808,390
+22,Bundesliga,164,Bayer 04 Leverkusen,118876,Jonas Hofmann,3531.8291,53
+22,Bundesliga,164,Bayer 04 Leverkusen,147488,Robert Andrich,3748.6063,143
+22,Bundesliga,164,Bayer 04 Leverkusen,466006,Malik Tillman,4524.4225,196
+22,Bundesliga,164,Bayer 04 Leverkusen,657166,Kennet Eichhorn,3191.5809,0
+22,Bundesliga,164,Bayer 04 Leverkusen,178871,Aleix García,6030.4922,570
+22,Bundesliga,164,Bayer 04 Leverkusen,570052,Ibrahim Maza,4753.2619,544
+22,Bundesliga,164,Bayer 04 Leverkusen,648252,Montrell Culbreath,2829.5613,0
+22,Bundesliga,164,Bayer 04 Leverkusen,551191,Afonso Moreira,4651.6928,496
+22,Bundesliga,164,Bayer 04 Leverkusen,232176,Martin Terrier,3894.3405,50
+22,Bundesliga,164,Bayer 04 Leverkusen,196680,Patrik Schick,4804.4204,463
+22,Bundesliga,164,Bayer 04 Leverkusen,243557,Moussa Diaby,3606.7436,370
+22,Bundesliga,164,Bayer 04 Leverkusen,479052,Victor Boniface,5258.3856,10
+22,Bundesliga,164,Bayer 04 Leverkusen,203389,Nathan Tella,3958.0363,55
+22,Bundesliga,164,Bayer 04 Leverkusen,588606,Eliesse Ben Seghir,4943.719,0
+22,Bundesliga,164,Bayer 04 Leverkusen,683068,Christian Kofane,3875.1585,148
+22,Bundesliga,156,Bayern München,20388,Manuel Neuer,5288.3896,389
+22,Bundesliga,156,Bayern München,49431,Sven Ulreich,4566.3343,0
+22,Bundesliga,156,Bayern München,494589,Jonas Urbig,4088.4734,193
+22,Bundesliga,156,Bayern München,199661,Dayot Upamecano,5252.667,535
+22,Bundesliga,156,Bayern München,249621,Kim Min-Jae,5888.3354,309
+22,Bundesliga,156,Bayern München,164454,Jonathan Tah,5243.4827,305
+22,Bundesliga,156,Bayern München,515352,Nathaniel Brown,4631.2171,315
+22,Bundesliga,156,Bayern München,225059,Alphonso Davies,5460.2526,386
+22,Bundesliga,156,Bayern München,248811,Hiroki Ito,5004.3996,0
+22,Bundesliga,156,Bayern München,481616,Sacha Boey,4354.2341,16
+22,Bundesliga,156,Bayern München,657171,Cassiano Kiala,2820.533,0
+22,Bundesliga,156,Bayern München,437921,Josip Stanisic,5314.7328,321
+22,Bundesliga,156,Bayern München,165687,Joshua Kimmich,6889.1796,514
+22,Bundesliga,156,Bayern München,519086,Tom Bischof,5431.5693,177
+22,Bundesliga,156,Bayern München,244857,Jamal Musiala,5688.5285,161
+22,Bundesliga,156,Bayern München,443661,Michael Olise,6577.0539,525
+22,Bundesliga,156,Bayern München,109126,Konrad Laimer,4863.0288,252
+22,Bundesliga,156,Bayern München,492963,Ismael Saibari,4570.0963,324
+22,Bundesliga,156,Bayern München,704138,Bara Sapoko Ndiaye,2870.806,0
+22,Bundesliga,156,Bayern München,648440,Lennart Karl,4375.5437,185
+22,Bundesliga,156,Bayern München,515675,Aleksandar Pavlovic,5190.0403,474
+22,Bundesliga,156,Bayern München,614770,David Santos,2883.8727,0
+22,Bundesliga,156,Bayern München,687385,Maycon Cardozo,2463.0434,0
+22,Bundesliga,156,Bayern München,133798,Serge Gnabry,4914.9137,82
+22,Bundesliga,156,Bayern München,78830,Harry Kane,5590.9009,473
+22,Bundesliga,156,Bayern München,244731,Luis Díaz,5206.3423,471
+22,Bundesliga,157,Borussia Dortmund,185513,Gregor Kobel,4632.2827,586
+22,Bundesliga,157,Borussia Dortmund,118361,Patrick Drewes,3654.1036,0
+22,Bundesliga,157,Borussia Dortmund,551383,Silas Ostrzinski,2535.6917,0
+22,Bundesliga,157,Borussia Dortmund,118451,Alexander Meyer,4495.2771,0
+22,Bundesliga,157,Borussia Dortmund,212509,Waldemar Anton,5541.5339,586
+22,Bundesliga,157,Borussia Dortmund,470836,Nico Schlotterbeck,6633.4124,374
+22,Bundesliga,157,Borussia Dortmund,189791,Ramy Bensebaini,5632.2683,28
+22,Bundesliga,157,Borussia Dortmund,592891,Joane Gadou,3642.2526,553
+22,Bundesliga,157,Borussia Dortmund,521052,Daniel Svensson,4374.9132,586
+22,Bundesliga,157,Borussia Dortmund,213783,Julian Ryerson,4614.1639,436
+22,Bundesliga,157,Borussia Dortmund,685487,Kauã Prates,3976.4962,10
+22,Bundesliga,157,Borussia Dortmund,571642,Filippo Mane,3140.3009,52
+22,Bundesliga,157,Borussia Dortmund,631121,Luca Reggiani,3059.2562,33
+22,Bundesliga,157,Borussia Dortmund,519322,Jobe Bellingham,4488.0251,497
+22,Bundesliga,157,Borussia Dortmund,219265,Felix Nmecha,4336.39,448
+22,Bundesliga,157,Borussia Dortmund,478912,Carney Chukwuemeka,4133.6292,28
+22,Bundesliga,157,Borussia Dortmund,499175,Ethan Nwaneri,5340.0492,328
+22,Bundesliga,157,Borussia Dortmund,609068,Konstantinos Karetsas,4161.3753,206
+22,Bundesliga,157,Borussia Dortmund,101338,Marcel Sabitzer,3576.8195,164
+22,Bundesliga,157,Borussia Dortmund,112338,Emre Can,4798.3298,0
+22,Bundesliga,157,Borussia Dortmund,231653,Joey Veerman,6816.5806,226
+22,Bundesliga,157,Borussia Dortmund,653750,Justin Lerma,2640.5943,0
+22,Bundesliga,157,Borussia Dortmund,477510,Giannis Konstantelias,4360.8425,55
+22,Bundesliga,157,Borussia Dortmund,162275,Serhou Guirassy,4906.0332,557
+22,Bundesliga,157,Borussia Dortmund,465859,Maximilian Beier,4023.0,450
+22,Bundesliga,157,Borussia Dortmund,449988,Fábio Silva,4149.0729,189
+22,Bundesliga,157,Borussia Dortmund,636717,Samuele Inácio,2113.7992,2
+22,Bundesliga,157,Borussia Dortmund,609623,Mathis Albert,2243.8939,26
+22,Bundesliga,683,Borussia M'gladbach,215651,Moritz Nicolas,4290.9906,590
+22,Bundesliga,683,Borussia M'gladbach,38055,Tobias Sippel,3548.8388,0
+22,Bundesliga,683,Borussia M'gladbach,510578,Jan Olschowsky,2478.6634,0
+22,Bundesliga,683,Borussia M'gladbach,84955,Daniel Batz,4968.114,0
+22,Bundesliga,683,Borussia M'gladbach,544822,Fabio Chiarodia,3332.4504,97
+22,Bundesliga,683,Borussia M'gladbach,193228,Kevin Diks,4898.6856,590
+22,Bundesliga,683,Borussia M'gladbach,626569,Jan Leszczyński,3040.6755,207
+22,Bundesliga,683,Borussia M'gladbach,210906,Ko Itakura,4027.2495,377
+22,Bundesliga,683,Borussia M'gladbach,209293,Daiki Hashioka,3646.5178,217
+22,Bundesliga,683,Borussia M'gladbach,493326,David Herold,3761.635,140
+22,Bundesliga,683,Borussia M'gladbach,437869,Yukhym Konoplya,3320.8657,0
+22,Bundesliga,683,Borussia M'gladbach,513440,Lukas Ullrich,3304.4511,449
+22,Bundesliga,683,Borussia M'gladbach,427426,Joe Scally,3779.9257,472
+22,Bundesliga,683,Borussia M'gladbach,93293,Kevin Stöger,5338.0879,171
+22,Bundesliga,683,Borussia M'gladbach,543919,Enzo Leopold,4742.5551,0
+22,Bundesliga,683,Borussia M'gladbach,174655,Franck Honorat,4296.1166,252
+22,Bundesliga,683,Borussia M'gladbach,229231,Florian Neuhaus,4543.3717,205
+22,Bundesliga,683,Borussia M'gladbach,452461,Philipp Sander,4739.9409,590
+22,Bundesliga,683,Borussia M'gladbach,510788,Jens Castrop,3896.113,0
+22,Bundesliga,683,Borussia M'gladbach,428234,Robin Hack,4512.2894,257
+22,Bundesliga,683,Borussia M'gladbach,647875,Fritz Fleck,2851.1239,16
+22,Bundesliga,683,Borussia M'gladbach,648805,Mathieu Nguefack,2654.2164,154
+22,Bundesliga,683,Borussia M'gladbach,679296,Wael Mohya,3232.2234,324
+22,Bundesliga,683,Borussia M'gladbach,551048,Hugo Bolin,4242.7586,512
+22,Bundesliga,683,Borussia M'gladbach,567067,Zento Uno,3027.727,109
+22,Bundesliga,683,Borussia M'gladbach,193806,Isac Lidberg,3487.3128,304
+22,Bundesliga,683,Borussia M'gladbach,160201,Tim Kleindienst,4149.4734,228
+22,Bundesliga,683,Borussia M'gladbach,446220,Shuto Machino,3777.9553,137
+22,Bundesliga,683,Borussia M'gladbach,247716,Nicolas Kühn,4166.0557,26
+22,Bundesliga,683,Borussia M'gladbach,655694,Iaia Danfa,3891.9751,15
+22,Bundesliga,159,Eintracht Frankfurt,470306,Noah Atubolu,4312.1564,578
+22,Bundesliga,159,Eintracht Frankfurt,45683,Jens Grahl,2435.1309,0
+22,Bundesliga,159,Eintracht Frankfurt,575549,Kauã Santos,3491.308,0
+22,Bundesliga,159,Eintracht Frankfurt,547216,Elias Baum,3738.5152,385
+22,Bundesliga,159,Eintracht Frankfurt,447547,Lilian Brassier,4928.0809,476
+22,Bundesliga,159,Eintracht Frankfurt,193645,Robin Koch,5054.6572,531
+22,Bundesliga,159,Eintracht Frankfurt,694362,Otávio,3604.328,10
+22,Bundesliga,159,Eintracht Frankfurt,57500,Timothy Chandler,514.7035,30
+22,Bundesliga,159,Eintracht Frankfurt,623214,Keita Kosugi,3574.7096,531
+22,Bundesliga,159,Eintracht Frankfurt,492942,Nnamdi Collins,4645.268,199
+22,Bundesliga,159,Eintracht Frankfurt,700073,Jeremiaha Maluze,2469.4091,198
+22,Bundesliga,159,Eintracht Frankfurt,702842,Julian Etse,1738.4363,0
+22,Bundesliga,159,Eintracht Frankfurt,578611,Oscar Højlund,3610.5905,62
+22,Bundesliga,159,Eintracht Frankfurt,573379,Farès Chaïbi,4378.8126,244
+22,Bundesliga,159,Eintracht Frankfurt,549875,Noël Aséko,2730.16,206
+22,Bundesliga,159,Eintracht Frankfurt,205252,Ritsu Doan,4913.5292,417
+22,Bundesliga,159,Eintracht Frankfurt,503548,Raphael Onyedika,3243.8159,578
+22,Bundesliga,159,Eintracht Frankfurt,69600,Mario Götze,3533.4588,182
+22,Bundesliga,159,Eintracht Frankfurt,649816,Love Arrhov,2319.5134,35
+22,Bundesliga,159,Eintracht Frankfurt,554087,Can Uzun,5192.6356,430
+22,Bundesliga,159,Eintracht Frankfurt,492931,Ansgar Knauff,3867.4975,149
+22,Bundesliga,159,Eintracht Frankfurt,225485,Jonathan Burkardt,4337.2027,512
+22,Bundesliga,159,Eintracht Frankfurt,613801,Younes Ebnoutalib,3362.3332,445
+22,Bundesliga,159,Eintracht Frankfurt,702409,Ayoube Amaimouni-Echghouyab,2886.6873,121
+22,Bundesliga,159,Eintracht Frankfurt,687059,Malik Pimpong,100.0,35
+22,Bundesliga,159,Eintracht Frankfurt,422323,Jessic Ngankam,3111.0801,0
+22,Bundesliga,4071,Elversberg,50668,Frank Lehmann,100.0,0
+22,Bundesliga,4071,Elversberg,545755,Nicolas Kristof,4142.4491,587
+22,Bundesliga,4071,Elversberg,212580,Tim Boss,1749.1412,0
+22,Bundesliga,4071,Elversberg,428442,Nicholas Mickelson,3965.7149,59
+22,Bundesliga,4071,Elversberg,205823,Florian Le Joncour,3909.3915,14
+22,Bundesliga,4071,Elversberg,543907,Lukas Pinckert,3819.1972,587
+22,Bundesliga,4071,Elversberg,493332,Lasse Günther,3946.1712,527
+22,Bundesliga,4071,Elversberg,545635,Luca Sirch,4527.0084,225
+22,Bundesliga,4071,Elversberg,164537,Jan Gyamerah,4218.9714,355
+22,Bundesliga,4071,Elversberg,487057,Maximilian Rohr,4550.5277,573
+22,Bundesliga,4071,Elversberg,524093,Felix Keidel,3173.0929,561
+22,Bundesliga,4071,Elversberg,213459,Amara Condé,2797.7983,34
+22,Bundesliga,4071,Elversberg,522089,Maurice Krattenmacher,3820.0108,277
+22,Bundesliga,4071,Elversberg,465341,Lukasz Poreba,3288.0237,587
+22,Bundesliga,4071,Elversberg,554935,Noah Darvich,3829.3328,276
+22,Bundesliga,4071,Elversberg,625932,Frederik Schmahl,3787.9752,73
+22,Bundesliga,4071,Elversberg,165167,Luca Schnellbacher,3093.584,31
+22,Bundesliga,4071,Elversberg,593262,Francis Onyeka,3177.3522,159
+22,Bundesliga,4071,Elversberg,513628,Noel Futkeu,3424.4947,151
+22,Bundesliga,4071,Elversberg,576784,Raif Adam,1812.3772,21
+22,Bundesliga,4071,Elversberg,452268,Luca Pfeiffer,4257.3478,0
+22,Bundesliga,4071,Elversberg,520845,Lukas Petkov,3534.4269,577
+22,Bundesliga,4071,Elversberg,513365,Tom Zimmerschied,3699.603,59
+22,Bundesliga,4071,Elversberg,549407,Cole Campbell,4046.3361,292
+22,Bundesliga,4071,Elversberg,589018,David Mokwa,2446.9148,428
+22,Bundesliga,160,Freiburg,513441,Mio Backhaus,4291.391,573
+22,Bundesliga,160,Freiburg,225450,Florian Müller,3947.1832,0
+22,Bundesliga,160,Freiburg,192385,Jannik Huth,3579.0348,0
+22,Bundesliga,160,Freiburg,199245,Philipp Lienhart,4491.2201,549
+22,Bundesliga,160,Freiburg,110927,Anthony Jung,4281.3055,0
+22,Bundesliga,160,Freiburg,112488,Lukas Kübler,4608.0465,165
+22,Bundesliga,160,Freiburg,547313,Berkay Yilmaz,3991.131,12
+22,Bundesliga,160,Freiburg,111251,Matthias Ginter,5334.9454,573
+22,Bundesliga,160,Freiburg,543922,Philipp Treu,3893.2313,450
+22,Bundesliga,160,Freiburg,119382,Christian Günter,3408.7084,0
+22,Bundesliga,160,Freiburg,543921,Jordy Makengo,3881.9698,573
+22,Bundesliga,160,Freiburg,494600,Max Rosenfelder,3718.4259,24
+22,Bundesliga,160,Freiburg,588935,Ifechukwu Ogbus,3370.1418,0
+22,Bundesliga,160,Freiburg,440824,Patrick Osterhage,3592.6188,16
+22,Bundesliga,160,Freiburg,200850,Maximilian Eggestein,4173.8811,573
+22,Bundesliga,160,Freiburg,481035,Yuito Suzuki,3826.0598,392
+22,Bundesliga,160,Freiburg,492384,Yannik Engelhardt,3658.3884,517
+22,Bundesliga,160,Freiburg,219836,Niklas Beste,4395.7998,427
+22,Bundesliga,160,Freiburg,465917,Rihito Yamamoto,3767.7332,0
+22,Bundesliga,160,Freiburg,423899,Florent Muslija,4636.4757,0
+22,Bundesliga,160,Freiburg,137908,Vincenzo Grifo,5248.64,85
+22,Bundesliga,160,Freiburg,627927,Rouven Tarnutzer,1565.9916,0
+22,Bundesliga,160,Freiburg,587831,Derry Scherhant,4086.3099,488
+22,Bundesliga,160,Freiburg,192401,Lucas Höler,3831.333,104
+22,Bundesliga,160,Freiburg,628884,Cyriaque Irié,3977.9872,103
+22,Bundesliga,160,Freiburg,513431,Igor Matanovic,4478.1203,498
+22,Bundesliga,160,Freiburg,587165,Keisuke Goto,2843.9218,147
+22,Bundesliga,161,Hamburger SV,141021,Daniel Heuer Fernandes,4599.9607,576
+22,Bundesliga,161,Hamburger SV,449411,Sander Tangvik,3136.0398,0
+22,Bundesliga,161,Hamburger SV,587774,Fernando Dickes,2449.1368,0
+22,Bundesliga,161,Hamburger SV,497949,David Møller Wolfe,3749.5768,454
+22,Bundesliga,161,Hamburger SV,547774,Zakaria El Ouahdi,4510.1337,277
+22,Bundesliga,161,Hamburger SV,503732,Warmed Omari,3513.565,312
+22,Bundesliga,161,Hamburger SV,244761,Jordan Torunarigha,4038.2858,319
+22,Bundesliga,161,Hamburger SV,198230,Miro Muheim,5312.5004,156
+22,Bundesliga,161,Hamburger SV,437738,Sebastiaan Bornauw,3945.6114,386
+22,Bundesliga,161,Hamburger SV,687635,Louis Lemke,2120.368,277
+22,Bundesliga,161,Hamburger SV,589639,Joel Agyekum,2337.6875,0
+22,Bundesliga,161,Hamburger SV,629020,Shafiq Nandja,2342.9358,121
+22,Bundesliga,161,Hamburger SV,473230,Mario Vuskovic,3906.8975,0
+22,Bundesliga,161,Hamburger SV,546178,Bilal Nadir,3581.6588,142
+22,Bundesliga,161,Hamburger SV,493355,Martin Adeline,3215.2089,280
+22,Bundesliga,161,Hamburger SV,437742,Albert Sambi Lokonga,4526.6605,349
+22,Bundesliga,161,Hamburger SV,423045,Immanuel Pherai,2883.3422,0
+22,Bundesliga,161,Hamburger SV,494779,Albert Grønbaek,4198.2802,368
+22,Bundesliga,161,Hamburger SV,228316,Bakery Jatta,4184.9209,105
+22,Bundesliga,161,Hamburger SV,438098,Fábio Vieira,4931.1435,344
+22,Bundesliga,161,Hamburger SV,512843,Nicolai Remberg,3831.2403,419
+22,Bundesliga,161,Hamburger SV,550884,Kofi Amoako,3277.3773,29
+22,Bundesliga,161,Hamburger SV,474094,Nicolás Capaldo,4144.9184,576
+22,Bundesliga,161,Hamburger SV,438398,Terem Moffi,3367.7735,222
+22,Bundesliga,161,Hamburger SV,166028,Yussuf Poulsen,4035.3479,234
+22,Bundesliga,161,Hamburger SV,620851,Otto Stange,2147.7526,140
+22,Bundesliga,161,Hamburger SV,245419,Patson Daka,3286.1382,217
+22,Bundesliga,161,Hamburger SV,657978,Alexander Røssing-Lelesiit,3255.3606,20
+22,Bundesliga,1902,Hoffenheim,73140,Oliver Baumann,4286.2097,588
+22,Bundesliga,1902,Hoffenheim,519079,Lúkas Petersson,2352.1334,0
+22,Bundesliga,1902,Hoffenheim,465856,Luca Philipp,2925.6073,0
+22,Bundesliga,1902,Hoffenheim,465953,Robin Hranac,4086.4213,177
+22,Bundesliga,1902,Hoffenheim,547176,Sean Dulic,3040.5941,0
+22,Bundesliga,1902,Hoffenheim,438277,Ozan Kabak,5514.6686,490
+22,Bundesliga,1902,Hoffenheim,209362,Bernardo,5286.2021,126
+22,Bundesliga,1902,Hoffenheim,461415,Valentin Gendrey,4505.7155,35
+22,Bundesliga,1902,Hoffenheim,514116,Albian Hajdari,4359.7639,335
+22,Bundesliga,1902,Hoffenheim,442305,Alexander Prass,3691.8245,118
+22,Bundesliga,1902,Hoffenheim,205837,Koki Machida,3727.8101,296
+22,Bundesliga,1902,Hoffenheim,627549,Natnael Abraha,3223.1111,0
+22,Bundesliga,1902,Hoffenheim,164555,Vladimír Coufal,4918.5204,561
+22,Bundesliga,1902,Hoffenheim,576750,Mats Rots,4335.27,323
+22,Bundesliga,1902,Hoffenheim,589088,Tristan Spranger,100.0,0
+22,Bundesliga,1902,Hoffenheim,515203,Valentin Lässig,3269.5095,0
+22,Bundesliga,1902,Hoffenheim,620667,Leon Avdullahu,3961.0422,574
+22,Bundesliga,1902,Hoffenheim,486206,Patrick Wimmer,4331.3417,219
+22,Bundesliga,1902,Hoffenheim,654102,Luis Engelns,2789.5058,0
+22,Bundesliga,1902,Hoffenheim,646003,Nathan De Cat,2927.5969,41
+22,Bundesliga,1902,Hoffenheim,438066,Wouter Burger,4482.0049,475
+22,Bundesliga,1902,Hoffenheim,513565,Bambasé Conté,4287.3149,461
+22,Bundesliga,1902,Hoffenheim,695474,Cajetan Lenz,3140.2231,0
+22,Bundesliga,1902,Hoffenheim,547426,Max Moerstedt,3005.6231,116
+22,Bundesliga,1902,Hoffenheim,467008,Adam Hlozek,5037.1597,393
+22,Bundesliga,1902,Hoffenheim,561060,Fisnik Asllani,4153.4632,167
+22,Bundesliga,1902,Hoffenheim,575415,Adam Daghim,3575.9093,472
+22,Bundesliga,1902,Hoffenheim,470305,Tim Lemperle,3663.1727,355
+22,Bundesliga,1902,Hoffenheim,68582,Andrej Kramaric,5163.2845,106
+22,Bundesliga,387,Köln,183095,Marvin Schwäbe,4331.1328,581
+22,Bundesliga,387,Köln,51934,Ron-Robert Zieler,3870.6529,0
+22,Bundesliga,387,Köln,512524,Joël Schmied,2896.0867,92
+22,Bundesliga,387,Köln,218364,Borna Sosa,4832.4343,228
+22,Bundesliga,387,Köln,228528,Timo Hübers,4656.579,0
+22,Bundesliga,387,Köln,229670,Gideon Mensah,4567.5243,353
+22,Bundesliga,387,Köln,554194,Jahmai Simpson-Pusey,4222.2411,581
+22,Bundesliga,387,Köln,211265,Luka Lochoshvili,4135.6846,563
+22,Bundesliga,387,Köln,502821,Sebastian Sebulonsen,3308.4833,217
+22,Bundesliga,387,Köln,512229,Rav van den Berg,4170.3986,0
+22,Bundesliga,387,Köln,449918,Tom Krauß,4417.8254,504
+22,Bundesliga,387,Köln,195430,Ellyes Skhiri,3769.8264,320
+22,Bundesliga,387,Köln,479342,Ísak Jóhannesson,3961.0427,420
+22,Bundesliga,387,Köln,649235,Said El Mala,4903.3036,351
+22,Bundesliga,387,Köln,226858,Alessio Castro-Montes,4619.9376,350
+22,Bundesliga,387,Köln,550966,Paul Okon-Engstler,3360.0979,144
+22,Bundesliga,387,Köln,470311,Jan Thielmann,3486.9843,161
+22,Bundesliga,387,Köln,219846,Linton Maina,3721.727,422
+22,Bundesliga,387,Köln,168143,Luca Waldschmidt,3931.8546,27
+22,Bundesliga,387,Köln,233325,Ragnar Ache,5130.3036,201
+22,Bundesliga,387,Köln,580921,Reigan Heskey,5039.7045,31
+22,Bundesliga,387,Köln,430502,Imad Rondic,3565.323,16
+22,Bundesliga,387,Köln,656156,Malek El Mala,1714.9943,0
+22,Bundesliga,387,Köln,438590,Thijs Dallinga,3581.1786,161
+22,Bundesliga,387,Köln,449343,Marius Bülter,3858.2432,333
+22,Bundesliga,387,Köln,499721,Mikey Moore,3637.2722,335
+22,Bundesliga,810,Mainz 05,94196,Alexander Schwolow,4186.845,392
+22,Bundesliga,810,Mainz 05,192079,Robin Zentner,4562.8713,191
+22,Bundesliga,810,Mainz 05,546246,Maximilian Kinzig,2299.4441,0
+22,Bundesliga,810,Mainz 05,160158,Phillipp Mwene,3646.7303,562
+22,Bundesliga,810,Mainz 05,515169,Fabio Gruber,4795.0649,487
+22,Bundesliga,810,Mainz 05,191803,Stefan Posch,4737.6969,483
+22,Bundesliga,810,Mainz 05,80941,Stefan Bell,4301.8844,0
+22,Bundesliga,810,Mainz 05,232240,Anthony Caci,4791.2553,454
+22,Bundesliga,810,Mainz 05,92295,Danny da Costa,4416.3005,295
+22,Bundesliga,810,Mainz 05,120781,Silvan Widmer,3782.5226,25
+22,Bundesliga,810,Mainz 05,114549,Dominik Kohr,4048.5751,80
+22,Bundesliga,810,Mainz 05,750292,Rael Nakuzola,2246.1205,25
+22,Bundesliga,810,Mainz 05,627675,Kacper Potulski,3595.5398,478
+22,Bundesliga,810,Mainz 05,487868,Eric Martel,4821.6621,115
+22,Bundesliga,810,Mainz 05,567062,Kaishu Sano,4335.0897,564
+22,Bundesliga,810,Mainz 05,205308,Lee Jae-Sung,3917.4013,377
+22,Bundesliga,810,Mainz 05,487986,Paul Nebel,3977.4558,19
+22,Bundesliga,810,Mainz 05,183309,Nadiem Amiri,6444.547,559
+22,Bundesliga,810,Mainz 05,433156,Lennard Maloney,2887.2551,31
+22,Bundesliga,810,Mainz 05,573117,Otto Ruoppi,2477.1972,41
+22,Bundesliga,810,Mainz 05,565518,Sota Kawasaki,3148.0099,0
+22,Bundesliga,810,Mainz 05,223844,Phillip Tietz,4067.4576,580
+22,Bundesliga,810,Mainz 05,477539,Ransford Königsdörffer,3992.2149,168
+22,Bundesliga,810,Mainz 05,465993,Benedict Hollerbach,4321.9884,38
+22,Bundesliga,810,Mainz 05,173547,Sheraldo Becker,3607.9874,451
+22,Bundesliga,810,Mainz 05,464104,Silas,4049.2996,0
+22,Bundesliga,1743,Paderborn,204571,Markus Schubert,3759.1826,0
+22,Bundesliga,1743,Paderborn,515210,Nahuel Noll,4018.7234,569
+22,Bundesliga,1743,Paderborn,626750,Florian Pruhs,2470.024,0
+22,Bundesliga,1743,Paderborn,547335,Ruben Müller,2873.3644,19
+22,Bundesliga,1743,Paderborn,627290,Jonah Sticker,2934.0856,76
+22,Bundesliga,1743,Paderborn,628320,Nyamekye Awortwie-Grant,3243.5377,0
+22,Bundesliga,1743,Paderborn,465852,Laurin Curda,4248.5911,542
+22,Bundesliga,1743,Paderborn,225354,Felix Götze,4184.0986,27
+22,Bundesliga,1743,Paderborn,626599,Jano ter Horst,3398.1414,557
+22,Bundesliga,1743,Paderborn,513442,Mattes Hansen,3977.7425,498
+22,Bundesliga,1743,Paderborn,633996,Tjark Scheller,3768.3808,560
+22,Bundesliga,1743,Paderborn,629188,Clemens Lippmann,1851.6591,29
+22,Bundesliga,1743,Paderborn,487064,Marcel Hoffmeier,4018.4635,0
+22,Bundesliga,1743,Paderborn,515387,Tristan Zobel,3181.2237,0
+22,Bundesliga,1743,Paderborn,495002,Santiago Castañeda,3449.2953,569
+22,Bundesliga,1743,Paderborn,212687,Tom Baack,3038.6692,69
+22,Bundesliga,1743,Paderborn,439348,Oliver Batista Meier,3726.9551,59
+22,Bundesliga,1743,Paderborn,515218,Luka Duric,3049.3768,16
+22,Bundesliga,1743,Paderborn,245795,Raphael Obermair,4411.5806,539
+22,Bundesliga,1743,Paderborn,704210,Niklas Mohr,3172.7023,5
+22,Bundesliga,1743,Paderborn,244620,Sebastian Klaas,3256.4641,0
+22,Bundesliga,1743,Paderborn,516960,Laurin Ulrich,3769.9015,470
+22,Bundesliga,1743,Paderborn,493717,Timur Gayret,4125.9126,0
+22,Bundesliga,1743,Paderborn,490190,Rayan Philippe,3913.3847,130
+22,Bundesliga,1743,Paderborn,164432,Sven Michel,3029.7563,0
+22,Bundesliga,1743,Paderborn,523879,Marvin Pieringer,3778.2169,407
+22,Bundesliga,1743,Paderborn,589614,Albert Millgramm,3121.5298,0
+22,Bundesliga,1743,Paderborn,220369,Steffen Tigges,3660.4113,249
+22,Bundesliga,1743,Paderborn,518035,Stefano Marino,3371.3108,359
+22,Bundesliga,1743,Paderborn,640659,Deniz Zeitler,3108.4142,0
+22,Bundesliga,1743,Paderborn,508347,Gabriel Vidovic,3497.8217,502
+22,Bundesliga,6339,RB Leipzig,98770,Ørjan Nyland,4796.5489,0
+22,Bundesliga,6339,RB Leipzig,179192,Leopold Zingerle,3573.0115,0
+22,Bundesliga,6339,RB Leipzig,248866,Maarten Vandevoordt,4497.6721,578
+22,Bundesliga,6339,RB Leipzig,657512,Abdoul Koné,3526.1801,0
+22,Bundesliga,6339,RB Leipzig,477717,Maxime Estève,4300.9484,216
+22,Bundesliga,6339,RB Leipzig,101601,Willi Orbán,6135.0208,578
+22,Bundesliga,6339,RB Leipzig,180839,Lukas Klostermann,4260.69,60
+22,Bundesliga,6339,RB Leipzig,428786,Ridle Baku,4871.6995,339
+22,Bundesliga,6339,RB Leipzig,243309,David Raum,5523.1491,578
+22,Bundesliga,6339,RB Leipzig,468657,Castello Lukeba,4603.8427,361
+22,Bundesliga,6339,RB Leipzig,629741,Max Finkgräfe,4193.6018,43
+22,Bundesliga,6339,RB Leipzig,180167,Benjamin Henrichs,4469.4171,177
+22,Bundesliga,6339,RB Leipzig,558522,Ezechiel Banzuzi,4302.9558,469
+22,Bundesliga,6339,RB Leipzig,538980,Antonio Nusa,4808.4655,487
+22,Bundesliga,6339,RB Leipzig,569015,Assan Ouédraogo,4119.9656,34
+22,Bundesliga,6339,RB Leipzig,478196,Nicolas Seiwald,4165.017,306
+22,Bundesliga,6339,RB Leipzig,454831,Christoph Baumgartner,3850.6553,0
+22,Bundesliga,6339,RB Leipzig,514341,Rocco Reitz,4899.9663,177
+22,Bundesliga,6339,RB Leipzig,545286,Neil El Aynaoui,4481.4685,423
+22,Bundesliga,6339,RB Leipzig,620473,Andrija Maksimovic,3852.4389,156
+22,Bundesliga,6339,RB Leipzig,602003,Viggo Gebel,1887.5428,0
+22,Bundesliga,6339,RB Leipzig,499309,Marc Guiu,3296.1331,21
+22,Bundesliga,6339,RB Leipzig,513433,Brajan Gruda,4762.9443,289
+22,Bundesliga,6339,RB Leipzig,519638,Johan Bakayoko,4318.238,89
+22,Bundesliga,6339,RB Leipzig,560261,Tidiam Gomis,4040.4743,322
+22,Bundesliga,6339,RB Leipzig,213198,Christopher Nkunku,4036.9061,378
+22,Bundesliga,6339,RB Leipzig,546855,Rômulo,4464.3338,218
+22,Bundesliga,6339,RB Leipzig,712725,Samba Konaté,1374.9938,22
+22,Bundesliga,167,Schalke 04,104542,Loris Karius,5069.2093,581
+22,Bundesliga,167,Schalke 04,84863,Kevin Müller,4368.2541,0
+22,Bundesliga,167,Schalke 04,240737,Hasan Kuruçay,4172.5786,529
+22,Bundesliga,167,Schalke 04,228726,Timo Becker,3961.5903,469
+22,Bundesliga,167,Schalke 04,177901,Robin Gosens,4529.8177,428
+22,Bundesliga,167,Schalke 04,549985,Adrian Gantenbein,3718.1208,142
+22,Bundesliga,167,Schalke 04,186348,Nikola Katic,4199.1985,539
+22,Bundesliga,167,Schalke 04,632766,Vitalie Becker,2943.5547,130
+22,Bundesliga,167,Schalke 04,220087,Maximilian Wöber,3100.3879,211
+22,Bundesliga,167,Schalke 04,578554,Mertcan Ayhan,3217.9152,36
+22,Bundesliga,167,Schalke 04,246025,Ron Schallenberg,3564.3062,104
+22,Bundesliga,167,Schalke 04,494868,Satoshi Tanaka,3762.5623,445
+22,Bundesliga,167,Schalke 04,191906,Janik Bachmann,2958.581,9
+22,Bundesliga,167,Schalke 04,429631,Dejan Ljubicic,3138.9685,190
+22,Bundesliga,167,Schalke 04,537147,Soufiane El-Faouzi,3542.0209,581
+22,Bundesliga,167,Schalke 04,465676,Adil Aouchiche,4608.5557,426
+22,Bundesliga,167,Schalke 04,180177,Finn Porath,4383.9809,0
+22,Bundesliga,167,Schalke 04,438309,Junior Dina Ebimbe,3719.6105,310
+22,Bundesliga,167,Schalke 04,685541,Luca Vozar,2841.4972,19
+22,Bundesliga,167,Schalke 04,184754,Hwang Hee-Chan,3125.5935,97
+22,Bundesliga,167,Schalke 04,240149,Moussa Sylla,3462.2721,301
+22,Bundesliga,167,Schalke 04,42544,Edin Džeko,4978.9658,190
+22,Bundesliga,167,Schalke 04,244591,Bryan Lasme,3535.5349,0
+22,Bundesliga,167,Schalke 04,563814,Emil Højlund,2709.1277,0
+22,Bundesliga,167,Schalke 04,165172,Kenan Karaman,3827.8743,378
+22,Bundesliga,167,Schalke 04,436454,Junior Adamu,3139.8537,239
+22,Bundesliga,169,Stuttgart,179612,Fabian Bredlow,4681.0662,385
+22,Bundesliga,169,Stuttgart,172542,Marius Funk,2951.2889,0
+22,Bundesliga,169,Stuttgart,516952,Dennis Seimen,3420.4954,188
+22,Bundesliga,169,Stuttgart,479234,Stefan Drljaca,3321.035,0
+22,Bundesliga,169,Stuttgart,487968,Ameen Al-Dakhil,4050.1436,0
+22,Bundesliga,169,Stuttgart,450067,Ramon Hendriks,4312.9556,381
+22,Bundesliga,169,Stuttgart,438957,Josha Vagnoman,3757.6986,559
+22,Bundesliga,169,Stuttgart,204335,Maximilian Mittelstädt,6908.6516,463
+22,Bundesliga,169,Stuttgart,563987,Luca Jaquez,3820.0277,0
+22,Bundesliga,169,Stuttgart,476824,Leonidas Stergiou,4244.3579,21
+22,Bundesliga,169,Stuttgart,503724,Lorenz Assignon,4246.4692,4
+22,Bundesliga,169,Stuttgart,225895,Dan-Axel Zagadou,4977.7902,0
+22,Bundesliga,169,Stuttgart,428785,Jeff Chabot,5708.1795,530
+22,Bundesliga,169,Stuttgart,554088,Finn Jeltsch,3781.5505,501
+22,Bundesliga,169,Stuttgart,589195,Maximilian Herwerth,3365.1663,0
+22,Bundesliga,169,Stuttgart,518973,Yanik Spalt,2801.5382,69
+22,Bundesliga,169,Stuttgart,437922,Angelo Stiller,6217.0589,497
+22,Bundesliga,169,Stuttgart,442218,Chris Führich,5015.3845,317
+22,Bundesliga,169,Stuttgart,513527,Bilal El Khannouss,4967.3481,298
+22,Bundesliga,169,Stuttgart,428181,Atakan Karazor,4181.1038,161
+22,Bundesliga,169,Stuttgart,209184,Grischa Prömel,4165.0081,409
+22,Bundesliga,169,Stuttgart,430817,Nikolas Nartey,3818.2462,10
+22,Bundesliga,169,Stuttgart,688067,Ertugrul Yigit,2231.6191,0
+22,Bundesliga,169,Stuttgart,589192,Jarzinho Malanga,2273.058,0
+22,Bundesliga,169,Stuttgart,465209,Tiago Tomás,3806.3449,62
+22,Bundesliga,169,Stuttgart,429256,Ermedin Demirovic,3922.7403,376
+22,Bundesliga,169,Stuttgart,522019,Dzenan Pejcinovic,4068.2535,320
+22,Bundesliga,169,Stuttgart,488677,Jamie Leweling,3540.6347,256
+22,Bundesliga,169,Stuttgart,450434,Deniz Undav,4929.2776,420
+22,Bundesliga,169,Stuttgart,549890,Justin Diehl,2682.2334,0
+22,Bundesliga,169,Stuttgart,556187,Leo Sauer,3809.4229,65
+22,Bundesliga,816,Union Berlin,89628,Frederik Rönnow,4680.1031,488
+22,Bundesliga,816,Union Berlin,212693,Carl Klaus,3689.22,0
+22,Bundesliga,816,Union Berlin,229511,Matheo Raab,2477.5855,102
+22,Bundesliga,816,Union Berlin,221693,Felix Uduokhai,4728.0707,488
+22,Bundesliga,816,Union Berlin,589927,Andrik Markgraf,2806.8612,0
+22,Bundesliga,816,Union Berlin,531858,Zeno Van Den Bosch,3581.4047,412
+22,Bundesliga,816,Union Berlin,182157,Marvin Friedrich,4017.9943,0
+22,Bundesliga,816,Union Berlin,518058,Leopold Querfeld,5244.0565,303
+22,Bundesliga,816,Union Berlin,513450,Tom Rothe,4714.2542,590
+22,Bundesliga,816,Union Berlin,429524,Derrick Köhn,3866.7326,25
+22,Bundesliga,816,Union Berlin,210791,Josip Juranovic,4335.0381,281
+22,Bundesliga,816,Union Berlin,62422,Christopher Trimmel,4380.8089,128
+22,Bundesliga,816,Union Berlin,208559,Stanley Nsoki,4167.2053,0
+22,Bundesliga,816,Union Berlin,575397,Aljoscha Kemlein,3739.1758,248
+22,Bundesliga,816,Union Berlin,111450,Rani Khedira,2709.0665,590
+22,Bundesliga,816,Union Berlin,446215,Jeong Woo-Yeong,3692.9982,394
+22,Bundesliga,816,Union Berlin,457734,András Schäfer,4255.5018,396
+22,Bundesliga,816,Union Berlin,111453,Janik Haberer,3507.8272,303
+22,Bundesliga,816,Union Berlin,235865,Michel Aebischer,3727.876,493
+22,Bundesliga,816,Union Berlin,212397,Tim Skarke,3202.5628,291
+22,Bundesliga,816,Union Berlin,162037,Robert Skov,4633.9885,11
+22,Bundesliga,816,Union Berlin,486419,Kastriot Imeri,3560.4993,108
+22,Bundesliga,816,Union Berlin,197937,Oliver Burke,3690.1493,15
+22,Bundesliga,816,Union Berlin,519095,Livan Burcu,4158.7851,229
+22,Bundesliga,816,Union Berlin,472965,Andrej Ilic,4448.7826,0
+22,Bundesliga,816,Union Berlin,523678,Marin Ljubicic,2616.8685,240
+22,Bundesliga,816,Union Berlin,233581,Emmanuel Latte Lath,3538.1823,308
+22,Bundesliga,816,Union Berlin,685527,Mekhi Gray,2106.1432,41
+22,Bundesliga,816,Union Berlin,696486,Linus Güther,1954.3788,3
+22,Bundesliga,171,Werder Bremen,463748,Karl Hein,3934.3897,584
+22,Bundesliga,171,Werder Bremen,100999,Markus Kolke,3696.1034,0
+22,Bundesliga,171,Werder Bremen,162839,Alexander Schlager,4004.3054,0
+22,Bundesliga,171,Werder Bremen,625756,Stefan Smarkalev,2520.7461,0
+22,Bundesliga,171,Werder Bremen,468523,Olivier Deman,4394.128,584
+22,Bundesliga,171,Werder Bremen,511704,Oskar Wójcik,4220.1637,100
+22,Bundesliga,171,Werder Bremen,160541,Niklas Stark,3869.6429,0
+22,Bundesliga,171,Werder Bremen,436217,Amos Pieper,4885.207,484
+22,Bundesliga,171,Werder Bremen,109203,Mitchell Weiser,4697.454,124
+22,Bundesliga,171,Werder Bremen,566438,Arthur,3683.3178,410
+22,Bundesliga,171,Werder Bremen,592692,Moussa Ndiaye,4927.4333,0
+22,Bundesliga,171,Werder Bremen,449695,Felix Agu,4147.0179,0
+22,Bundesliga,171,Werder Bremen,225335,Marco Friedl,4531.101,584
+22,Bundesliga,171,Werder Bremen,627413,Mick Schmetgens,3092.2139,157
+22,Bundesliga,171,Werder Bremen,222353,Jens Stage,4470.0419,0
+22,Bundesliga,171,Werder Bremen,444687,Senne Lynen,3723.4509,46
+22,Bundesliga,171,Werder Bremen,433051,Ludovit Reis,3995.1709,517
+22,Bundesliga,171,Werder Bremen,587669,Chuki,3698.3595,505
+22,Bundesliga,171,Werder Bremen,545189,Dariusz Stalmach,3969.7556,134
+22,Bundesliga,171,Werder Bremen,560848,Skelly Alvero,2924.7264,0
+22,Bundesliga,171,Werder Bremen,492629,Youri Regeer,3968.8785,424
+22,Bundesliga,171,Werder Bremen,563397,Keke Topp,3786.5404,0
+22,Bundesliga,171,Werder Bremen,91889,Niclas Füllkrug,3688.6657,516
+22,Bundesliga,171,Werder Bremen,565380,Justin Njinmah,4075.8877,62
+22,Bundesliga,171,Werder Bremen,474605,Marco Grüll,3700.5696,575
+22,Bundesliga,171,Werder Bremen,513417,Eren Dinkçi,3554.3514,379
+22,Bundesliga,171,Werder Bremen,579916,Kenny Quetant,3244.4753,0
+22,Bundesliga,171,Werder Bremen,198383,Cedric Itten,3781.5345,100
+22,Bundesliga,171,Werder Bremen,589863,Salim Musah,3321.5277,64
+22,Bundesliga,171,Werder Bremen,627418,Paul Erevbenagie,2202.6731,64
+23,Spanish La Liga,173,Alavés,176245,Antonio Sivera,4924.811,890
+23,Spanish La Liga,173,Alavés,466131,Adrián Rodríguez,3434.7575,0
+23,Spanish La Liga,173,Alavés,536665,Nicolás Valentini,4479.5187,436
+23,Spanish La Liga,173,Alavés,554656,Yusi,3832.9345,189
+23,Spanish La Liga,173,Alavés,422507,Facundo Garcés,2734.9744,0
+23,Spanish La Liga,173,Alavés,633295,Ángel Pérez,3939.5798,584
+23,Spanish La Liga,173,Alavés,432855,Nahuel Tenaglia,4368.461,836
+23,Spanish La Liga,173,Alavés,519810,Ville Koski,2926.0965,795
+23,Spanish La Liga,173,Alavés,114128,Jonny,4545.3614,714
+23,Spanish La Liga,173,Alavés,554646,Xanet Oláiz,100.0,16
+23,Spanish La Liga,173,Alavés,89572,Denis Suárez,4281.4737,434
+23,Spanish La Liga,173,Alavés,431644,Ander Guevara,3454.5401,151
+23,Spanish La Liga,173,Alavés,437465,Antonio Blanco,4151.8301,727
+23,Spanish La Liga,173,Alavés,179271,Carles Aleñá,4234.6911,214
+23,Spanish La Liga,173,Alavés,631521,Mikel Rodríguez,3587.8397,162
+23,Spanish La Liga,173,Alavés,522856,Pablo Ibáñez,4387.5401,825
+23,Spanish La Liga,173,Alavés,244707,Carlos Benavidez,3613.8216,185
+23,Spanish La Liga,173,Alavés,611627,Selu Diallo,2693.3375,0
+23,Spanish La Liga,173,Alavés,178347,Mariano,3228.508,422
+23,Spanish La Liga,173,Alavés,178867,Toni Martínez,5173.7574,520
+23,Spanish La Liga,173,Alavés,493055,Hugo Novoa,3255.7857,33
+23,Spanish La Liga,173,Alavés,193774,Lucas Boyé,4111.7879,673
+23,Spanish La Liga,173,Alavés,551482,Aitor Mañas,2411.731,134
+23,Spanish La Liga,173,Alavés,586866,Abde Rebbach,3772.1822,786
+23,Spanish La Liga,173,Alavés,494932,Miguel Rodríguez,4560.0634,25
+23,Spanish La Liga,174,Athletic Club,212769,Unai Simón,5271.0372,703
+23,Spanish La Liga,174,Athletic Club,564564,Álex Padilla,3282.2013,0
+23,Spanish La Liga,174,Athletic Club,629157,Unai Egiluz,3725.7556,0
+23,Spanish La Liga,174,Athletic Club,437554,Dani Vivian,4244.3396,0
+23,Spanish La Liga,174,Athletic Club,440593,Aitor Paredes,3777.4893,434
+23,Spanish La Liga,174,Athletic Club,197319,Yeray Álvarez,4637.5598,370
+23,Spanish La Liga,174,Athletic Club,437549,Jesús Areso,4145.6309,418
+23,Spanish La Liga,174,Athletic Club,146941,Aymeric Laporte,5002.319,617
+23,Spanish La Liga,174,Athletic Club,620583,Hugo Rincón,3638.5321,216
+23,Spanish La Liga,174,Athletic Club,42670,Yuri,5534.1159,412
+23,Spanish La Liga,174,Athletic Club,564923,Johaneko Louis-Jean,3592.0787,250
+23,Spanish La Liga,174,Athletic Club,470506,Beñat Prados,4325.5832,0
+23,Spanish La Liga,174,Athletic Club,439772,Oihan Sancet,4259.423,556
+23,Spanish La Liga,174,Athletic Club,96736,Iñigo Ruiz de Galarreta,4251.7639,394
+23,Spanish La Liga,174,Athletic Club,632021,Mikel Jauregizar,4285.7482,277
+23,Spanish La Liga,174,Athletic Club,631986,Alejandro Rego,3665.4413,30
+23,Spanish La Liga,174,Athletic Club,460265,Robert Navarro,4404.9693,446
+23,Spanish La Liga,174,Athletic Club,631990,Beñat Gerenabarrena,3724.4408,472
+23,Spanish La Liga,174,Athletic Club,632023,Peio Canales,3991.6539,366
+23,Spanish La Liga,174,Athletic Club,646190,Selton Sánchez,3922.3675,0
+23,Spanish La Liga,174,Athletic Club,195385,Alex Berenguer,4415.3919,436
+23,Spanish La Liga,174,Athletic Club,197334,Iñaki Williams,4040.1861,492
+23,Spanish La Liga,174,Athletic Club,523654,Nico Williams,5740.6299,393
+23,Spanish La Liga,174,Athletic Club,220182,Gorka Guruzeta,4199.5269,197
+23,Spanish La Liga,174,Athletic Club,611626,Maroan Sannadi,3922.5714,114
+23,Spanish La Liga,174,Athletic Club,494929,Nico Serrano,4146.3657,9
+23,Spanish La Liga,174,Athletic Club,588171,Álvaro Djaló,2107.5887,13
+23,Spanish La Liga,175,Atlético de Madrid,121537,Juan Musso,4376.3559,0
+23,Spanish La Liga,175,Atlético de Madrid,81352,Jan Oblak,5303.3551,894
+23,Spanish La Liga,175,Atlético de Madrid,235093,Dávid Hancko,5045.1741,741
+23,Spanish La Liga,175,Atlético de Madrid,562720,Marc Pubill,4568.5979,538
+23,Spanish La Liga,175,Atlético de Madrid,221632,Cristian Romero,6343.606,462
+23,Spanish La Liga,175,Atlético de Madrid,106004,Alejandro Grimaldo,5655.7418,739
+23,Spanish La Liga,175,Atlético de Madrid,224919,Robin Le Normand,3791.9765,351
+23,Spanish La Liga,175,Atlético de Madrid,710911,Jorge Domínguez,100.0,49
+23,Spanish La Liga,175,Atlético de Madrid,593193,Dani Martinez,510.1343,145
+23,Spanish La Liga,175,Atlético de Madrid,493020,Arnau Solà,3596.8664,0
+23,Spanish La Liga,175,Atlético de Madrid,502868,Obed Vargas,3776.908,0
+23,Spanish La Liga,175,Atlético de Madrid,578538,Rodrigo Mendoza,3680.7944,150
+23,Spanish La Liga,175,Atlético de Madrid,488662,Johnny Cardoso,4343.3153,354
+23,Spanish La Liga,175,Atlético de Madrid,77390,Koke,5103.6535,498
+23,Spanish La Liga,175,Atlético de Madrid,451358,Lee Kang-In,5371.1518,599
+23,Spanish La Liga,175,Atlético de Madrid,503523,Pablo Barrios,4881.6885,453
+23,Spanish La Liga,175,Atlético de Madrid,248501,Álex Baena,4764.6133,571
+23,Spanish La Liga,175,Atlético de Madrid,192364,Marcos Llorente,4916.1905,651
+23,Spanish La Liga,175,Atlético de Madrid,454812,Morten Hjulmand,4244.9503,485
+23,Spanish La Liga,175,Atlético de Madrid,143877,Alexander Sørloth,5131.7824,23
+23,Spanish La Liga,175,Atlético de Madrid,219352,Ademola Lookman,5088.1472,591
+23,Spanish La Liga,175,Atlético de Madrid,421821,Jonathan David,3722.3037,315
+23,Spanish La Liga,175,Atlético de Madrid,552095,Arnau Ortiz,4100.5067,175
+23,Spanish La Liga,175,Atlético de Madrid,461358,Julián Alvarez,4661.7427,204
+23,Spanish La Liga,175,Atlético de Madrid,482652,Giuliano Simeone,4488.7212,703
+23,Spanish La Liga,175,Atlético de Madrid,709993,Cubo,100.0,0
+23,Spanish La Liga,178,Barcelona,449928,Joan García,5832.1213,748
+23,Spanish La Liga,178,Barcelona,59936,Wojciech Szczęsny,5229.3744,48
+23,Spanish La Liga,178,Barcelona,198534,Dominik Livakovic,4381.089,98
+23,Spanish La Liga,178,Barcelona,121145,João Cancelo,5293.4237,239
+23,Spanish La Liga,178,Barcelona,493019,Balde,4414.493,16
+23,Spanish La Liga,178,Barcelona,593110,Pau Cubarsí,5129.2388,567
+23,Spanish La Liga,178,Barcelona,634630,Xavi Espart,4427.6017,680
+23,Spanish La Liga,178,Barcelona,135363,Andreas Christensen,4484.6295,443
+23,Spanish La Liga,178,Barcelona,523234,Gerard,4928.2156,634
+23,Spanish La Liga,178,Barcelona,220325,Jules Koundé,5695.4253,398
+23,Spanish La Liga,178,Barcelona,432656,Eric García,5708.6616,652
+23,Spanish La Liga,178,Barcelona,500046,Gavi,4310.3998,156
+23,Spanish La Liga,178,Barcelona,551086,Fermín López,4443.0643,593
+23,Spanish La Liga,178,Barcelona,490541,Pedri,6296.0179,670
+23,Spanish La Liga,178,Barcelona,220566,Rodri,6370.2222,575
+23,Spanish La Liga,178,Barcelona,179370,Dani Olmo,4779.0687,393
+23,Spanish La Liga,178,Barcelona,209712,Frenkie de Jong,5928.5072,0
+23,Spanish La Liga,178,Barcelona,637126,Marc Bernal,4566.3205,347
+23,Spanish La Liga,178,Barcelona,205651,Gabriel Jesus,5077.0678,220
+23,Spanish La Liga,178,Barcelona,593109,Lamine Yamal,7227.6788,811
+23,Spanish La Liga,178,Barcelona,219961,Raphinha,5647.8497,622
+23,Spanish La Liga,178,Barcelona,453750,Karim Adeyemi,4474.6853,374
+23,Spanish La Liga,178,Barcelona,232826,Anthony Gordon,5274.9316,530
+23,Spanish La Liga,178,Barcelona,561098,Roony Bardghji,4124.3737,0
+23,Spanish La Liga,178,Barcelona,625570,Jesse Bisiwu,2127.2437,0
+23,Spanish La Liga,178,Barcelona,684337,Hamza Abdelkarim,100.0,21
+23,Spanish La Liga,176,Celta de Vigo,451302,Altay Bayındır,3995.3297,0
+23,Spanish La Liga,176,Celta de Vigo,215531,Ionuț Radu,4644.5119,873
+23,Spanish La Liga,176,Celta de Vigo,234580,Iván Villar,4215.6718,0
+23,Spanish La Liga,176,Celta de Vigo,174249,Carl Starfelt,4596.7054,242
+23,Spanish La Liga,176,Celta de Vigo,82263,Marcos Alonso,6199.4213,556
+23,Spanish La Liga,176,Celta de Vigo,631935,Abdoulaye Faye,3465.79,46
+23,Spanish La Liga,176,Celta de Vigo,439871,Sergio Carreira,4179.0514,618
+23,Spanish La Liga,176,Celta de Vigo,440594,Álvaro Núñez,4653.5563,369
+23,Spanish La Liga,176,Celta de Vigo,493333,Javier Rueda,4096.5498,539
+23,Spanish La Liga,176,Celta de Vigo,643133,Yoel Lago,3609.81,826
+23,Spanish La Liga,176,Celta de Vigo,638238,Javi Rodríguez,4658.1451,351
+23,Spanish La Liga,176,Celta de Vigo,425715,Sebastián Cáceres,3226.0758,272
+23,Spanish La Liga,176,Celta de Vigo,219717,Javi Galán,5034.3296,324
+23,Spanish La Liga,176,Celta de Vigo,567886,Quique Ribes,4671.5376,0
+23,Spanish La Liga,176,Celta de Vigo,697522,Germain Miller,2936.0523,0
+23,Spanish La Liga,176,Celta de Vigo,465689,Ilaix Moriba,4454.1441,675
+23,Spanish La Liga,176,Celta de Vigo,602479,Miguel Román,4156.7685,628
+23,Spanish La Liga,176,Celta de Vigo,199250,Aleix Febas,4643.4198,305
+23,Spanish La Liga,176,Celta de Vigo,550566,Hugo Álvarez,4327.004,469
+23,Spanish La Liga,176,Celta de Vigo,672231,Andrés Antañón,2286.4604,90
+23,Spanish La Liga,176,Celta de Vigo,657325,Hugo Burcio,3412.9167,110
+23,Spanish La Liga,176,Celta de Vigo,202044,Borja Iglesias,3194.4753,90
+23,Spanish La Liga,176,Celta de Vigo,464575,Ferran Jutglà,4339.3548,581
+23,Spanish La Liga,176,Celta de Vigo,40270,Iago Aspas,4820.9069,271
+23,Spanish La Liga,176,Celta de Vigo,597355,Pablo Durán,3359.7906,327
+23,Spanish La Liga,176,Celta de Vigo,492900,Hugo González,3723.1422,248
+23,Spanish La Liga,176,Celta de Vigo,543932,Williot Swedberg,3850.6532,394
+23,Spanish La Liga,176,Celta de Vigo,510657,Couhaib Driouech,3120.4004,170
+23,Spanish La Liga,176,Celta de Vigo,657361,Ángel Arcos,3277.1644,0
+23,Spanish La Liga,176,Celta de Vigo,566165,Jones El-Abdellaoui,3272.0388,170
+23,Spanish La Liga,180,Deportivo de A Coruña,149052,Germán Parreño,3809.2784,0
+23,Spanish La Liga,180,Deportivo de A Coruña,500755,Leo Román,4543.9808,877
+23,Spanish La Liga,180,Deportivo de A Coruña,240796,Álvaro Fernández,4112.4933,0
+23,Spanish La Liga,180,Deportivo de A Coruña,465599,Adrià Altimira,3890.2889,327
+23,Spanish La Liga,180,Deportivo de A Coruña,437774,Arnau Comas,2572.1201,0
+23,Spanish La Liga,180,Deportivo de A Coruña,543316,Lucas Noubi,3667.822,485
+23,Spanish La Liga,180,Deportivo de A Coruña,568583,Dani Barcia,3009.147,0
+23,Spanish La Liga,180,Deportivo de A Coruña,456504,Giacomo Quagliata,2938.963,797
+23,Spanish La Liga,180,Deportivo de A Coruña,429213,Miguel Loureiro,3738.7066,224
+23,Spanish La Liga,180,Deportivo de A Coruña,145235,Angeliño,4482.4097,76
+23,Spanish La Liga,180,Deportivo de A Coruña,151883,José María Giménez,4433.5639,546
+23,Spanish La Liga,180,Deportivo de A Coruña,679125,Bright Ede,2890.3961,496
+23,Spanish La Liga,180,Deportivo de A Coruña,90728,Ximo Navarro,4039.9793,693
+23,Spanish La Liga,180,Deportivo de A Coruña,494927,Marc Casadó,4172.8051,127
+23,Spanish La Liga,180,Deportivo de A Coruña,562005,Diego Villares,3398.1884,290
+23,Spanish La Liga,180,Deportivo de A Coruña,464470,Riki Rodríguez,3371.4704,382
+23,Spanish La Liga,180,Deportivo de A Coruña,607463,Lorenzo Amatucci,4090.2338,615
+23,Spanish La Liga,180,Deportivo de A Coruña,568404,Jonathan Asp Jensen,3686.4928,281
+23,Spanish La Liga,180,Deportivo de A Coruña,488042,Mario Soriano,4578.5181,736
+23,Spanish La Liga,180,Deportivo de A Coruña,568644,Rubén López,100.0,0
+23,Spanish La Liga,180,Deportivo de A Coruña,546703,Yayo,2596.2717,0
+23,Spanish La Liga,180,Deportivo de A Coruña,645785,Noé,2893.3422,0
+23,Spanish La Liga,180,Deportivo de A Coruña,54694,Pierre-Emerick Aubameyang,4089.7873,598
+23,Spanish La Liga,180,Deportivo de A Coruña,479491,Zakaria Eddahchouri,3711.7427,94
+23,Spanish La Liga,180,Deportivo de A Coruña,523890,Peke,5403.3324,362
+23,Spanish La Liga,180,Deportivo de A Coruña,554651,David Mella,3440.4154,183
+23,Spanish La Liga,180,Deportivo de A Coruña,546000,Luismi Cruz,3758.6304,538
+23,Spanish La Liga,180,Deportivo de A Coruña,159533,Adama Traoré,5007.2721,210
+23,Spanish La Liga,180,Deportivo de A Coruña,711110,Bil Nsongo,3616.8735,618
+23,Spanish La Liga,180,Deportivo de A Coruña,568601,Kevin Sánchez,540.9731,11
+23,Spanish La Liga,954,Elche,98448,Matías Dituro,5045.385,879
+23,Spanish La Liga,954,Elche,633425,Buba Sangaré,3413.768,653
+23,Spanish La Liga,954,Elche,545092,Roy Revivo,3839.467,483
+23,Spanish La Liga,954,Elche,246800,Bambo Diaby,3110.4036,0
+23,Spanish La Liga,954,Elche,91393,Pedro Bigas,4678.4958,210
+23,Spanish La Liga,954,Elche,479203,Kevin Lomónaco,3438.2522,0
+23,Spanish La Liga,954,Elche,539600,Rubén Sánchez,3945.9573,219
+23,Spanish La Liga,954,Elche,437463,Víctor Chust,4189.6663,879
+23,Spanish La Liga,954,Elche,593181,Matia Barzic,3446.458,17
+23,Spanish La Liga,954,Elche,536884,Federico Redondo,4241.1294,417
+23,Spanish La Liga,954,Elche,484741,Marc Aguado,3683.4247,393
+23,Spanish La Liga,954,Elche,536916,Facundo Buonanotte,5446.8129,232
+23,Spanish La Liga,954,Elche,450782,Gonzalo Villar,3945.2103,783
+23,Spanish La Liga,954,Elche,483083,Martim Neto,3722.7231,228
+23,Spanish La Liga,954,Elche,199195,Josan,3866.8331,44
+23,Spanish La Liga,954,Elche,167449,Thomas Lemar,4311.1547,344
+23,Spanish La Liga,954,Elche,714598,Javi Morcillo,3620.9748,537
+23,Spanish La Liga,954,Elche,492779,Yago Alonso,4277.3844,0
+23,Spanish La Liga,954,Elche,172845,Ezequiel Ponce,2850.524,132
+23,Spanish La Liga,954,Elche,467020,Germán Valera,4361.6303,795
+23,Spanish La Liga,954,Elche,502290,Fer Niño,3688.3564,609
+23,Spanish La Liga,954,Elche,179830,Grady Diangana,3650.9844,0
+23,Spanish La Liga,954,Elche,429644,Tete Morente,3985.6306,521
+23,Spanish La Liga,954,Elche,541759,Lucas Cepeda,3398.3391,359
+23,Spanish La Liga,954,Elche,572662,Abiel Osorio,3024.9615,301
+23,Spanish La Liga,954,Elche,631382,Ali Houary,3842.7533,199
+23,Spanish La Liga,954,Elche,748535,Álvaro Padilla,100.0,15
+23,Spanish La Liga,954,Elche,628927,Adam El Mokhtari,3264.703,0
+23,Spanish La Liga,177,Espanyol,513951,Ángel Fortuño,100.0,189
+23,Spanish La Liga,177,Espanyol,94618,Marko Dmitrovic,4604.2753,694
+23,Spanish La Liga,177,Espanyol,235227,Andoni Gorosabel,4446.5803,0
+23,Spanish La Liga,177,Espanyol,494960,Quilindschy Hartman,4265.1474,262
+23,Spanish La Liga,177,Espanyol,514968,Clemens Riedel,3761.1115,598
+23,Spanish La Liga,177,Espanyol,64662,Leandro Cabrera,4568.0994,590
+23,Spanish La Liga,177,Espanyol,242830,Núñez,4166.3678,484
+23,Spanish La Liga,177,Espanyol,462097,Vanja Drkusic,3208.5166,194
+23,Spanish La Liga,177,Espanyol,690618,Roger Hinojo,3914.7545,683
+23,Spanish La Liga,177,Espanyol,517929,Omar El Hilali,4363.0904,754
+23,Spanish La Liga,177,Espanyol,623680,José Ángel,100.0,100
+23,Spanish La Liga,177,Espanyol,514204,Urko González de Zárate,3496.1891,515
+23,Spanish La Liga,177,Espanyol,420909,Edu Expósito,5415.2248,754
+23,Spanish La Liga,177,Espanyol,227172,Pol Lozano,3268.5144,248
+23,Spanish La Liga,177,Espanyol,175090,Pere Milla,3900.125,104
+23,Spanish La Liga,177,Espanyol,617127,Gabriel Moscardo,3804.5839,207
+23,Spanish La Liga,177,Espanyol,568812,Cala,4659.7339,464
+23,Spanish La Liga,177,Espanyol,654680,Rafel Bauzà,3347.4985,126
+23,Spanish La Liga,177,Espanyol,628184,Javi Hernández,3650.6308,728
+23,Spanish La Liga,177,Espanyol,431434,Javi Puado,4095.9019,12
+23,Spanish La Liga,177,Espanyol,537940,Roberto Fernández,3494.5088,833
+23,Spanish La Liga,177,Espanyol,522601,Bryan Zaragoza,4695.8645,323
+23,Spanish La Liga,177,Espanyol,513950,Jofre Carreras,4057.5354,32
+23,Spanish La Liga,177,Espanyol,604116,Marcos Fernández,2877.3464,272
+23,Spanish La Liga,177,Espanyol,61597,Kike García,4622.9904,0
+23,Spanish La Liga,177,Espanyol,420926,Tyrhys Dolan,3992.8979,548
+23,Spanish La Liga,1450,Getafe,510681,Jiri Letacek,3135.3109,0
+23,Spanish La Liga,1450,Getafe,175204,David Soria,5027.6213,900
+23,Spanish La Liga,1450,Getafe,149838,Dakonam Djené,3318.5117,778
+23,Spanish La Liga,1450,Getafe,700202,Davinchi,3328.4031,137
+23,Spanish La Liga,1450,Getafe,492977,Saba Sazonov,1724.3425,148
+23,Spanish La Liga,1450,Getafe,463001,Abdel Abqar,3194.3091,231
+23,Spanish La Liga,1450,Getafe,88483,Dani Carvajal,4155.6989,82
+23,Spanish La Liga,1450,Getafe,609050,Sebastián Boselli,3544.7913,186
+23,Spanish La Liga,1450,Getafe,54484,Kiko Femenía,4281.1065,287
+23,Spanish La Liga,1450,Getafe,606798,Andrés García,3645.2547,630
+23,Spanish La Liga,1450,Getafe,152723,Johan Mojica,4130.4894,721
+23,Spanish La Liga,1450,Getafe,500021,Zaid Romero,3947.9011,614
+23,Spanish La Liga,1450,Getafe,677054,Jean Ives Valou,100.0,123
+23,Spanish La Liga,1450,Getafe,561243,Mario Martín,3790.2494,503
+23,Spanish La Liga,1450,Getafe,72154,Nemanja Gudelj,3522.6749,616
+23,Spanish La Liga,1450,Getafe,519373,Ramón Terrats,4216.0219,718
+23,Spanish La Liga,1450,Getafe,494495,Francho Serrano,3569.8327,537
+23,Spanish La Liga,1450,Getafe,660392,Christantus Uche,4231.4375,0
+23,Spanish La Liga,1450,Getafe,179519,Orel Mangala,3715.8966,616
+23,Spanish La Liga,1450,Getafe,654780,Alberto Risco,2633.6391,81
+23,Spanish La Liga,1450,Getafe,679262,Óscar López,100.0,15
+23,Spanish La Liga,1450,Getafe,80287,Juanmi,3029.9917,0
+23,Spanish La Liga,1450,Getafe,199248,Borja Mayoral,3806.6673,23
+23,Spanish La Liga,1450,Getafe,474843,Martín Satriano,4164.9452,704
+23,Spanish La Liga,1450,Getafe,168636,Enes Ünal,4197.5074,698
+23,Spanish La Liga,1450,Getafe,503798,Iván Azón,3918.0795,363
+23,Spanish La Liga,1450,Getafe,619893,Joselu Pérez,100.0,12
+23,Spanish La Liga,855,Levante,523865,Pablo Campos,3499.0224,0
+23,Spanish La Liga,855,Levante,131897,Mat Ryan,4710.6252,795
+23,Spanish La Liga,855,Levante,579247,Álex Primo,100.0,0
+23,Spanish La Liga,855,Levante,86813,Aïssa Mandi,4700.6916,561
+23,Spanish La Liga,855,Levante,591617,Ifeanyi Ndukwe,112.8836,260
+23,Spanish La Liga,855,Levante,437808,Adrián Dela,4637.9106,768
+23,Spanish La Liga,855,Levante,648762,Jorge Cabello,3134.1138,0
+23,Spanish La Liga,855,Levante,669592,Axel Tape,2427.1449,0
+23,Spanish La Liga,855,Levante,465278,Víctor García,4140.5621,316
+23,Spanish La Liga,855,Levante,160540,Jeremy Toljan,3458.7179,413
+23,Spanish La Liga,855,Levante,465494,Manu Sánchez,3955.7807,768
+23,Spanish La Liga,855,Levante,704770,Nacho Pérez,3916.4606,408
+23,Spanish La Liga,855,Levante,719440,Marc Santos,100.0,31
+23,Spanish La Liga,855,Levante,538283,Hugo Sotelo,4788.2591,118
+23,Spanish La Liga,855,Levante,621306,Dani Requena,3694.1619,267
+23,Spanish La Liga,855,Levante,439878,Brugui,3674.4854,682
+23,Spanish La Liga,855,Levante,513945,Jon Ander Olasagasti,4249.2038,664
+23,Spanish La Liga,855,Levante,492841,Enzo Bardeli,3834.7736,475
+23,Spanish La Liga,855,Levante,242310,Oriol Rey,2980.6207,651
+23,Spanish La Liga,855,Levante,521508,Iván Romero,4095.7935,604
+23,Spanish La Liga,855,Levante,530193,Petar Ratkov,3728.55,152
+23,Spanish La Liga,855,Levante,664880,Yanis Musuayi,2647.2644,122
+23,Spanish La Liga,855,Levante,588010,Etta Eyong,3938.7598,78
+23,Spanish La Liga,855,Levante,575889,Thiago Fernández,3557.4104,442
+23,Spanish La Liga,855,Levante,648430,Paco Cortés,3405.2239,94
+23,Spanish La Liga,182,Málaga,165795,Alfonso Herrero,4368.2871,884
+23,Spanish La Liga,182,Málaga,588159,Carlos López,100.0,0
+23,Spanish La Liga,182,Málaga,562075,Carlos Puga,3795.8794,446
+23,Spanish La Liga,182,Málaga,138041,Einar Galilea,3376.4967,501
+23,Spanish La Liga,182,Málaga,521429,Álex Pastor,4302.4045,0
+23,Spanish La Liga,182,Málaga,515611,José Salinas,3535.7011,446
+23,Spanish La Liga,182,Málaga,539602,Ángel Recio,3590.7748,884
+23,Spanish La Liga,182,Málaga,514201,Diego Murillo,3977.1603,0
+23,Spanish La Liga,182,Málaga,241869,Fernando Calero,4400.2488,172
+23,Spanish La Liga,182,Málaga,433632,Juan Berrocal,3505.3891,103
+23,Spanish La Liga,182,Málaga,640504,Rafita,3830.929,807
+23,Spanish La Liga,182,Málaga,499300,Adam Aznou,3007.1011,83
+23,Spanish La Liga,182,Málaga,454667,Jens Cajuste,3803.1209,8
+23,Spanish La Liga,182,Málaga,490733,Ramón Enríquez,3605.7662,205
+23,Spanish La Liga,182,Málaga,448178,Carlos Dotor,3204.3076,599
+23,Spanish La Liga,182,Málaga,608484,Rafa Rodríguez,3047.565,240
+23,Spanish La Liga,182,Málaga,445998,Pablo Martínez,4066.9154,520
+23,Spanish La Liga,182,Málaga,451281,Juan Cruz,3635.4987,276
+23,Spanish La Liga,182,Málaga,561391,Dani Lorenzo,4096.8795,561
+23,Spanish La Liga,182,Málaga,620616,Izan Merino,2728.4857,514
+23,Spanish La Liga,182,Málaga,643710,Aarón Ochoa,3281.9552,0
+23,Spanish La Liga,182,Málaga,482236,Haitam Abaida,1751.3491,51
+23,Spanish La Liga,182,Málaga,620045,Chupe,3912.632,811
+23,Spanish La Liga,182,Málaga,495391,David Larrubia,4509.2056,799
+23,Spanish La Liga,182,Málaga,437831,Joaquín Muñoz,3457.7871,505
+23,Spanish La Liga,182,Málaga,216473,Eneko Jauregi,2894.2171,67
+23,Spanish La Liga,182,Málaga,593196,Adrián Niño,3670.1619,230
+23,Spanish La Liga,182,Málaga,495392,Julen Lobete,3338.0676,8
+23,Spanish La Liga,450,Osasuna,138039,Sergio Herrera,5209.4861,490
+23,Spanish La Liga,450,Osasuna,80993,Aitor Fernández,3163.2378,389
+23,Spanish La Liga,450,Osasuna,463784,Jorge Herrando,3475.6687,190
+23,Spanish La Liga,450,Osasuna,171129,Diego Rico,4350.2565,103
+23,Spanish La Liga,450,Osasuna,228170,Valentin Rosier,4403.9172,114
+23,Spanish La Liga,450,Osasuna,437677,Enzo Boyomo,3931.5773,318
+23,Spanish La Liga,450,Osasuna,498594,Abel Bretones,4016.9104,776
+23,Spanish La Liga,450,Osasuna,244273,Alejandro Catena,4096.6272,785
+23,Spanish La Liga,450,Osasuna,646149,Iñigo Arguibide,3108.5817,684
+23,Spanish La Liga,450,Osasuna,672686,Unai Santos,2701.5314,216
+23,Spanish La Liga,450,Osasuna,627127,Rockson Yeboah,3518.2434,226
+23,Spanish La Liga,450,Osasuna,111232,Lucas Torró,4325.4579,387
+23,Spanish La Liga,450,Osasuna,477463,Jon Moncayola,3706.2525,691
+23,Spanish La Liga,450,Osasuna,589577,Iker Muñoz,3727.2897,606
+23,Spanish La Liga,450,Osasuna,484702,Aimar Oroz,4093.2581,166
+23,Spanish La Liga,450,Osasuna,130026,Rubén García,4614.8315,565
+23,Spanish La Liga,450,Osasuna,646142,Asier Osambela,3784.5074,398
+23,Spanish La Liga,450,Osasuna,490859,Raúl García,4592.1568,470
+23,Spanish La Liga,450,Osasuna,178870,Kike Barja,4204.736,252
+23,Spanish La Liga,450,Osasuna,109243,Moi Gómez,4703.8854,430
+23,Spanish La Liga,450,Osasuna,94273,Ante Budimir,4910.307,748
+23,Spanish La Liga,450,Osasuna,465701,Raul Moro,4903.1107,204
+23,Spanish La Liga,450,Osasuna,219873,Romain Del Castillo,4945.9316,42
+23,Spanish La Liga,450,Osasuna,523079,Jonathan Dubasin,3395.2232,382
+23,Spanish La Liga,189,Racing de Santander,687671,Simon Eriksson,3324.1912,0
+23,Spanish La Liga,189,Racing de Santander,470508,Julen Agirrezabala,4523.674,891
+23,Spanish La Liga,189,Racing de Santander,674406,Laro Gómez,100.0,0
+23,Spanish La Liga,189,Racing de Santander,500285,Álvaro Mantilla,2629.9542,754
+23,Spanish La Liga,189,Racing de Santander,234369,Aarón Martín,4454.421,180
+23,Spanish La Liga,189,Racing de Santander,179372,Manu Hernando,3593.8908,432
+23,Spanish La Liga,189,Racing de Santander,469317,Pablo Ramón,4112.3931,582
+23,Spanish La Liga,189,Racing de Santander,564895,Facundo González,4009.2546,276
+23,Spanish La Liga,189,Racing de Santander,658061,Jorge Salinas,3932.3491,789
+23,Spanish La Liga,189,Racing de Santander,617105,Pedro Felipe,1201.4121,81
+23,Spanish La Liga,189,Racing de Santander,565992,Jeanuël Belocian,4054.1079,434
+23,Spanish La Liga,189,Racing de Santander,464168,Íñigo Sainz-Maza,2660.8464,92
+23,Spanish La Liga,189,Racing de Santander,247636,André Almeida,4978.1739,244
+23,Spanish La Liga,189,Racing de Santander,572069,Maguette Gueye,2663.4047,189
+23,Spanish La Liga,189,Racing de Santander,588222,Matteo Prati,3443.9813,469
+23,Spanish La Liga,189,Racing de Santander,56448,Sergio Canales,4687.1697,695
+23,Spanish La Liga,189,Racing de Santander,224467,Iván Martín,3929.9615,625
+23,Spanish La Liga,189,Racing de Santander,486783,Giorgi Guliashvili,2856.324,87
+23,Spanish La Liga,189,Racing de Santander,553751,Juan Carlos Arana,3533.7334,79
+23,Spanish La Liga,189,Racing de Santander,242833,Iñigo Vicente,5241.2607,784
+23,Spanish La Liga,189,Racing de Santander,444284,Andrés Martín,4619.7388,340
+23,Spanish La Liga,189,Racing de Santander,212770,Asier Villalibre,3306.7428,295
+23,Spanish La Liga,189,Racing de Santander,623696,Pablo García,3589.696,272
+23,Spanish La Liga,189,Racing de Santander,621933,Iker Luque,1777.712,158
+23,Spanish La Liga,189,Racing de Santander,652987,Yassir Zabiri,3849.6776,606
+23,Spanish La Liga,184,Rayo Vallecano,491436,Dani Cárdenas,4318.1246,239
+23,Spanish La Liga,184,Rayo Vallecano,173209,Augusto Batalla,4913.193,171
+23,Spanish La Liga,184,Rayo Vallecano,193509,Emil Audero,4152.8441,419
+23,Spanish La Liga,184,Rayo Vallecano,466543,Andrei Rațiu,5298.2735,610
+23,Spanish La Liga,184,Rayo Vallecano,433059,Marash Kumbulla,3892.0534,0
+23,Spanish La Liga,184,Rayo Vallecano,215510,Luiz Felipe,3955.0016,0
+23,Spanish La Liga,184,Rayo Vallecano,436027,Mujaid Sadick,3671.654,303
+23,Spanish La Liga,184,Rayo Vallecano,446990,Adrià Pedrosa,4125.1297,557
+23,Spanish La Liga,184,Rayo Vallecano,97624,Iván Balliu,3538.6585,350
+23,Spanish La Liga,184,Rayo Vallecano,493085,Pelayo Fernández,3165.5274,82
+23,Spanish La Liga,184,Rayo Vallecano,77359,Florian Lejeune,4836.6921,831
+23,Spanish La Liga,184,Rayo Vallecano,538671,Jozhua Vertrouwd,3537.281,133
+23,Spanish La Liga,184,Rayo Vallecano,435065,Pedro Díaz,4122.186,434
+23,Spanish La Liga,184,Rayo Vallecano,441175,Pathé Ciss,4641.8695,831
+23,Spanish La Liga,184,Rayo Vallecano,434078,Isi Palazón,4437.4884,147
+23,Spanish La Liga,184,Rayo Vallecano,183462,Unai López,4733.3734,703
+23,Spanish La Liga,184,Rayo Vallecano,449300,Randy Nteka,3328.0094,176
+23,Spanish La Liga,184,Rayo Vallecano,165682,Álvaro García,3851.4946,678
+23,Spanish La Liga,184,Rayo Vallecano,433161,Óscar Valentín,3879.9538,452
+23,Spanish La Liga,184,Rayo Vallecano,690348,Samu Becerra,100.0,0
+23,Spanish La Liga,184,Rayo Vallecano,747880,Gnangoro,3767.3324,217
+23,Spanish La Liga,184,Rayo Vallecano,119403,Raúl de Tomás,3886.6117,0
+23,Spanish La Liga,184,Rayo Vallecano,483116,Alemão,3385.7556,181
+23,Spanish La Liga,184,Rayo Vallecano,248507,Sergio Camello,4098.4349,632
+23,Spanish La Liga,184,Rayo Vallecano,451017,Giorgi Tsitaishvili,3716.055,254
+23,Spanish La Liga,184,Rayo Vallecano,241153,Jorge de Frutos,4009.7799,506
+23,Spanish La Liga,184,Rayo Vallecano,466057,Fran Pérez,3073.2416,186
+23,Spanish La Liga,184,Rayo Vallecano,621927,Rayane Belaid,1502.9581,28
+23,Spanish La Liga,185,Real Betis,472194,Álvaro Valles,4779.8646,899
+23,Spanish La Liga,185,Real Betis,439597,Diego Conde,4213.963,0
+23,Spanish La Liga,185,Real Betis,98745,Héctor Bellerín,4365.6055,753
+23,Spanish La Liga,185,Real Betis,149915,Diego Llorente,4336.7528,339
+23,Spanish La Liga,185,Real Betis,448085,Natan,4067.6753,699
+23,Spanish La Liga,185,Real Betis,81138,Marc Bartra,4486.9583,375
+23,Spanish La Liga,185,Real Betis,227166,Fran García,4358.6121,739
+23,Spanish La Liga,185,Real Betis,588143,Ángel Ortiz,4347.5897,146
+23,Spanish La Liga,185,Real Betis,570931,Valentín Gómez,3588.3824,385
+23,Spanish La Liga,185,Real Betis,443967,Junior Firpo,4569.9094,160
+23,Spanish La Liga,185,Real Betis,614242,Facundo Bernal,3655.8965,515
+23,Spanish La Liga,185,Real Betis,217593,Pablo Fornals,4731.8754,656
+23,Spanish La Liga,185,Real Betis,223761,Álvaro Fidalgo,5142.2251,64
+23,Spanish La Liga,185,Real Betis,437834,Rodrigo Riquelme,4101.0085,445
+23,Spanish La Liga,185,Real Betis,544538,Nelson Deossa,4269.2047,431
+23,Spanish La Liga,185,Real Betis,200826,Giovani Lo Celso,6071.9145,80
+23,Spanish La Liga,185,Real Betis,234370,Marc Roca,3694.6678,556
+23,Spanish La Liga,185,Real Betis,80209,Isco,6470.5231,436
+23,Spanish La Liga,185,Real Betis,182539,Dani Ceballos,6139.2387,162
+23,Spanish La Liga,185,Real Betis,467169,Antony,5589.2125,596
+23,Spanish La Liga,185,Real Betis,244716,Cucho Hernández,4878.8849,635
+23,Spanish La Liga,185,Real Betis,500745,Abde Ezzalzouli,5604.148,461
+23,Spanish La Liga,185,Real Betis,490726,Iker Losada,3695.0778,0
+23,Spanish La Liga,185,Real Betis,447235,Troy Parrott,4112.6516,239
+23,Spanish La Liga,185,Real Betis,441303,Aitor Ruibal,4596.4138,0
+23,Spanish La Liga,186,Real Madrid,60772,Thibaut Courtois,5298.7352,883
+23,Spanish La Liga,186,Real Madrid,224965,Andriy Lunin,4931.9671,0
+23,Spanish La Liga,186,Real Madrid,551497,Raúl,4217.1996,0
+23,Spanish La Liga,186,Real Madrid,218449,Éder Militão,4878.503,9
+23,Spanish La Liga,186,Real Madrid,554605,Dean Huijsen,5852.34,642
+23,Spanish La Liga,186,Real Madrid,169187,Trent Alexander-Arnold,5896.4778,284
+23,Spanish La Liga,186,Real Madrid,204716,Ibrahima Konaté,5491.6648,787
+23,Spanish La Liga,186,Real Madrid,179268,Marc Cucurella,5202.7205,622
+23,Spanish La Liga,186,Real Madrid,515501,Álvaro Carreras,5472.2213,267
+23,Spanish La Liga,186,Real Madrid,102380,Antonio Rüdiger,3910.35,334
+23,Spanish La Liga,186,Real Madrid,206255,Ferland Mendy,4361.6125,0
+23,Spanish La Liga,186,Real Madrid,199432,Denzel Dumfries,3821.4125,461
+23,Spanish La Liga,186,Real Madrid,244855,Jude Bellingham,5363.2196,736
+23,Spanish La Liga,186,Real Madrid,475561,Eduardo Camavinga,5193.9948,310
+23,Spanish La Liga,186,Real Madrid,223255,Federico Valverde,5063.7266,790
+23,Spanish La Liga,186,Real Madrid,219292,Aurélien Tchouaméni,5434.967,383
+23,Spanish La Liga,186,Real Madrid,520250,Arda Güler,6052.6082,530
+23,Spanish La Liga,186,Real Madrid,165809,Bernardo Silva,5126.9019,332
+23,Spanish La Liga,186,Real Madrid,216183,Brahim Díaz,4276.8646,136
+23,Spanish La Liga,186,Real Madrid,657962,Thiago Pitarch,3239.7887,0
+23,Spanish La Liga,186,Real Madrid,499358,Cestero,100.0,0
+23,Spanish La Liga,186,Real Madrid,704740,Sergio Martínez,2495.2003,0
+23,Spanish La Liga,186,Real Madrid,246333,Vinícius Júnior,5776.0169,620
+23,Spanish La Liga,186,Real Madrid,577107,Endrick,5119.5324,82
+23,Spanish La Liga,186,Real Madrid,220160,Kylian Mbappé,6578.8541,873
+23,Spanish La Liga,186,Real Madrid,440077,Rodrygo,6058.0682,0
+23,Spanish La Liga,186,Real Madrid,645745,Carlos Espí,5086.2286,59
+23,Spanish La Liga,186,Real Madrid,692871,Yan Diomande,6020.3508,497
+23,Spanish La Liga,186,Real Madrid,634864,Daniel Yáñez,100.0,0
+23,Spanish La Liga,188,Real Sociedad,197316,Álex Remiro,4995.3233,777
+23,Spanish La Liga,188,Real Sociedad,523062,Unai Marrero,1191.9286,100
+23,Spanish La Liga,188,Real Sociedad,612291,Aitor Fraga,3810.6626,0
+23,Spanish La Liga,188,Real Sociedad,479816,Jon Aramburu,4795.5585,644
+23,Spanish La Liga,188,Real Sociedad,472145,Aihen Muñoz,3930.898,123
+23,Spanish La Liga,188,Real Sociedad,216475,Igor Zubeldia,3781.4846,491
+23,Spanish La Liga,188,Real Sociedad,620617,Jon Martín,5171.9461,686
+23,Spanish La Liga,188,Real Sociedad,449931,Jon Pacheco,4264.8565,27
+23,Spanish La Liga,188,Real Sociedad,574458,Mamadou Sarr,3792.1223,354
+23,Spanish La Liga,188,Real Sociedad,201172,Álvaro Odriozola,4084.0014,0
+23,Spanish La Liga,188,Real Sociedad,499310,Héctor Fort,4335.69,87
+23,Spanish La Liga,188,Real Sociedad,631514,Iñaki Rupérez,100.0,0
+23,Spanish La Liga,188,Real Sociedad,612301,Luken Beitia,4136.0894,290
+23,Spanish La Liga,188,Real Sociedad,546812,Jon Gorrotxategi,4322.5612,252
+23,Spanish La Liga,188,Real Sociedad,488026,Beñat Turrientes,4022.3728,272
+23,Spanish La Liga,188,Real Sociedad,547455,Pablo Marín,3026.5894,67
+23,Spanish La Liga,188,Real Sociedad,224860,Carlos Soler,4662.1168,673
+23,Spanish La Liga,188,Real Sociedad,226541,Yangel Herrera,4582.5918,522
+23,Spanish La Liga,188,Real Sociedad,475612,Arsen Zakharyan,3803.6518,87
+23,Spanish La Liga,188,Real Sociedad,464166,Luka Sucic,4256.1997,681
+23,Spanish La Liga,188,Real Sociedad,634238,Ibai Aguirre,2732.0648,0
+23,Spanish La Liga,188,Real Sociedad,627656,Alex Lebarbier,3364.1338,0
+23,Spanish La Liga,188,Real Sociedad,471138,Ander Barrenetxea,4429.8879,484
+23,Spanish La Liga,188,Real Sociedad,507438,Orri Óskarsson,3517.8857,419
+23,Spanish La Liga,188,Real Sociedad,219000,Mikel Oyarzabal,4273.45,636
+23,Spanish La Liga,188,Real Sociedad,181284,Gonçalo Guedes,3764.2891,386
+23,Spanish La Liga,188,Real Sociedad,612309,Job Ochieng,4058.106,319
+23,Spanish La Liga,188,Real Sociedad,219271,Takefusa Kubo,5314.6309,311
+23,Spanish La Liga,188,Real Sociedad,437468,Sergio Gómez,5259.193,753
+23,Spanish La Liga,188,Real Sociedad,632509,Gorka Carrera,2916.4487,0
+23,Spanish La Liga,188,Real Sociedad,634254,Alex Marchal,3513.6682,134
+23,Spanish La Liga,179,Sevilla,111452,Odysseas Vlachodimos,4207.7576,913
+23,Spanish La Liga,179,Sevilla,592988,Fran González,100.0,0
+23,Spanish La Liga,179,Sevilla,464283,Juan Iglesias,3917.5135,891
+23,Spanish La Liga,179,Sevilla,551311,Julio Díaz,3199.3439,141
+23,Spanish La Liga,179,Sevilla,550816,Kike Salas,5045.1267,699
+23,Spanish La Liga,179,Sevilla,562922,Andrés Castrín,4562.5727,744
+23,Spanish La Liga,179,Sevilla,509285,Arouna Sangante,4192.1533,306
+23,Spanish La Liga,179,Sevilla,165804,Fábio Cardoso,3612.5263,0
+23,Spanish La Liga,179,Sevilla,213102,Gabriel Suazo,5010.5562,913
+23,Spanish La Liga,179,Sevilla,545998,José Ángel Carmona,4477.5636,109
+23,Spanish La Liga,179,Sevilla,182816,Marcão,3894.478,0
+23,Spanish La Liga,179,Sevilla,468426,Lucien Agoumé,4253.2724,913
+23,Spanish La Liga,179,Sevilla,428798,Giorgi Kochorashvili,4894.9576,298
+23,Spanish La Liga,179,Sevilla,429534,Rubén Vargas,4233.3526,81
+23,Spanish La Liga,179,Sevilla,550781,Manu Bueno,3373.2449,89
+23,Spanish La Liga,179,Sevilla,201178,Jon Guridi,3654.0367,397
+23,Spanish La Liga,179,Sevilla,461913,Youssouf Fofana,3730.9791,504
+23,Spanish La Liga,179,Sevilla,664217,Nico Guillén,100.0,102
+23,Spanish La Liga,179,Sevilla,446814,Alfon González,4944.2218,91
+23,Spanish La Liga,179,Sevilla,503537,Robbie Ure,3193.4959,580
+23,Spanish La Liga,179,Sevilla,493086,Peque Fernández,4010.6425,237
+23,Spanish La Liga,179,Sevilla,610206,Isaac Romero,3698.543,275
+23,Spanish La Liga,179,Sevilla,513530,Lucas Stassin,3764.341,250
+23,Spanish La Liga,179,Sevilla,449991,Félix Correia,4221.0953,379
+23,Spanish La Liga,179,Sevilla,250437,Chidera Ejuke,5520.2312,300
+23,Spanish La Liga,179,Sevilla,639309,Miguel Sierra,4485.444,589
+23,Spanish La Liga,191,Valencia,94878,Stole Dimitrievski,4706.4153,887
+23,Spanish La Liga,191,Valencia,442819,Cristian Rivero,3326.4637,0
+23,Spanish La Liga,191,Valencia,546600,Kayne van Oevelen,3962.603,0
+23,Spanish La Liga,191,Valencia,500759,Copete,4330.8941,0
+23,Spanish La Liga,191,Valencia,208135,Mouctar Diakhaby,4090.0229,364
+23,Spanish La Liga,191,Valencia,492898,César Tárrega,4045.7457,453
+23,Spanish La Liga,191,Valencia,467622,Justin de Haas,4169.5501,402
+23,Spanish La Liga,191,Valencia,132105,José Gayà,4569.8296,565
+23,Spanish La Liga,191,Valencia,96767,Dimitri Foulquier,3396.8984,0
+23,Spanish La Liga,191,Valencia,466044,Jesús Vázquez,4267.1321,407
+23,Spanish La Liga,191,Valencia,517333,Arnau Martínez,5275.2539,276
+23,Spanish La Liga,191,Valencia,170154,Pablo Maffeo,4189.7512,547
+23,Spanish La Liga,191,Valencia,637198,Iker Córdoba,2848.935,126
+23,Spanish La Liga,191,Valencia,619748,Marcos Navarro,2720.5825,0
+23,Spanish La Liga,191,Valencia,197024,Guido Rodríguez,4491.0304,515
+23,Spanish La Liga,191,Valencia,546540,Javi Guerra,4082.355,796
+23,Spanish La Liga,191,Valencia,444884,Harvey Elliott,4479.7599,161
+23,Spanish La Liga,191,Valencia,449576,Aliou Dieng,3340.389,277
+23,Spanish La Liga,191,Valencia,220191,Pepelu,5282.6573,809
+23,Spanish La Liga,191,Valencia,242169,Filip Ugrinic,4241.0125,627
+23,Spanish La Liga,191,Valencia,720320,Aaron Mayol,4779.1667,195
+23,Spanish La Liga,191,Valencia,614481,Ryunosuke Sato,3947.7291,322
+23,Spanish La Liga,191,Valencia,174932,Sergi Canós,3555.7432,0
+23,Spanish La Liga,191,Valencia,196878,Umar Sadiq,3403.4222,175
+23,Spanish La Liga,191,Valencia,220307,Arnaut Danjuma,4023.2007,712
+23,Spanish La Liga,191,Valencia,439716,Hugo Duro,3681.9762,441
+23,Spanish La Liga,191,Valencia,434941,Luis Rioja,4079.3328,172
+23,Spanish La Liga,191,Valencia,493072,Diego López,3747.8094,0
+23,Spanish La Liga,191,Valencia,240071,Dani Raba,4970.4309,127
+23,Spanish La Liga,191,Valencia,576682,David Otorbi,4944.4912,381
+23,Spanish La Liga,191,Valencia,609616,Aimar Blazquez,100.0,15
+23,Spanish La Liga,449,Villarreal,514664,Luiz Júnior,5207.4155,396
+23,Spanish La Liga,449,Villarreal,567601,Rubén Gómez,100.0,0
+23,Spanish La Liga,449,Villarreal,46506,Péter Gulácsi,4905.8292,488
+23,Spanish La Liga,449,Villarreal,445956,Logan Costa,4148.0009,183
+23,Spanish La Liga,449,Villarreal,484917,Alex Freeman,4820.5243,545
+23,Spanish La Liga,449,Villarreal,629907,Pau Navarro,3919.3938,375
+23,Spanish La Liga,449,Villarreal,234908,Juan Foyth,4845.1509,452
+23,Spanish La Liga,449,Villarreal,551230,Renato Veiga,4252.4736,787
+23,Spanish La Liga,449,Villarreal,536642,Santiago Mouriño,4671.2462,370
+23,Spanish La Liga,449,Villarreal,588993,Carlos Romero,4476.9961,471
+23,Spanish La Liga,449,Villarreal,484693,Sergi Cardona,4333.2359,457
+23,Spanish La Liga,449,Villarreal,665522,Alassane Diatta,100.0,0
+23,Spanish La Liga,449,Villarreal,513956,Alberto Moleiro,4300.2998,626
+23,Spanish La Liga,449,Villarreal,230071,Santi Comesaña,4614.0114,501
+23,Spanish La Liga,449,Villarreal,710081,Carlos Macià,480.6545,147
+23,Spanish La Liga,449,Villarreal,422453,Pape Gueye,5100.389,702
+23,Spanish La Liga,449,Villarreal,496694,Nathan-Dylan Saliba,3644.2109,390
+23,Spanish La Liga,449,Villarreal,93721,Gerard Moreno,4773.489,373
+23,Spanish La Liga,449,Villarreal,499209,Georges Mikautadze,4696.9222,518
+23,Spanish La Liga,449,Villarreal,500043,Ilias Akhomach,4482.102,352
+23,Spanish La Liga,449,Villarreal,424622,Tajon Buchanan,3505.0305,411
+23,Spanish La Liga,449,Villarreal,195735,Nicolas Pépé,5211.7049,453
+23,Spanish La Liga,449,Villarreal,565686,Tani Oluwaseyi,3329.7584,145
+23,Spanish La Liga,449,Villarreal,168580,Ayoze Pérez,4717.389,560
+24,French Ligue 1,2128,Angers,59957,Anthony Lopes,4181.0331,692
+24,French Ligue 1,2128,Angers,476882,Melvin Zinga,2620.4055,0
+24,French Ligue 1,2128,Angers,645307,Oumar Pona,811.088,0
+24,French Ligue 1,2128,Angers,209171,Carlens Arcus,3976.9684,440
+24,French Ligue 1,2128,Angers,512126,Ousmane Camara,3928.3804,527
+24,French Ligue 1,2128,Angers,633077,Joseph Kalulu,3416.379,523
+24,French Ligue 1,2128,Angers,658062,Marius Louër,4410.2441,62
+24,French Ligue 1,2128,Angers,228289,Jordan Lefort,4408.9824,557
+24,French Ligue 1,2128,Angers,608246,Lilian Raolisoa,4365.8709,287
+24,French Ligue 1,2128,Angers,565877,Louis Mouton,3909.8511,76
+24,French Ligue 1,2128,Angers,174969,Branco van den Boomen,4811.9653,692
+24,French Ligue 1,2128,Angers,574193,Yassin Belkhdim,3554.3043,647
+24,French Ligue 1,2128,Angers,606929,Emmanuel Biumla,3267.196,140
+24,French Ligue 1,2128,Angers,634346,Anthony Bermont,3280.7343,200
+24,French Ligue 1,2128,Angers,737638,Bané Diatta,1833.0122,151
+24,French Ligue 1,2128,Angers,193411,Haris Belkebla,3340.9658,110
+24,French Ligue 1,2128,Angers,523895,Mamadou Simbakoli,3112.8151,99
+24,French Ligue 1,2128,Angers,695695,Prosper Peter,3563.5503,288
+24,French Ligue 1,2128,Angers,532112,Amine Sbaï,3823.5673,632
+24,French Ligue 1,2128,Angers,473389,Jim Allevinah,3580.3253,547
+24,French Ligue 1,2128,Angers,501332,Amine El Ouazzani,3296.6531,519
+24,French Ligue 1,2128,Angers,619025,Harouna Djibirin,3880.493,152
+24,French Ligue 1,138,Auxerre,107098,Paul Nardi,3799.3138,95
+24,French Ligue 1,138,Auxerre,587304,Mamadou Diop,3461.9846,596
+24,French Ligue 1,138,Auxerre,180804,Axel Tuanzebe,4115.1533,385
+24,French Ligue 1,138,Auxerre,695285,Telli Siwe,3463.2145,0
+24,French Ligue 1,138,Auxerre,620069,Christ Makosso,3055.2728,424
+24,French Ligue 1,138,Auxerre,492975,Sinaly Diomandé,3912.0108,205
+24,French Ligue 1,138,Auxerre,464984,Fredrik Oppegård,3553.9261,416
+24,French Ligue 1,138,Auxerre,486430,Bryan Okoh,3948.1551,0
+24,French Ligue 1,138,Auxerre,552015,Lamine Sy,3697.3405,683
+24,French Ligue 1,138,Auxerre,519343,Marvin Senaya,4582.842,0
+24,French Ligue 1,138,Auxerre,645666,Rayan Mandengue,100.0,78
+24,French Ligue 1,138,Auxerre,697407,Elikya Legros,3009.9416,184
+24,French Ligue 1,138,Auxerre,584863,Clément Akpa,4257.8484,673
+24,French Ligue 1,138,Auxerre,627208,Sékou Fofana,3570.7291,0
+24,French Ligue 1,138,Auxerre,545272,Kévin Danois,5042.3291,692
+24,French Ligue 1,138,Auxerre,200958,Assane Dioussé,3179.9807,0
+24,French Ligue 1,138,Auxerre,466117,Naouirou Ahamada,3575.8264,478
+24,French Ligue 1,138,Auxerre,458297,Pierre Ekwah,4565.513,68
+24,French Ligue 1,138,Auxerre,441240,Romain Faivre,4642.4359,418
+24,French Ligue 1,138,Auxerre,725053,Lamfia Dioubaté,920.0661,55
+24,French Ligue 1,138,Auxerre,659392,Tidiane Devernois,100.0,0
+24,French Ligue 1,138,Auxerre,718826,Yvan Zaddy,100.0,0
+24,French Ligue 1,138,Auxerre,549914,Arthur Piedfort,3619.8567,500
+24,French Ligue 1,138,Auxerre,669341,Aristide Zossou,1914.1084,150
+24,French Ligue 1,138,Auxerre,592515,Rémy Labeau Lascary,3969.9108,276
+24,French Ligue 1,138,Auxerre,433979,Cameron Archer,3312.8257,459
+24,French Ligue 1,138,Auxerre,209049,Namaso,3724.6747,600
+24,French Ligue 1,138,Auxerre,659396,Ryan Rodin,253.1955,0
+24,French Ligue 1,138,Auxerre,723038,Mamoudou Cissokho,100.0,0
+24,French Ligue 1,138,Auxerre,688404,Wei Xiangxin,3552.0831,0
+24,French Ligue 1,862,Brest,477192,Egil Selvik,3911.2911,690
+24,French Ligue 1,862,Brest,546635,Bradley Locko,4540.261,685
+24,French Ligue 1,862,Brest,141109,Gautier Lloris,4518.0358,561
+24,French Ligue 1,862,Brest,162316,Brendan Chardonnet,4343.9513,0
+24,French Ligue 1,862,Brest,659788,Justin Bourgault,3684.5702,5
+24,French Ligue 1,862,Brest,622398,Luck Zogbé,4055.2602,81
+24,French Ligue 1,862,Brest,92527,Kenny Lala,4159.5037,609
+24,French Ligue 1,862,Brest,678291,Raphaël Le Guen,4903.582,494
+24,French Ligue 1,862,Brest,524040,Mamady Diambou,2852.9094,143
+24,French Ligue 1,862,Brest,549915,Joseph Nonge,2913.4124,233
+24,French Ligue 1,862,Brest,243741,Hugo Magnetti,3686.2833,486
+24,French Ligue 1,862,Brest,477711,Joris Chotard,3729.8145,648
+24,French Ligue 1,862,Brest,559827,Kamory Doumbia,5047.3878,589
+24,French Ligue 1,862,Brest,203349,Lucas Tousart,3522.9538,366
+24,French Ligue 1,862,Brest,586343,Pathé Mboup,3329.464,580
+24,French Ligue 1,862,Brest,612865,Giovani Versini,3136.728,165
+24,French Ligue 1,862,Brest,628698,Noah Edjouma,3626.9882,52
+24,French Ligue 1,862,Brest,430510,Mama Baldé,3953.3328,260
+24,French Ligue 1,862,Brest,168539,Ludovic Ajorque,3824.1122,670
+24,French Ligue 1,862,Brest,652158,Ibrahim Yayiya Kanté,100.0,29
+24,French Ligue 1,862,Brest,669911,Mathis Lainé,100.0,29
+24,French Ligue 1,862,Brest,640621,Djylian N'Guessan,3337.2346,43
+24,French Ligue 1,141,Le Havre,422215,Arnaud Bodart,3773.0858,0
+24,French Ligue 1,141,Le Havre,196111,Lionel Mpasi-Nzau,3783.9364,293
+24,French Ligue 1,141,Le Havre,167455,Gauthier Gallon,3488.031,393
+24,French Ligue 1,141,Le Havre,240864,Ahmed Touba,3767.892,589
+24,French Ligue 1,141,Le Havre,555929,Elias Jelert,3525.9977,297
+24,French Ligue 1,141,Le Havre,219268,Ayumu Seko,3256.2109,560
+24,French Ligue 1,141,Le Havre,750309,Djibril Ouziad,4645.5138,421
+24,French Ligue 1,141,Le Havre,73954,Vincent Sasso,4083.3592,175
+24,French Ligue 1,141,Le Havre,691225,Stephan Zagadou,3811.0743,0
+24,French Ligue 1,141,Le Havre,465702,Timothée Pembélé,4270.2966,214
+24,French Ligue 1,141,Le Havre,578052,Junior Mwanga,3955.4834,390
+24,French Ligue 1,141,Le Havre,538786,Amir Richardson,4131.0966,662
+24,French Ligue 1,141,Le Havre,490330,Rassoul Ndiaye,4311.2369,444
+24,French Ligue 1,141,Le Havre,547866,Kaito Mizuta,3355.7764,178
+24,French Ligue 1,141,Le Havre,538788,Mathéo Bodmer,100.0,0
+24,French Ligue 1,141,Le Havre,587583,Simon Ebonog,3440.1025,657
+24,French Ligue 1,141,Le Havre,620407,Ismaïl Bouneb,100.0,29
+24,French Ligue 1,141,Le Havre,664882,Daren Mosengo,1685.6644,10
+24,French Ligue 1,141,Le Havre,195480,Josh Maja,3313.6354,423
+24,French Ligue 1,141,Le Havre,449784,Felix Mambimbi,3273.935,0
+24,French Ligue 1,141,Le Havre,620409,Joan Tincres,428.3429,0
+24,French Ligue 1,141,Le Havre,217487,Ally Samatta,3453.6042,655
+24,French Ligue 1,141,Le Havre,711491,Enzo Koffi,3611.8652,195
+24,French Ligue 1,141,Le Havre,685433,Sota Nakamura,3033.4418,332
+24,French Ligue 1,141,Le Havre,634376,Rayan Fofana,4093.8303,196
+24,French Ligue 1,920,Le Mans,498382,Ewan Hatfout,3838.0779,218
+24,French Ligue 1,920,Le Mans,222388,Nicolas Kocik,4243.6027,481
+24,French Ligue 1,920,Le Mans,225893,Harold Voyer,3581.8333,579
+24,French Ligue 1,920,Le Mans,694190,João Almeida,2944.998,0
+24,French Ligue 1,920,Le Mans,665236,Noa Boissé,3343.7326,472
+24,French Ligue 1,920,Le Mans,519534,Raúl Torrente,3313.69,80
+24,French Ligue 1,920,Le Mans,213576,Samuel Yohou,2951.9759,411
+24,French Ligue 1,920,Le Mans,433731,Lucas Buades,4273.4143,276
+24,French Ligue 1,920,Le Mans,102747,Djibril Sidibé,4335.3297,248
+24,French Ligue 1,920,Le Mans,511500,Théo Eyoum,3988.0248,207
+24,French Ligue 1,920,Le Mans,561736,Lucas Calodat,3403.3314,418
+24,French Ligue 1,920,Le Mans,653530,Rayan Bamba,3151.7277,522
+24,French Ligue 1,920,Le Mans,432990,Yasser Larouci,3552.1532,242
+24,French Ligue 1,920,Le Mans,462628,Edwin Quarshie,2459.076,0
+24,French Ligue 1,920,Le Mans,482549,Alexandre Lauray,2940.4501,401
+24,French Ligue 1,920,Le Mans,477712,Jean Vercruysse,3196.1915,416
+24,French Ligue 1,920,Le Mans,729203,Adil Bourabaa,3944.2742,412
+24,French Ligue 1,920,Le Mans,587082,Daouda Traoré,3024.1107,91
+24,French Ligue 1,920,Le Mans,628902,Martin Rossignol,2120.6659,0
+24,French Ligue 1,920,Le Mans,560489,Lucas Bretelle,3173.7605,436
+24,French Ligue 1,920,Le Mans,437670,Billal Brahimi,4867.803,131
+24,French Ligue 1,920,Le Mans,221456,Antoine Rabillard,2556.6297,222
+24,French Ligue 1,920,Le Mans,214254,Habib Diallo,3559.2988,210
+24,French Ligue 1,920,Le Mans,442793,Louis Mafouta,2819.5002,640
+24,French Ligue 1,920,Le Mans,701214,William Harhouz,3029.3859,50
+24,French Ligue 1,920,Le Mans,222862,Dame Gueye,3120.7828,425
+24,French Ligue 1,920,Le Mans,563115,Erwan Colas,3101.5077,34
+24,French Ligue 1,920,Le Mans,726962,Enzo Vágner,100.0,0
+24,French Ligue 1,142,Lens,42766,Régis Gurtner,3546.5408,0
+24,French Ligue 1,142,Lens,59956,Mathieu Gorgelin,4387.379,0
+24,French Ligue 1,142,Lens,584845,Robin Risser,4441.401,692
+24,French Ligue 1,142,Lens,448114,Jhoanner Chávez,2486.4328,0
+24,French Ligue 1,142,Lens,115327,Ruben Aguilar,4608.636,475
+24,French Ligue 1,142,Lens,484668,Maik Nawrocki,4961.3827,167
+24,French Ligue 1,142,Lens,634897,Nidal Celik,3842.3037,0
+24,French Ligue 1,142,Lens,503543,Samson Baidoo,4448.4085,78
+24,French Ligue 1,142,Lens,221987,Matthieu Udol,4789.7695,507
+24,French Ligue 1,142,Lens,462116,Jean-Clair Todibo,3966.6637,153
+24,French Ligue 1,142,Lens,468266,Saud Abdulhamid,4432.8615,87
+24,French Ligue 1,142,Lens,176501,Jonathan Gradit,4835.2696,161
+24,French Ligue 1,142,Lens,596121,Ismaëlo Ganiou,5105.1298,464
+24,French Ligue 1,142,Lens,634379,Souleymane Sagnan,4757.9249,272
+24,French Ligue 1,142,Lens,634871,Kyllian Antonio,4298.2155,488
+24,French Ligue 1,142,Lens,622024,Andrija Bulatovic,4396.1325,315
+24,French Ligue 1,142,Lens,562049,Yassine Titraoui,4742.6714,390
+24,French Ligue 1,142,Lens,97471,Thorgan Hazard,4254.4753,190
+24,French Ligue 1,142,Lens,218244,Amadou Haidara,4538.7725,285
+24,French Ligue 1,142,Lens,204730,Michaël Cuisance,3975.6378,413
+24,French Ligue 1,142,Lens,713719,Mezian Mesloub,546.6204,148
+24,French Ligue 1,142,Lens,204188,Florian Sotoca,4080.8312,205
+24,French Ligue 1,142,Lens,95434,Florian Thauvin,5115.18,663
+24,French Ligue 1,142,Lens,199670,Odsonne Édouard,3906.685,281
+24,French Ligue 1,142,Lens,516211,Abdallah Sima,3961.8476,400
+24,French Ligue 1,142,Lens,484672,Michal Skoras,4071.8553,401
+24,French Ligue 1,142,Lens,503721,Junior Kadile,3704.8679,97
+24,French Ligue 1,142,Lens,515168,Franjo Ivanović,4325.2614,245
+24,French Ligue 1,429,Lille,424992,Berke Özer,4689.157,587
+24,French Ligue 1,429,Lille,473197,Orlando Gill,3743.2317,94
+24,French Ligue 1,429,Lille,621219,Loun Srdanovic,3426.1224,0
+24,French Ligue 1,429,Lille,538078,Nathan Ngoy,3745.1866,582
+24,French Ligue 1,429,Lille,512253,Alexsandro,4872.4664,587
+24,French Ligue 1,429,Lille,244560,Romain Perraud,4907.1197,554
+24,French Ligue 1,429,Lille,588181,Tiago Santos,4434.6918,509
+24,French Ligue 1,429,Lille,465691,Tanguy Nianzou,4256.175,194
+24,French Ligue 1,429,Lille,180182,Calvin Verdonk,4890.7804,141
+24,French Ligue 1,429,Lille,669390,Isaac Cossier,2877.6623,18
+24,French Ligue 1,429,Lille,669414,Maxima Goffi,100.0,172
+24,French Ligue 1,429,Lille,126407,Nabil Bentaleb,4180.1594,573
+24,French Ligue 1,429,Lille,499450,Ethan Mbappé,4500.5403,370
+24,French Ligue 1,429,Lille,484842,Hákon Arnar Haraldsson,4386.3718,520
+24,French Ligue 1,429,Lille,481503,Maurits Kjaergaard,3279.472,183
+24,French Ligue 1,429,Lille,586855,Ngal'ayel Mukau,3364.542,432
+24,French Ligue 1,429,Lille,55948,Benjamin André,4691.3165,301
+24,French Ligue 1,429,Lille,476887,Dilane Bakwa,5081.7868,357
+24,French Ligue 1,429,Lille,44346,Olivier Giroud,3002.1044,435
+24,French Ligue 1,429,Lille,471203,Osame Sahraoui,4505.5022,131
+24,French Ligue 1,429,Lille,451341,Ayase Ueda,4202.7909,247
+24,French Ligue 1,429,Lille,574035,Başar Önal,3675.8683,224
+24,French Ligue 1,429,Lille,220560,Gaëtan Perrin,4972.9587,151
+24,French Ligue 1,429,Lille,531092,Hamza Igamane,4120.1659,0
+24,French Ligue 1,429,Lille,669409,Soriba Diaoune,4521.3692,29
+24,French Ligue 1,694,Lorient,75987,Benjamin Leroy,3907.1605,0
+24,French Ligue 1,694,Lorient,194188,Bingourou Kamara,3424.4629,0
+24,French Ligue 1,694,Lorient,100952,Yvon Mvogo,4022.4496,673
+24,French Ligue 1,694,Lorient,199663,Alec Georgen,4469.9634,99
+24,French Ligue 1,694,Lorient,422480,Montassar Talbi,4471.8628,673
+24,French Ligue 1,694,Lorient,476401,Formose Mendy,4345.5696,0
+24,French Ligue 1,694,Lorient,591255,Dembo Sylla,2977.5765,651
+24,French Ligue 1,694,Lorient,584940,Srdjan Kuzmic,3874.1332,0
+24,French Ligue 1,694,Lorient,476391,Nathaniel Adjei,3898.2118,650
+24,French Ligue 1,694,Lorient,651819,Arsène Kouassi,3809.6402,673
+24,French Ligue 1,694,Lorient,551410,Nosa Edward Obaretin,3667.7305,32
+24,French Ligue 1,694,Lorient,624764,Panos Katseris,3063.5728,186
+24,French Ligue 1,694,Lorient,512745,Isaak Touré,4497.9094,182
+24,French Ligue 1,694,Lorient,465681,Bandiougou Fadiga,2532.6925,0
+24,French Ligue 1,694,Lorient,533146,Noah Cadiou,3870.436,664
+24,French Ligue 1,694,Lorient,549737,Théo Le Bris,3963.7211,295
+24,French Ligue 1,694,Lorient,199666,Jean-Victor Makengo,3870.3885,629
+24,French Ligue 1,694,Lorient,725822,Daniel Semedo,100.0,0
+24,French Ligue 1,694,Lorient,665234,Gabin Bernardeau,3217.2765,450
+24,French Ligue 1,694,Lorient,606371,Arthur Avom,4320.3747,456
+24,French Ligue 1,694,Lorient,530081,Noah Mbamba,3998.5264,147
+24,French Ligue 1,694,Lorient,626970,Mohamed Bamba,3599.6274,0
+24,French Ligue 1,694,Lorient,513456,Isak Jensen,3925.9324,172
+24,French Ligue 1,694,Lorient,250182,Aiyegun Tosin,3199.338,52
+24,French Ligue 1,694,Lorient,546613,Ibrahima Baldé,3163.1111,270
+24,French Ligue 1,694,Lorient,482432,Souleymane Faye,3430.0884,94
+24,French Ligue 1,694,Lorient,724962,Mamadou Koné,3662.3727,350
+24,French Ligue 1,143,Lyon,212873,Dominik Greif,4705.5009,487
+24,French Ligue 1,143,Lyon,511928,Justin Bengui,2822.0981,0
+24,French Ligue 1,143,Lyon,213199,Rémy Descamps,3833.4561,195
+24,French Ligue 1,143,Lyon,86479,Nicolás Tagliafico,4713.9671,80
+24,French Ligue 1,143,Lyon,622748,Zachary Athekame,3630.9934,682
+24,French Ligue 1,143,Lyon,475344,Abner Vinícius,4845.115,490
+24,French Ligue 1,143,Lyon,199170,Moussa Niakhaté,4756.0934,489
+24,French Ligue 1,143,Lyon,459633,Felix Bacher,4189.5437,594
+24,French Ligue 1,143,Lyon,501735,Ruben Kluivert,3637.5007,120
+24,French Ligue 1,143,Lyon,189781,Clinton Mata,3975.2512,195
+24,French Ligue 1,143,Lyon,632793,Steeve Kango,100.0,0
+24,French Ligue 1,143,Lyon,624682,Mohamed Ouédraogo,3183.9979,96
+24,French Ligue 1,143,Lyon,669580,Noham Kamara,100.0,0
+24,French Ligue 1,143,Lyon,481405,Mads Bidstrup,3256.5093,551
+24,French Ligue 1,143,Lyon,426634,Tanner Tessmann,4200.7765,174
+24,French Ligue 1,143,Lyon,168568,Corentin Tolisso,5112.4643,547
+24,French Ligue 1,143,Lyon,465954,Pavel Sulc,3625.0822,445
+24,French Ligue 1,143,Lyon,695367,Khalis Merah,3224.1961,91
+24,French Ligue 1,143,Lyon,440148,Tyler Morton,4366.4615,469
+24,French Ligue 1,143,Lyon,578610,Noah Nartey,3742.1261,232
+24,French Ligue 1,143,Lyon,564992,Ernest Nuamah,4332.193,386
+24,French Ligue 1,143,Lyon,219274,Keito Nakamura,4080.9728,78
+24,French Ligue 1,143,Lyon,235084,Loïs Openda,4226.5759,417
+24,French Ligue 1,143,Lyon,560114,Julien Duranville,3543.3383,128
+24,French Ligue 1,143,Lyon,632700,Kaïl Boudache,3604.5476,318
+24,French Ligue 1,143,Lyon,672280,Adil Hamdani,100.0,0
+24,French Ligue 1,143,Lyon,640619,Rémi Himbert,2302.1884,64
+24,French Ligue 1,144,Marseille,216272,Jeffrey de Lange,3531.0668,682
+24,French Ligue 1,144,Marseille,432711,CJ Egan-Riley,4528.5161,659
+24,French Ligue 1,144,Marseille,228760,Derek Cornelius,4172.4668,45
+24,French Ligue 1,144,Marseille,544099,Bamo Meïté,4286.2199,0
+24,French Ligue 1,144,Marseille,210494,Nayef Aguerd,5200.9119,457
+24,French Ligue 1,144,Marseille,184943,Ulisses Garcia,4491.5874,23
+24,French Ligue 1,144,Marseille,109533,Emerson,5031.6003,664
+24,French Ligue 1,144,Marseille,560255,Alexi Koum,100.0,0
+24,French Ligue 1,144,Marseille,633742,Kelyann Bezahaf,100.0,109
+24,French Ligue 1,144,Marseille,593149,Hilan Slimani,100.0,0
+24,French Ligue 1,144,Marseille,582399,Tochukwu Nnadi,2879.3224,157
+24,French Ligue 1,144,Marseille,209041,Angel Gomes,3861.6928,489
+24,French Ligue 1,144,Marseille,462609,Himad Abdelli,4897.677,566
+24,French Ligue 1,144,Marseille,88754,Geoffrey Kondogbia,4369.1332,214
+24,French Ligue 1,144,Marseille,132015,Pierre-Emile Højbjerg,5724.8382,488
+24,French Ligue 1,144,Marseille,633075,Nouhoum Kamissoko,100.0,152
+24,French Ligue 1,144,Marseille,229608,Amine Harit,4447.223,593
+24,French Ligue 1,144,Marseille,247400,Amine Gouiri,4724.2976,641
+24,French Ligue 1,144,Marseille,115382,Neal Maupay,3197.5071,174
+24,French Ligue 1,144,Marseille,483320,Igor Paixão,4539.075,472
+24,French Ligue 1,144,Marseille,215473,Timothy Weah,4087.0192,564
+24,French Ligue 1,144,Marseille,457269,Faris Moumbagna,987.9122,46
+24,French Ligue 1,144,Marseille,653269,Tadjidine Mmadi,100.0,30
+24,French Ligue 1,144,Marseille,634422,Keyliane Abdallah,2747.7099,203
+24,French Ligue 1,144,Marseille,673085,Ugo El Kadmiri,100.0,0
+24,French Ligue 1,146,Monaco,68675,Lukas Hradecky,4253.4576,684
+24,French Ligue 1,146,Monaco,428266,Philipp Köhn,4443.434,0
+24,French Ligue 1,146,Monaco,520403,Vanderson,4763.6358,615
+24,French Ligue 1,146,Monaco,93264,Eric Dier,5013.0466,588
+24,French Ligue 1,146,Monaco,222695,Jordan Teze,3944.9618,64
+24,French Ligue 1,146,Monaco,578500,Christian Mawissa,4580.8846,38
+24,French Ligue 1,146,Monaco,483078,Flávio Nazinho,4264.7182,670
+24,French Ligue 1,146,Monaco,450527,Mohammed Salisu,5225.2098,70
+24,French Ligue 1,146,Monaco,612589,Sadibou Sané,4601.6757,684
+24,French Ligue 1,146,Monaco,212701,Denis Zakaria,4380.742,590
+24,French Ligue 1,146,Monaco,161950,Aleksandr Golovin,4546.7928,659
+24,French Ligue 1,146,Monaco,585597,Lamine Camara,5175.0465,684
+24,French Ligue 1,146,Monaco,549946,Stanis Idumbo,4046.5915,373
+24,French Ligue 1,146,Monaco,157882,Takumi Minamino,3637.7891,52
+24,French Ligue 1,146,Monaco,633711,Pape Cabral,100.0,19
+24,French Ligue 1,146,Monaco,604124,Mamadou Coulibaly,3592.2512,217
+24,French Ligue 1,146,Monaco,586257,Edan Diop,4072.4198,167
+24,French Ligue 1,146,Monaco,722369,Anis Soubeir,100.0,96
+24,French Ligue 1,146,Monaco,708057,Safouane Benzahra,100.0,54
+24,French Ligue 1,146,Monaco,633698,Ilane Touré,100.0,14
+24,French Ligue 1,146,Monaco,652152,Mathys Detourbet,3866.7572,156
+24,French Ligue 1,146,Monaco,232223,Folarin Balogun,4245.6776,87
+24,French Ligue 1,146,Monaco,503726,Matthis Abline,4594.6705,347
+24,French Ligue 1,146,Monaco,444880,Mika Biereth,3587.8045,72
+24,French Ligue 1,146,Monaco,569020,Paris Brunner,4097.9675,413
+24,French Ligue 1,146,Monaco,465607,Ansu Fati,4714.3105,86
+24,French Ligue 1,1395,Nice,231875,Yehvann Diouf,4350.8242,681
+24,French Ligue 1,1395,Nice,245485,Ali Abdi,4296.7479,63
+24,French Ligue 1,1395,Nice,510136,Mohamed Abdelmonem,4716.1559,545
+24,French Ligue 1,1395,Nice,495542,Niels Nkounkou,4424.4906,424
+24,French Ligue 1,1395,Nice,538452,Antoine Mendy,4646.3349,139
+24,French Ligue 1,1395,Nice,511344,Alidu Seidu,4970.5952,53
+24,French Ligue 1,1395,Nice,611560,Moise Bombito,4109.3235,0
+24,French Ligue 1,1395,Nice,619512,Hamza Koutoune,2619.5823,27
+24,French Ligue 1,1395,Nice,221095,Jonathan Clauss,5003.4721,644
+24,French Ligue 1,1395,Nice,480779,Hicham Boudaoui,4187.7553,167
+24,French Ligue 1,1395,Nice,232182,Gauthier Hein,5209.214,599
+24,French Ligue 1,1395,Nice,122775,Morgan Sanson,3525.9716,8
+24,French Ligue 1,1395,Nice,460267,Sofiane Diop,4727.6151,308
+24,French Ligue 1,1395,Nice,107258,Laurent Abergel,4296.7076,0
+24,French Ligue 1,1395,Nice,632701,Issiaga Camara,1994.7558,0
+24,French Ligue 1,1395,Nice,41189,Axel Witsel,3993.214,516
+24,French Ligue 1,1395,Nice,672279,Xavier Mandza,4700.0587,666
+24,French Ligue 1,1395,Nice,750207,Aboulaye Camara,100.0,9
+24,French Ligue 1,1395,Nice,658332,Djibril Coulibaly,3343.3678,500
+24,French Ligue 1,1395,Nice,420566,Youssouf Ndayishimiye,4375.6717,643
+24,French Ligue 1,1395,Nice,632699,Everton,1618.1874,126
+24,French Ligue 1,1395,Nice,488284,Salis Abdul Samed,2571.6618,0
+24,French Ligue 1,1395,Nice,533339,Mohamed Amoura,4158.5097,393
+24,French Ligue 1,1395,Nice,477724,Elye Wahi,3113.9563,468
+24,French Ligue 1,1395,Nice,469169,Isak Jansson,3582.4283,48
+24,French Ligue 1,1395,Nice,469323,Nathan Ngoumou,4462.0873,173
+24,French Ligue 1,1395,Nice,751514,Djelan Morana,100.0,13
+24,French Ligue 1,1395,Nice,578498,Zoumana Diallo,100.0,60
+24,French Ligue 1,2338,Paris FC,52482,Kevin Trapp,4481.1955,683
+24,French Ligue 1,2338,Paris FC,502436,Obed Nkambadio,4240.8507,0
+24,French Ligue 1,2338,Paris FC,476404,Mamadou Mbow,4341.3704,213
+24,French Ligue 1,2338,Paris FC,448093,Otávio,4369.6246,231
+24,French Ligue 1,2338,Paris FC,174528,Hamari Traoré,3875.1166,439
+24,French Ligue 1,2338,Paris FC,560247,Nhoa Sangui,3932.4827,0
+24,French Ligue 1,2338,Paris FC,546199,Yoan Koré,2838.7513,0
+24,French Ligue 1,2338,Paris FC,241059,Thibault De Smet,3542.3602,42
+24,French Ligue 1,2338,Paris FC,482380,Samir Chergui,3765.0154,444
+24,French Ligue 1,2338,Paris FC,550090,Diego Coppola,4513.7318,683
+24,French Ligue 1,2338,Paris FC,209874,Vincent Marchetti,3861.8993,22
+24,French Ligue 1,2338,Paris FC,683822,Zabi,2582.8385,97
+24,French Ligue 1,2338,Paris FC,511182,Ilan Kebbal,5547.0958,564
+24,French Ligue 1,2338,Paris FC,624926,Adama Camara,4318.592,651
+24,French Ligue 1,2338,Paris FC,213965,Maxime Lopez,5536.5822,604
+24,French Ligue 1,2338,Paris FC,694358,Rudy Matondo,3613.7348,232
+24,French Ligue 1,2338,Paris FC,212325,Pierre Lees-Melou,4577.0997,664
+24,French Ligue 1,2338,Paris FC,551976,Pablo Pagis,4711.1521,539
+24,French Ligue 1,2338,Paris FC,445970,Lassine Sinayoko,4982.3649,640
+24,French Ligue 1,2338,Paris FC,424920,Jean-Philippe Krasso,4188.8647,10
+24,French Ligue 1,2338,Paris FC,487702,Luca Koleosho,3333.6014,487
+24,French Ligue 1,2338,Paris FC,630700,Omar Sissoko,3249.7504,40
+24,French Ligue 1,2338,Paris FC,181441,Moses Simon,4313.341,169
+24,French Ligue 1,2338,Paris FC,199672,Jonathan Ikone,3828.1069,36
+24,French Ligue 1,149,Paris Saint-Germain,485335,Lucas Chevalier,4647.3594,0
+24,French Ligue 1,149,Paris Saint-Germain,242194,Matvey Safonov,4764.2343,684
+24,French Ligue 1,149,Paris Saint-Germain,223760,Achraf Hakimi,5395.1321,436
+24,French Ligue 1,149,Paris Saint-Germain,534317,Beraldo,5308.6307,223
+24,French Ligue 1,149,Paris Saint-Germain,116406,Marquinhos,5201.1333,487
+24,French Ligue 1,149,Paris Saint-Germain,477580,Ilya Zabarnyi,4706.0356,196
+24,French Ligue 1,149,Paris Saint-Germain,101188,Lucas Digne,4682.1416,177
+24,French Ligue 1,149,Paris Saint-Germain,174888,Lucas Hernández,5067.2597,325
+24,French Ligue 1,149,Paris Saint-Germain,465206,Nuno Mendes,5768.4075,231
+24,French Ligue 1,149,Paris Saint-Germain,448102,Willian Pacho,4056.8476,487
+24,French Ligue 1,149,Paris Saint-Germain,201379,Fabián Ruiz,5279.5663,350
+24,French Ligue 1,149,Paris Saint-Germain,555894,Maghnes Akliouche,4788.8718,439
+24,French Ligue 1,149,Paris Saint-Germain,437858,Vitinha,6031.0568,542
+24,French Ligue 1,149,Paris Saint-Germain,499448,Senny Mayulu,3948.1824,23
+24,French Ligue 1,149,Paris Saint-Germain,619825,Dro Fernández,3779.9242,169
+24,French Ligue 1,149,Paris Saint-Germain,550840,Warren Zaïre-Emery,4373.7579,540
+24,French Ligue 1,149,Paris Saint-Germain,551150,João Neves,5444.6346,482
+24,French Ligue 1,149,Paris Saint-Germain,440668,Khvicha Kvaratskhelia,6048.5517,401
+24,French Ligue 1,149,Paris Saint-Germain,224444,Ferran Torres,4124.6398,471
+24,French Ligue 1,149,Paris Saint-Germain,219438,Ousmane Dembélé,6587.3609,259
+24,French Ligue 1,149,Paris Saint-Germain,570810,Désiré Doué,5787.1464,384
+24,French Ligue 1,149,Paris Saint-Germain,568465,Mika Godts,4849.3502,204
+24,French Ligue 1,149,Paris Saint-Germain,592883,Quentin Ndjantou,3000.7641,0
+24,French Ligue 1,150,Rennes,206935,Nicolas Lemaître,4560.5982,107
+24,French Ligue 1,150,Rennes,102836,Brice Samba,4697.6652,586
+24,French Ligue 1,150,Rennes,492373,Charlie Cresswell,4959.9524,694
+24,French Ligue 1,150,Rennes,500168,Gonçalo Oliveira,4212.8915,0
+24,French Ligue 1,150,Rennes,223353,Bryan Reynolds,3828.6093,254
+24,French Ligue 1,150,Rennes,634263,Mahamadou Nagida,5079.8371,391
+24,French Ligue 1,150,Rennes,489887,Anthony Rouault,4601.0287,394
+24,French Ligue 1,150,Rennes,531003,Quentin Merlin,4499.2429,243
+24,French Ligue 1,150,Rennes,619501,Abdelhamid Ait Boudlal,4225.1155,299
+24,French Ligue 1,150,Rennes,616174,Ayanda Sishuba,2530.1209,0
+24,French Ligue 1,150,Rennes,606701,Djaoui Cissé,3970.29,94
+24,French Ligue 1,150,Rennes,234516,Sebastian Szymański,3978.8698,341
+24,French Ligue 1,150,Rennes,193539,Valentin Rongier,4935.6661,613
+24,French Ligue 1,150,Rennes,115961,Adrien Thomasson,4528.9868,531
+24,French Ligue 1,150,Rennes,442264,Mahdi Camara,4084.3511,470
+24,French Ligue 1,150,Rennes,140040,Przemyslaw Frankowski,4609.0366,499
+24,French Ligue 1,150,Rennes,468658,Estéban Lepaul,3937.7554,580
+24,French Ligue 1,150,Rennes,213940,Ludovic Blas,4775.6179,313
+24,French Ligue 1,150,Rennes,426342,Mousa Al Tamari,3883.1746,416
+24,French Ligue 1,150,Rennes,564406,Eliezer Mayenda,4242.856,150
+24,French Ligue 1,150,Rennes,468488,Boulaye Dia,3071.5995,125
+24,French Ligue 1,150,Rennes,692877,Elías Legendre Quiñónez,100.0,0
+24,French Ligue 1,150,Rennes,684058,Henrick Do Marcolino,100.0,16
+24,French Ligue 1,150,Rennes,235050,Arnaud Nordin,4256.691,115
+24,French Ligue 1,150,Rennes,495382,Issa Soumaré,4353.7008,385
+24,French Ligue 1,153,Strasbourg,508479,Filip Jørgensen,4374.7534,690
+24,French Ligue 1,153,Strasbourg,586183,Miłosz Piekutowski,3392.9579,0
+24,French Ligue 1,153,Strasbourg,622116,Jeyland Mitchell,3879.4128,575
+24,French Ligue 1,153,Strasbourg,511975,Ismaël Doukouré,3391.6372,273
+24,French Ligue 1,153,Strasbourg,569598,Mateo Del Blanco,3945.4571,26
+24,French Ligue 1,153,Strasbourg,591382,Genesis Antwi,3516.6879,672
+24,French Ligue 1,153,Strasbourg,614167,Lucas Høgsberg,4254.4571,218
+24,French Ligue 1,153,Strasbourg,628995,Karim Coulibaly,3384.867,237
+24,French Ligue 1,153,Strasbourg,637705,Oso,4506.6252,491
+24,French Ligue 1,153,Strasbourg,531375,Maxi Oyedele,3587.1175,0
+24,French Ligue 1,153,Strasbourg,427420,Giovanni Reyna,4216.6402,456
+24,French Ligue 1,153,Strasbourg,484405,Sebastian Nanasi,4442.8486,394
+24,French Ligue 1,153,Strasbourg,491007,Dário Essugo,4657.7107,284
+24,French Ligue 1,153,Strasbourg,601946,Pape Demba Diop,4607.8814,532
+24,French Ligue 1,153,Strasbourg,569691,Diogo Sousa,3739.1975,484
+24,French Ligue 1,153,Strasbourg,549068,Omari Kellyman,3319.412,0
+24,French Ligue 1,153,Strasbourg,631877,Tyrese Noubissie,100.0,0
+24,French Ligue 1,153,Strasbourg,643307,Samir El Mourabet,4285.2956,183
+24,French Ligue 1,153,Strasbourg,648131,Benjamin Brantlind,2275.8723,0
+24,French Ligue 1,153,Strasbourg,476888,Sékou Mara,3733.7265,83
+24,French Ligue 1,153,Strasbourg,499724,Samuel Amo-Ameyaw,4262.3179,278
+24,French Ligue 1,153,Strasbourg,596761,Joaquín Panichelli,4420.5436,0
+24,French Ligue 1,153,Strasbourg,617054,Deivid Washington,3702.4097,0
+24,French Ligue 1,153,Strasbourg,576786,Fabio Baldé,3408.4055,107
+24,French Ligue 1,153,Strasbourg,573062,Martial Godo,4442.132,0
+24,French Ligue 1,153,Strasbourg,499360,Jacobo Ortega,3356.4554,367
+24,French Ligue 1,153,Strasbourg,619081,Yaya Diémé,2018.8144,22
+24,French Ligue 1,153,Strasbourg,621481,Conrad Harder,3730.9506,239
+24,French Ligue 1,153,Strasbourg,645598,Gessime Yassine,3789.0077,639
+24,French Ligue 1,427,Toulouse,546172,Guillaume Restes,4311.522,560
+24,French Ligue 1,427,Toulouse,620411,Mathys Niflore,3728.8165,118
+24,French Ligue 1,427,Toulouse,228955,Rasmus Nicolaisen,4427.3285,378
+24,French Ligue 1,427,Toulouse,201401,Mark McKenzie,4179.9699,679
+24,French Ligue 1,427,Toulouse,632582,Seny Koumbassa,3484.9096,319
+24,French Ligue 1,427,Toulouse,659285,Christ Tapé,3247.8766,670
+24,French Ligue 1,427,Toulouse,571290,David Odogu,2860.1068,0
+24,French Ligue 1,427,Toulouse,664866,Ismail Diallo,1931.5464,178
+24,French Ligue 1,427,Toulouse,616227,Alexis Vossah,2786.2254,289
+24,French Ligue 1,427,Toulouse,592867,Thomas Jørgensen,4592.3758,662
+24,French Ligue 1,427,Toulouse,618956,Niko Sigur,3172.2258,266
+24,French Ligue 1,427,Toulouse,247417,Aron Dønnum,4180.4427,76
+24,French Ligue 1,427,Toulouse,487441,Abu Francis,4119.3056,0
+24,French Ligue 1,427,Toulouse,609640,Mathis Amougou,3605.8087,0
+24,French Ligue 1,427,Toulouse,656314,Rafik Messali,4113.5309,438
+24,French Ligue 1,427,Toulouse,446090,Cristian Cásseres Jr.,4385.1578,679
+24,French Ligue 1,427,Toulouse,204584,Niklas Schmidt,3777.2528,232
+24,French Ligue 1,427,Toulouse,648413,Julián Vignolo,3501.731,201
+24,French Ligue 1,427,Toulouse,575453,Santiago Hidalgo,3544.5892,232
+24,French Ligue 1,427,Toulouse,685398,Sion Oppong,2394.4867,144
+24,French Ligue 1,427,Toulouse,448010,Jacen Russell-Rowe,3398.112,488
+24,French Ligue 1,427,Toulouse,477682,Casper Tengstedt,3962.7784,332
+24,French Ligue 1,427,Toulouse,616245,Ilyas Azizi,3425.3617,334
+24,French Ligue 1,154,Troyes,86811,Zacharie Boucher,2031.896,0
+24,French Ligue 1,154,Troyes,568146,Patrick Beach,4299.3468,685
+24,French Ligue 1,154,Troyes,193080,Hillel Konaté,3971.7045,0
+24,French Ligue 1,154,Troyes,554582,Lucas Maronnier,3165.8248,437
+24,French Ligue 1,154,Troyes,703779,Anis Ouzenadji,3956.0488,487
+24,French Ligue 1,154,Troyes,592507,Michel Diaz,4135.052,685
+24,French Ligue 1,154,Troyes,248667,Paolo Gozzi,2337.3738,165
+24,French Ligue 1,154,Troyes,149588,Adrien Monfray,4357.5886,685
+24,French Ligue 1,154,Troyes,510139,Ismaël Boura,3663.1623,0
+24,French Ligue 1,154,Troyes,719331,Noah Donkor,2813.0407,197
+24,French Ligue 1,154,Troyes,620415,Yvann Titi,3919.6944,54
+24,French Ligue 1,154,Troyes,550567,Mouhamed Diop,3252.7028,596
+24,French Ligue 1,154,Troyes,628026,Merwan Ifnaoui,3152.0464,350
+24,French Ligue 1,154,Troyes,480469,Iron Gomis,3327.7047,370
+24,French Ligue 1,154,Troyes,444395,Antoine Mille,3831.9246,580
+24,French Ligue 1,154,Troyes,554580,Hugo Picard,3534.8521,366
+24,French Ligue 1,154,Troyes,471437,Alexandre Phliponeau,3093.2841,48
+24,French Ligue 1,154,Troyes,544821,Dermane Karim,3666.461,478
+24,French Ligue 1,154,Troyes,703777,Roman Murcy,100.0,0
+24,French Ligue 1,154,Troyes,496521,Kandet Diawara,2917.6094,344
+24,French Ligue 1,154,Troyes,511593,Jérémy Le Douaron,3178.405,306
+24,French Ligue 1,154,Troyes,657510,Ibrahim Traoré,974.9332,0
+24,French Ligue 1,154,Troyes,121150,Renaud Ripart,3312.5203,430
+24,French Ligue 1,154,Troyes,482140,Timothé Nkada,3111.1186,199
+24,French Ligue 1,154,Troyes,749559,Yacouba Koné,225.7591,49
