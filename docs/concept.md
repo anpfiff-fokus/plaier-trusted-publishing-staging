@@ -32,8 +32,8 @@ anchors.
 ## Operating model
 
 Plaier uploads a prediction to the private `plaier-inbox` repository before its
-deadline. A scheduled workflow in this repository copies new valid files every
-10 minutes, never overwrites or deletes accepted files, and generates and
+deadline. A scheduled workflow in this repository copies new valid files (on
+Fridays every 10 minutes, otherwise once a day), never overwrites or deletes accepted files, and generates and
 commits the proofs automatically. Plaier has no write access to this
 repository, so it cannot change the workflow or remove submitted predictions.
 FOKUS can also push predictions directly to `main`. A prediction must
@@ -55,8 +55,8 @@ prediction history is later removed before publication.
   qualified legal timestamps. They provide public transparency and workflow
   provenance alongside the RFC 3161 token.
 - The system proves the time of the timestamping process, not an earlier
-  upload or handover time. Ingest from `plaier-inbox` adds a delay of about
-  10 minutes or more, because GitHub may start scheduled runs late; uploads
-  need lead time before the deadline.
+  upload or handover time. Ingest from `plaier-inbox` adds a delay: about
+  10 minutes on Fridays, up to a day otherwise, and GitHub may start scheduled
+  runs late. Uploads need lead time before the deadline.
 - OpenTimestamps or another blockchain anchor is not included in this proof of
   concept.

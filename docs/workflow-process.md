@@ -22,8 +22,10 @@ cryptographic fingerprint of the content, not the content itself.
 
 - A push to `main` that changes `predictions/**` scans every regular file below
   `predictions/` and stamps each file without complete proofs.
-- Every 10 minutes, a scheduled run ingests new files from `plaier-inbox` (see
-  below) and then stamps every file without complete proofs.
+- A scheduled run (Fridays every 10 minutes, otherwise daily at 06:17 UTC; see
+  [ingest schedule](repository-setup.md#ingest-schedule)) ingests new files
+  from `plaier-inbox` (see below) and then stamps every file without complete
+  proofs.
 - A manual dispatch with a `prediction_file` input stamps only that file. The
   dispatch must use `main`; its input must be a tracked, non-symlink
   `predictions/*.json` or `predictions/*.csv` path without parent-directory

@@ -8,7 +8,7 @@ fingerprint is sent to the timestamp and signing services.
 
 ```mermaid
 flowchart LR
-    P[Plaier uploads to plaier-inbox] --> Q[Ingest every 10 min]
+    P[Plaier uploads to plaier-inbox] --> Q[Scheduled ingest]
     Q --> C[GitHub Actions timestamp workflow]
     A[FOKUS adds prediction file] --> B[Push to main]
     B --> C
@@ -44,9 +44,10 @@ this one:
    `predictions/player/YYMMDD_player_scores.csv` in `plaier-inbox`, with
    enough lead time before the deadline. The proof time is the time of
    stamping, not of the upload.
-2. Every 10 minutes, the **Timestamp predictions** workflow copies new valid
-   files into `predictions/`, stamps them, and commits predictions and proofs
-   in one bot commit. Changed or invalid files are rejected and the run turns
+2. On Fridays every 10 minutes, and once a day otherwise, the **Timestamp
+   predictions** workflow copies new valid files into `predictions/`, stamps
+   them, and commits predictions and proofs in one bot commit. Exact times:
+   [ingest schedule](docs/repository-setup.md#ingest-schedule). Changed or invalid files are rejected and the run turns
    red. Files deleted from the inbox stay here.
 
 FOKUS can also push a prediction directly to `main`; the workflow then stamps

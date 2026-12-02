@@ -7,8 +7,12 @@ on:
   # Ingest new files from plaier-inbox. Lives in this workflow, not a separate
   # one: scripts/verify.sh accepts only signatures made by timestamp.yml, and a
   # push made with GITHUB_TOKEN would not start another workflow.
+  # Times are UTC. Plaier normally delivers on Fridays: check every 10 minutes
+  # on Fridays, once a day otherwise. Odd minutes avoid the top-of-hour load
+  # that delays scheduled runs. Keep in sync with docs/repository-setup.md.
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '3-59/10 * * * 5'
+    - cron: '17 6 * * *'
   workflow_dispatch:
     inputs:
       prediction_file:
