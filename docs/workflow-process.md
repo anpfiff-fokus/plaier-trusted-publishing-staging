@@ -8,7 +8,8 @@ The pipeline is defined by `.github/workflows/timestamp.yml` and implemented by
 
 | Participant | Role |
 |---|---|
-| Submitter | Adds a prediction JSON file and pushes it before the deadline. |
+| Plaier | Uploads prediction CSV files to `plaier-inbox` before the deadline. |
+| FOKUS | Can push prediction files directly to `main`. |
 | GitHub Actions | Runs the timestamp workflow on `main`. |
 | FreeTSA | Independently signs a timestamp for the file's SHA-256 fingerprint. |
 | Sigstore and Rekor | Create a keyless workflow signature and public transparency-log record. |
@@ -21,10 +22,45 @@ cryptographic fingerprint of the content, not the content itself.
 
 - A push to `main` that changes `predictions/**` scans every regular file below
   `predictions/` and stamps each file without complete proofs.
-- A manual dispatch requires a single `prediction_file` input and stamps only
-  that file. The dispatch must use `main`; its input must be a tracked,
-  non-symlink `predictions/*.json` path without parent-directory components.
+- Every 10 minutes, a scheduled run ingests new files from `plaier-inbox` (see
+  below) and then stamps every file without complete proofs.
+- A manual dispatch with a `prediction_file` input stamps only that file. The
+  dispatch must use `main`; its input must be a tracked, non-symlink
+  `predictions/*.json` or `predictions/*.csv` path without parent-directory
+  components. A manual dispatch with an empty input runs an ingest like the
+  scheduled run.
 - Workflow runs are serialized to prevent proof commits from racing each other.
+
+## Ingest from plaier-inbox
+
+Plaier has write access to `anpfiff-fokus/plaier-inbox` only. The workflow
+checks out that repository with the read-only secret `INBOX_TOKEN` and runs
+`scripts/ingest.sh`, which reads the committed files under `predictions/` and
+applies these rules:
+
+| Rule | Result |
+|---|---|
+| Path is `predictions/team/YYMMDD_team_scores.csv` or `predictions/player/YYMMDD_player_scores.csv` with a valid date | Required |
+| First line equals the expected CSV header (trailing CRs ignored) | Required |
+| Regular file (git mode `100644`), 1 byte to 2 MB | Required |
+| File is new here | Copied byte for byte, then stamped |
+| File exists here with identical content | Skipped |
+| File exists here with different content | Rejected, never overwritten |
+| File was deleted from the inbox | Ignored, never deleted here |
+| File outside `predictions/`, or `.gitkeep` | Ignored |
+
+Valid files are copied even if another file is rejected. Any rejection turns
+the run red after the proofs are committed. New predictions and their proofs
+are committed together:
+
+```text
+ingest: 1 file(s) from plaier-inbox@<commit>, timestamp 1 file(s) at 2026-12-04T09:20:00Z
+```
+
+The inbox content is treated as untrusted data: it is never executed, and a
+path is only used after it matched the allowed pattern. The rules in
+`scripts/ingest.sh` are kept in sync with `scripts/check.sh` in
+`plaier-inbox`, which gives Plaier early feedback but is not authoritative.
 
 ## Example: from prediction to proof
 
@@ -107,9 +143,10 @@ proofs/2026-27/spieltag-02.json.sigstore.json
 
 ### 6. The workflow checks that the prediction is still current
 
-Before publishing its proof commit, the workflow fetches the latest
-`origin/main` and compares each new `.sha256` proof with the current prediction
-content there.
+Before publishing its proof commit, the workflow compares each new `.sha256`
+proof with the prediction committed with it. It then fetches the latest
+`origin/main` and, if the prediction already exists there, compares the proof
+with that content as well.
 
 For example, if someone updates `spieltag-02.json` while the workflow is waiting
 for FreeTSA, the calculated digest no longer matches the version now on `main`.
@@ -145,7 +182,7 @@ predictions/2026-27/spieltag-02.json
 5. Start the workflow. It performs the preceding timestamping steps for this
    file only.
 
-The workflow accepts this input because it is a tracked, regular JSON file under
+The workflow accepts this input because it is a tracked, regular JSON or CSV file under
 `predictions/`. Selecting a file that already has complete proofs is safe: the
 script reports it as already stamped and the workflow creates no bot commit.
 
@@ -161,14 +198,14 @@ rejected:
 | `spieltag-02.json` | The required `predictions/` prefix is missing. |
 | `2026-27/spieltag-02.json` | The path is not repository-relative from `predictions/`. |
 | `predictions/2026-27/../spieltag-02.json` | Parent-directory components are not allowed. |
-| `predictions/2026-27/spieltag-02.txt` | Only JSON files are accepted. |
+| `predictions/2026-27/spieltag-02.txt` | Only JSON and CSV files are accepted. |
 | A path not tracked on `main` | The workflow only timestamps submitted repository files. |
 
 For example, entering `spieltag-02.json` produces this workflow error before any
 external service is contacted:
 
 ```text
-file must be a JSON file under predictions/
+file must be a JSON or CSV file under predictions/
 ```
 
 Select `main` in the Actions branch selector as well. Starting the manual run
@@ -218,9 +255,9 @@ keyless signing. Temporary artifacts are discarded on failure.
 
 A file is considered already stamped only when both its `.tsr` and
 `.sigstore.json` files exist. Before the bot pushes new proofs, the workflow
-checks each new digest against the current `origin/main` prediction content. It
-fails instead of publishing a stale proof if that content changed while the run
-was in progress.
+checks each new digest against the committed prediction and, where it already
+exists, the current `origin/main` content. It fails instead of publishing a
+stale proof if that content changed while the run was in progress.
 
 The workflow needs GitHub OIDC for Sigstore signing, `contents: write` to commit
 proofs, and network access to FreeTSA. It uses the vendored FreeTSA certificates
@@ -237,7 +274,8 @@ scripts/verify.sh predictions/2026-27/spieltag-02.json
 
 The verifier checks the digest and RFC 3161 token using `shasum` and `openssl`.
 When `cosign` is available, it also verifies the bundle's GitHub Actions OIDC
-issuer, the `timestamp.yml` workflow identity, and the Rekor entry. By default,
+issuer, the `timestamp.yml` workflow identity on `refs/heads/main`, and the
+Rekor entry. By default,
 it expects the `anpfiff-fokus/plaier-trusted-publishing` repository identity; use
 `GITHUB_REPOSITORY=owner/repo` only to verify a bundle from another repository.
 
@@ -269,7 +307,7 @@ openssl ts -reply -in "$P.tsr" -text | grep 'Time stamp'
 # Verify the signature, workflow identity, and Rekor bundle.
 cosign verify-blob --bundle "$P.sigstore.json" \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
-  --certificate-identity-regexp '^https://github.com/anpfiff-fokus/plaier-trusted-publishing/\.github/workflows/timestamp\.yml@' \
+  --certificate-identity-regexp '^https://github.com/anpfiff-fokus/plaier-trusted-publishing/\.github/workflows/timestamp\.yml@refs/heads/main$' \
   "$F"
 ```
 

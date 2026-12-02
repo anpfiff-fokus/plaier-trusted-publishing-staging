@@ -8,8 +8,10 @@ fingerprint is sent to the timestamp and signing services.
 
 ```mermaid
 flowchart LR
-    A[Submitter adds prediction JSON] --> B[Push to main]
-    B --> C[GitHub Actions timestamp workflow]
+    P[Plaier uploads to plaier-inbox] --> Q[Ingest every 10 min]
+    Q --> C[GitHub Actions timestamp workflow]
+    A[FOKUS adds prediction file] --> B[Push to main]
+    B --> C
     C --> D[Calculate SHA-256 fingerprint]
     D --> E[FreeTSA creates RFC 3161 timestamp]
     D --> F[Sigstore signs the prediction]
@@ -35,29 +37,39 @@ flowchart LR
 
 ## Submit a prediction
 
-1. Add one JSON file at `predictions/<season>/<name>.json`.
-2. Push it to `main` before the relevant deadline.
-3. The **Timestamp predictions** GitHub Actions workflow creates the timestamp
-   and signing proofs, then adds them under `proofs/<season>/` in a bot commit.
-4. Confirm the workflow is green. A red run means the prediction has no complete
-   proof; fix the cause and push again.
-5. Once proofs exist, never edit, delete, or rename the prediction. Submit a
-   correction as a new file instead.
+Plaier uploads to the private repository `anpfiff-fokus/plaier-inbox`, not to
+this one:
+
+1. Add the file as `predictions/team/YYMMDD_team_scores.csv` or
+   `predictions/player/YYMMDD_player_scores.csv` in `plaier-inbox`, with
+   enough lead time before the deadline. The proof time is the time of
+   stamping, not of the upload.
+2. Every 10 minutes, the **Timestamp predictions** workflow copies new valid
+   files into `predictions/`, stamps them, and commits predictions and proofs
+   in one bot commit. Changed or invalid files are rejected and the run turns
+   red. Files deleted from the inbox stay here.
+
+FOKUS can also push a prediction directly to `main`; the workflow then stamps
+it in the same way.
+
+Once proofs exist, never edit, delete, or rename the prediction. Submit a
+correction as a new file instead.
 
 ## Run for one file
 
-Use this when a particular prediction needs to be stamped or a prior run failed:
+Use this when a particular prediction needs to be stamped or a prior run failed.
+Leave the input empty to run an ingest from `plaier-inbox` immediately.
 
 1. Open **Actions** and select **Timestamp predictions**.
 2. Set the branch selector to `main`.
 3. Select **Run workflow** and enter the full path, including `predictions/`:
-   `predictions/2026-27/spieltag-02.json`.
+   `predictions/team/261127_team_scores.csv`.
 4. Wait for the workflow to finish and create its proof commit.
 
 ## Verify a prediction
 
 ```sh
-scripts/verify.sh predictions/2026-27/spieltag-01.json
+scripts/verify.sh predictions/team/261127_team_scores.csv
 ```
 
 Successful verification ends with `RESULT: PASS`. Install
@@ -69,4 +81,4 @@ the Sigstore/Rekor proof as well.
 - [Concept and limitations](docs/concept.md)
 - [Technical workflow reference](docs/workflow-process.md)
 - [Frequently asked questions](docs/faq.md)
-- [Repository settings, access, and release procedure](docs/repository-setup.md)
+- [Repository settings and access](docs/repository-setup.md)

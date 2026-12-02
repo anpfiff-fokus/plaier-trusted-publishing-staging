@@ -31,8 +31,12 @@ anchors.
 
 ## Operating model
 
-The submitter pushes a prediction directly to `main` before its deadline. GitHub
-Actions then generates and commits the proofs automatically. A prediction must
+Plaier uploads a prediction to the private `plaier-inbox` repository before its
+deadline. A scheduled workflow in this repository copies new valid files every
+10 minutes, never overwrites or deletes accepted files, and generates and
+commits the proofs automatically. Plaier has no write access to this
+repository, so it cannot change the workflow or remove submitted predictions.
+FOKUS can also push predictions directly to `main`. A prediction must
 remain unchanged after its proofs exist, because the proofs bind to its exact
 bytes. Corrections are submitted as a new file.
 
@@ -50,8 +54,9 @@ prediction history is later removed before publication.
 - Rekor timestamps are operational timestamps from Sigstore infrastructure, not
   qualified legal timestamps. They provide public transparency and workflow
   provenance alongside the RFC 3161 token.
-- The system proves the time of the repository push and timestamping process,
-  not an earlier handover time. Direct submission by the predictor minimizes
-  that gap.
+- The system proves the time of the timestamping process, not an earlier
+  upload or handover time. Ingest from `plaier-inbox` adds a delay of about
+  10 minutes or more, because GitHub may start scheduled runs late; uploads
+  need lead time before the deadline.
 - OpenTimestamps or another blockchain anchor is not included in this proof of
   concept.
