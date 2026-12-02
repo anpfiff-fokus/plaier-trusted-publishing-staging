@@ -4,11 +4,16 @@ on:
   push:
     branches: [main]
     paths: ['predictions/**']
+  # Ingest new files from plaier-inbox. Lives in this workflow, not a separate
+  # one: scripts/verify.sh accepts only signatures made by timestamp.yml, and a
+  # push made with GITHUB_TOKEN would not start another workflow.
+  schedule:
+    - cron: '*/10 * * * *'
   workflow_dispatch:
     inputs:
       prediction_file:
-        description: 'Full path including predictions/, e.g. predictions/team/261127_team_scores.csv'
-        required: true
+        description: 'Full path including predictions/, e.g. predictions/team/261127_team_scores.csv. Leave empty to ingest from plaier-inbox.'
+        required: false
         type: string
 
 permissions:
@@ -27,6 +32,8 @@ env:
   TSA_AUTH: ${{ secrets.TSA_AUTH }}
   TSA_CLIENT_CERT_PEM: ${{ secrets.TSA_CLIENT_CERT }}
   TSA_CLIENT_KEY_PEM: ${{ secrets.TSA_CLIENT_KEY }}
+  # Scheduled runs and manual runs without a file ingest from plaier-inbox.
+  INGEST: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.prediction_file == '') }}
 
 jobs:
   timestamp:
@@ -45,6 +52,28 @@ jobs:
           echo "manual runs must be started from the main branch" >&2
           exit 1
 
+      # The inbox is untrusted input: read-only token, no stored credentials,
+      # content is only read as data by scripts/ingest.sh.
+      - name: Check out plaier-inbox
+        if: env.INGEST == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: anpfiff-fokus/plaier-inbox
+          token: ${{ secrets.INBOX_TOKEN }}
+          path: .inbox
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Ingest new files from plaier-inbox
+        if: env.INGEST == 'true'
+        run: |
+          set -uo pipefail
+          status=0
+          scripts/ingest.sh .inbox || status=$?
+          [[ $status -le 1 ]] || exit "$status"
+          echo "INGEST_STATUS=$status" >> "$GITHUB_ENV"
+          echo "INBOX_SHA=$(git -C .inbox rev-parse HEAD)" >> "$GITHUB_ENV"
+
       - name: Write TSA client certificate (mTLS TSAs such as D-Trust)
         if: env.TSA_CLIENT_CERT_PEM != ''
         run: |
@@ -56,7 +85,7 @@ jobs:
           echo "TSA_CLIENT_KEY=$RUNNER_TEMP/tsa-client.key"  >> "$GITHUB_ENV"
 
       - name: Stamp every prediction file without proofs
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' || env.INGEST == 'true'
         run: |
           set -euo pipefail
           failed=0
@@ -68,7 +97,7 @@ jobs:
           exit $failed
 
       - name: Stamp selected prediction file
-        if: github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'workflow_dispatch' && inputs.prediction_file != ''
         env:
           PREDICTION_FILE: ${{ inputs.prediction_file }}
         run: |
@@ -94,19 +123,42 @@ jobs:
           set -euo pipefail
           git config user.name  "timestamp-bot"
           git config user.email "timestamp-bot@users.noreply.github.com"
-          git add proofs
+          git add -- predictions proofs
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
-          git commit -m "proofs: timestamp $(git diff --cached --name-only | grep -c '\.tsr$') file(s) at $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          now="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          stamped="$(git diff --cached --name-only | grep -c '\.tsr$' || true)"
+          ingested="$(git diff --cached --name-only --diff-filter=A -- predictions | wc -l | tr -d ' ')"
+          if [[ "$ingested" -gt 0 ]]; then
+            msg="ingest: $ingested file(s) from plaier-inbox@${INBOX_SHA:-unknown}, timestamp $stamped file(s) at $now"
+          else
+            msg="proofs: timestamp $stamped file(s) at $now"
+          fi
+          git commit -m "$msg"
           git fetch origin main
+          # Each proof must match the prediction committed with it, and a
+          # prediction that already exists on main must not have changed meanwhile.
           while IFS= read -r proof; do
             prediction="predictions/${proof#proofs/}"
             prediction="${prediction%.sha256}"
             expected="$(cut -d' ' -f1 "$proof")"
-            actual="$(git show "origin/main:$prediction" | shasum -a 256 | cut -d' ' -f1)"
+            actual="$(git show "HEAD:$prediction" | shasum -a 256 | cut -d' ' -f1)"
             [[ "$expected" == "$actual" ]] || {
-              echo "prediction changed on main while being stamped: $prediction" >&2
+              echo "proof does not match committed prediction: $prediction" >&2
               exit 1
             }
+            if git cat-file -e "origin/main:$prediction" 2>/dev/null; then
+              on_main="$(git show "origin/main:$prediction" | shasum -a 256 | cut -d' ' -f1)"
+              [[ "$expected" == "$on_main" ]] || {
+                echo "prediction changed on main while being stamped: $prediction" >&2
+                exit 1
+              }
+            fi
           done < <(git diff-tree --no-commit-id --name-only -r HEAD -- ':(glob)proofs/**/*.sha256')
           git rebase origin/main
           git push origin HEAD:main
+
+      - name: Fail on rejected inbox files
+        if: env.INGEST_STATUS == '1'
+        run: |
+          echo "::error::plaier-inbox contains rejected files, see the ingest step above"
+          exit 1
