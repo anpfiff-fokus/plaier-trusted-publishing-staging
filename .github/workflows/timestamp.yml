@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       prediction_file:
-        description: 'Full path including predictions/, e.g. predictions/2026-27/spieltag-02.json'
+        description: 'Full path including predictions/, e.g. predictions/team/261127_team_scores.csv'
         required: true
         type: string
 
@@ -74,13 +74,13 @@ jobs:
         run: |
           set -euo pipefail
           case "$PREDICTION_FILE" in
-            predictions/*.json)
+            predictions/*.json|predictions/*.csv)
               case "/$PREDICTION_FILE/" in
                 *'/../'*) echo "invalid prediction path" >&2; exit 1 ;;
               esac
               ;;
             *)
-              echo "file must be a JSON file under predictions/" >&2
+              echo "file must be a JSON or CSV file under predictions/" >&2
               exit 1
               ;;
           esac
