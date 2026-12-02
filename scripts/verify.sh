@@ -13,9 +13,10 @@ proof_dir="${2:-proofs/$(dirname "${file#predictions/}")}"
 base="$proof_dir/$(basename "$file")"
 
 tsa_root="$repo_root/tsa"   # one subdirectory per TSA: cacert.pem + tsa.crt
-# Identity of the GitHub Actions workflow allowed to have produced the signature.
+# Identity of the GitHub Actions workflow allowed to have produced the signature:
+# timestamp.yml running on main only, not on other branches.
 repo="${GITHUB_REPOSITORY:-anpfiff-fokus/plaier-trusted-publishing}"
-identity_re="^https://github.com/${repo}/\.github/workflows/timestamp\.yml@"
+identity_re="^https://github.com/${repo}/\.github/workflows/timestamp\.yml@refs/heads/main$"
 issuer="https://token.actions.githubusercontent.com"
 
 fail=0
